@@ -51,7 +51,16 @@ Also, if you choose to extend this weather station by adding the Wind vane and a
 ### Alternatives
 
 - **Cost vs. Benefit:** Before deciding if this sensor is overpriced, consider alternatives. There might be sensors that offer similar functionalities at a lower cost but perhaps with less accuracy or durability.
-- **Comparative Analysis:** A side-by-side comparison with other sensors in terms of price, accuracy, durability, and features would give a clearer picture. 
+- **Comparative Analysis:** The table below puts the Davis 6450 next to three alternatives. Class refers to [ISO 9060:2018](https://www.iso.org/standard/67464.html) pyranometer classes. "Not verified" means I could not confirm the value from a manufacturer page when checking in November 2026.
+
+| Sensor | ISO 9060 class | Spectral range | Response time | Approx. price (as of 2026-11) | Sources |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Davis 6450 | Not classified by the manufacturer | 300 to 1100 nm (Davis manual) | About 50 s to 1 min | About €233 (checked 2025-02; not re-checked) | [Davis](https://www.davisinstruments.com/products/solar-radiation-sensor), [datasheet](https://cdn.powertec.com.au/wp-content/uploads/2024/02/6450-Datasheet.pdf) |
+| Apogee SP-110 | Class C (fast response) | 360 to 1120 nm | Less than 1 ms | US$255 (5 m cable) | [Apogee](https://www.apogeeinstruments.com/sp-110-ss-self-powered-pyranometer/) |
+| Kipp & Zonen SP Lite2 | Class C | About 400 to 1100 nm | Not verified | Not published (quote required) | [Kipp & Zonen](https://www.kippzonen.com/Product/9/SP-Lite2-Pyranometer), [OTT HydroMet](https://otthydromet.com/en/p-kippzonen-splite2-pyranometer/0339920) |
+| Hukseflux LP02 | Second class (Class C under the 2018 naming) | About 285 to 3000 nm (thermopile) | Not verified | Not published; listed as end of life by one reseller | [Campbell Scientific](https://www.campbellsci.com/lp02-l) |
+
+The Davis 6450 and the two silicon sensors respond to a limited slice of the solar spectrum, while the LP02 is a thermopile that covers nearly all of it. The Apogee SP-110 is similar in class and spectral range to the Davis sensor, is much faster, and is listed at a price close to the Davis figure above. That suggests the Davis price is not out of line with the silicon-sensor market, and that a higher-class sensor is where the real extra cost lies. Check prices and specifications with the vendor before buying, since the Davis price comes from an earlier check and two of the prices are not published.
 
 ### Who Should Buy This?
 
