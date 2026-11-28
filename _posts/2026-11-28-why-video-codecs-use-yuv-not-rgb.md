@@ -10,6 +10,8 @@ key_points:
   - "YUV (more precisely Y'CbCr) separates brightness from color, so a codec can keep full detail in brightness and store less color."
   - "At 1080p, 8-bit 4:2:0 needs 3.11 MB per raw frame, half of the 6.22 MB that 4:4:4 needs."
   - "Human vision resolves color differences at lower spatial resolution than brightness differences, which is the gap subsampling uses."
+image: /assets/images/posts/covers/video_yuv_vs_rgb_cover.jpg
+image_alt: "A fine color pixel grid, an arrow, then a fine brightness grid plus a coarse 2 by 2 color grid, under the headline 'Why video uses YUV, not RGB' and the line 'Keep brightness in full, store color at lower resolution'"
 content_type: explainer
 ai_assistance:
   - drafting
@@ -17,6 +19,8 @@ layout: post
 ---
 
 A raw 1080p frame stored as red, green and blue takes 6.2 MB. The same frame in the format most video files use takes 3.1 MB, and the eye barely notices. The saving comes from storing brightness and color separately.
+
+![A fine color pixel grid, an arrow, then a fine brightness grid plus a coarse 2 by 2 color grid, under the headline 'Why video uses YUV, not RGB' and the line 'Keep brightness in full, store color at lower resolution'](/assets/images/posts/covers/video_yuv_vs_rgb_cover.jpg)
 
 Camera sensors record red, green and blue light, and screens display it. In between, a video file stores something else, usually called YUV.
 
