@@ -23,7 +23,7 @@ Castellucci's incredibly low vocal range transforms the song entirely. Where the
 
 ### 2. The Theatrical Atmosphere
 
-This video is not just a feast for the ears; it is a spectacle for the eyes. While the song is steeped in the dramatic imagery of fire and smoke on the mountain, Castellucci goes the extra mile with his presentation. Following the musical battle, he playfully boasts that he probably still has glue on his face from the elaborate makeup, highlighting the theatrical effort put into the production to bring the fantasy world to life.
+The video looks as good as it sounds. While the song is steeped in the dramatic imagery of fire and smoke on the mountain, Castellucci goes the extra mile with his presentation. Following the musical battle, he playfully boasts that he probably still has glue on his face from the elaborate makeup, highlighting the theatrical effort put into the production to bring the fantasy world to life.
 
 ### 3. Community Driven Art
 

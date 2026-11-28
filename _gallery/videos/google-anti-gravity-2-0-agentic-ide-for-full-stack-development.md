@@ -42,7 +42,7 @@ In normal software development, jumping between features can cause chaotic merge
 
 #### 3. It Bridging the Gap Between Code and Execution
 
-The AI doesn't just write text; it interacts with the physical environment of your computer. It creates files, installs dependencies, handles database schemas, launches local servers, and operates a live browser to test the app like a human user would. This eliminates the frustrating "copy-paste" loop found in traditional LLM workflows.
+The AI also acts on your computer directly, beyond writing text. It creates files, installs dependencies, handles database schemas, launches local servers, and operates a live browser to test the app like a human user would. This eliminates the frustrating "copy-paste" loop found in traditional LLM workflows.
 
 #### 4. Continuous Background Automation
 

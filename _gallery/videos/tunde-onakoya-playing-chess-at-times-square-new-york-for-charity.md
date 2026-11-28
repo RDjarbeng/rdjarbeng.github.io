@@ -17,4 +17,4 @@ Tunde Onakoya is widely recognized as the founder of "Chess in Slums Africa," an
 
 The video captures the intense focus and remarkable cognitive abilities required to play consecutive matches against a rotating cast of challengers, some of whom are highly rated players themselves. More than just a game, each move Tunde makes in Times Square represents a move toward providing scholarships, educational materials, and a brighter future for children back in Africa.
 
-Whether you are a chess enthusiast amazed by his simultaneous gameplay, or someone looking for an uplifting story of using personal talent for the greater good, this video is deeply moving. It proves that chess is not just a game of strategy, but a powerful tool for social change and global connection.
+Whether you are a chess enthusiast amazed by his simultaneous gameplay, or someone looking for an uplifting story of using personal talent for the greater good, this video is deeply moving. He uses chess to raise money and bring people together.
