@@ -10,6 +10,8 @@ key_points:
   - "99.9% allows about 9 hours of downtime a year. 99.999% allows about 5 minutes."
   - "Components in series multiply: three parts at 99.9% each give about 99.7% overall, roughly 26 hours of downtime a year."
   - "Cloud SLAs pay service credits, not your lost revenue, so choose a target by what an hour of downtime costs you."
+image: /assets/images/posts/covers/availability_nines_cover.jpg
+image_alt: "A server rack with status lights beside a clock face with a small slice marked, under the headline 'How many nines is enough?' and the line '99.9% is 9 hours of downtime a year. 99.999% is 5 minutes'"
 content_type: explainer
 ai_assistance:
   - drafting
@@ -17,6 +19,8 @@ layout: post
 ---
 
 At 99.9% availability a service can be down for about 9 hours a year. At 99.999% it can be down for about 5 minutes. The two numbers differ by one decimal place in the percentage and by a factor of 100 in downtime.
+
+![A server rack with status lights beside a clock face with a small slice marked, under the headline 'How many nines is enough?' and the line '99.9% is 9 hours of downtime a year. 99.999% is 5 minutes'](/assets/images/posts/covers/availability_nines_cover.jpg)
 
 Availability is the share of time a service works. Google's SRE book describes each added nine as [an order of magnitude improvement toward 100% availability](https://sre.google/sre-book/embracing-risk/).
 
