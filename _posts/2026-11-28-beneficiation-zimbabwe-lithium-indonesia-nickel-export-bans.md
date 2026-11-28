@@ -11,6 +11,8 @@ key_points:
   - "In November 2026 Zimbabwe allows concentrate exports under quotas and a 10 percent export tax. A full concentrate ban is scheduled for 1 January 2027."
   - "Indonesia's nickel exports rose from about $800 million in 2020 to just under $8 billion in 2024, but miners sell ore to local smelters at lower prices."
   - "Ghana's Ewoyaa lease, ratified in March 2026, sets a royalty on spodumene concentrate."
+image: /assets/images/posts/covers/beneficiation_export_bans_cover.jpg
+image_alt: "A pile of raw rocks held back by a striped barrier, with a processing plant and a battery beyond it, under the headline 'Did export bans add value?' and the line 'Zimbabwe lithium and Indonesian nickel: what raw export bans achieved'"
 content_type: explainer
 ai_assistance:
   - drafting
@@ -18,6 +20,8 @@ layout: post
 ---
 
 Zimbabwe banned raw lithium ore exports in December 2022. Four years later, its lithium exports are higher than ever. The ban did not stop the rock leaving. It moved the line to the next product up the chain.
+
+![A pile of raw rocks held back by a striped barrier, with a processing plant and a battery beyond it, under the headline 'Did export bans add value?' and the line 'Zimbabwe lithium and Indonesian nickel: what raw export bans achieved'](/assets/images/posts/covers/beneficiation_export_bans_cover.jpg)
 
 Beneficiation means processing a mineral inside the country that mines it, instead of shipping it raw. The idea is that refined products sell for more than ore, so local processing keeps more of the value, jobs and tax revenue at home. Zimbabwe and Indonesia have both used export bans to force it. This post sets out what each did, what happened, and what it means for Ghana, which ratified its first lithium mining lease in March 2026.
 
