@@ -11,6 +11,8 @@ key_points:
   - "About half of investments lost money."
   - "The best funds had bigger home runs, around 70x against about 20x for good funds, and lost money more often."
   - "African tech funding reached about $4.1 billion in 2025, with four countries taking 72 percent."
+image: /assets/images/posts/covers/power_laws_venture_capital_cover.jpg
+image_alt: "A bar chart with one very tall bar followed by a steep drop to many tiny bars, under the headline 'A few deals make all the returns' and the line 'Horsley Bridge data: 6% of deals produced about 60% of returns'"
 content_type: explainer
 ai_assistance:
   - drafting
@@ -18,6 +20,8 @@ layout: post
 ---
 
 Venture capital returns are highly concentrated in a few deals, which investors call a power law. A small number of investments produce most of the gains, and many lose money.
+
+![A bar chart with one very tall bar followed by a steep drop to many tiny bars, under the headline 'A few deals make all the returns' and the line 'Horsley Bridge data: 6% of deals produced about 60% of returns'](/assets/images/posts/covers/power_laws_venture_capital_cover.jpg)
 
 The clearest public numbers come from Horsley Bridge, a limited partner. A limited partner is an investor that puts money into a venture fund but does not pick the companies. In 2015 Horsley Bridge shared aggregated and anonymous data on the funds it had backed.
 
