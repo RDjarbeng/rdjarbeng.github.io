@@ -10,6 +10,8 @@ key_points:
   - "A 6-digit code has 1,000,000 possible values. Two layers make that safe: expiry limits how long any one code is useful, and rate limits cap the number of guesses."
   - "A fixed 6-digit code that never changed would fall to 1,000 guesses a second in about 17 minutes."
   - "NIST SP 800-63B Rev. 4 requires verifiers to limit consecutive failed attempts to no more than 100 and sets a 10-minute limit for out-of-band codes."
+image: /assets/images/posts/covers/otp_expiry_cover.jpg
+image_alt: "A phone showing six code slots and a countdown ring, with a stopwatch and a padlock, under the headline 'Why one-time codes expire' and the line 'A 6-digit code has only a million guesses, so it must expire'"
 content_type: explainer
 ai_assistance:
   - drafting
@@ -17,6 +19,8 @@ layout: post
 ---
 
 Your authenticator app shows a 6-digit code and a shrinking timer. When the timer runs out, the code is gone. That looks like a convenience feature, but it exists because six digits are easy to guess.
+
+![A phone showing six code slots and a countdown ring, with a stopwatch and a padlock, under the headline 'Why one-time codes expire' and the line 'A 6-digit code has only a million guesses, so it must expire'](/assets/images/posts/covers/otp_expiry_cover.jpg)
 
 The setting matters. A one-time code is a second factor, so assume the attacker already has your password from a leak. The code is the only thing left in the way.
 
