@@ -10,6 +10,8 @@ youtube_playlist_url: https://www.youtube.com/playlist?list=PLLssT5z_DsK_gyrQ_bi
 match_by: playlist
 sort_by: title
 video_limit: 5
+# Hand-picked: the site keeps lectures 1.1-1.5; the nightly sync leaves this playlist alone.
+sync: false
 genre: Education
 layout: video_collection
 ---
