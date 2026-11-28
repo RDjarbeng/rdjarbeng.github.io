@@ -128,7 +128,7 @@ By compiling the proof through the Lean kernel:
 
 ## The broader significance for mathematical physics
 
-Bounding the irrationality exponent of $\pi$ is not merely an exercise in arithmetic gymnastics. The degree to which $\pi$ resists rational approximation directly affects:
+Bounding the irrationality exponent of $\pi$ has uses beyond pure arithmetic. The degree to which $\pi$ resists rational approximation directly affects:
 
 - **Dynamical Systems and KAM Theory**: In celestial mechanics, planetary orbits depend on resonance frequencies. If orbital ratios approximate rational numbers too closely, gravitational resonances destabilize planetary trajectories. The irrationality properties of circular constants govern long-term orbital stability.
 - **Numerical Analysis and Roundoff Error**: In floating-point computation, evaluating trigonometric functions at massive arguments requires precise reductions modulo $\pi$. The lower the irrationality exponent, the more predictable the numerical error bounds remain.

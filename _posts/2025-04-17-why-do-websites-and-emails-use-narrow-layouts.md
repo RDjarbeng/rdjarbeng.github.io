@@ -56,7 +56,7 @@ A narrow column surrounded by white space (or "negative space") helps focus your
 
 ## Where Did This Trend Come From?
 
-This isn't just a new digital trend. It’s rooted in centuries of print media. Newspapers have always used columns to improve readability. It's a time-tested principle.
+The idea is older than the web. It comes from centuries of print media. Newspapers have always used columns to improve readability. It's a time-tested principle.
 
 The rise of **mobile-first design** in the early 2010s simply reinforced this principle for the digital age, making it a standard for good, accessible design. ([MDN Web Docs: Column Layouts](https://developer.mozilla.org/en-US/docs/Web/CSS/Layout_cookbook/Column_layouts))
 

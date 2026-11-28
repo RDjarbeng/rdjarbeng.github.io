@@ -78,7 +78,7 @@ The message: **AI has stopped being a feature and started being the foundation. 
 
 **Partner:** Garry Tan (CEO) | **Domain:** AgTech × AI × Biotech × Robotics
 
-**The thesis:** Modern agriculture is trapped in a doom loop, spray more chemicals → pests adapt → spray even more → margins collapse. AI vision, cheap sensors, precision robotics, and biological alternatives (microbes, peptides, RNA-based solutions) have converged to break this cycle. The company that cuts pesticide use by 90% and _increases_ yields isn't just a good business, it's a generational company.
+**The thesis:** Modern agriculture is trapped in a doom loop, spray more chemicals → pests adapt → spray even more → margins collapse. AI vision, cheap sensors, precision robotics, and biological alternatives (microbes, peptides, RNA-based solutions) have converged to break this cycle. The company that cuts pesticide use by 90% and _increases_ yields could become a generational company.
 
 **Key signals Garry highlights:**
 

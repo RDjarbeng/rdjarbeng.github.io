@@ -59,7 +59,7 @@ Here is an example of uploading a meme. The bot automatically commits both the i
 Sometimes I want to upload several images at exactly the same time. If I select a "Media Group" in Telegram and hit send, the bot automatically detects it is a bulk upload. It skips the interactive menus entirely and iterates through every single photo, safely dropping them into an `assets/images/grouped` remote folder for later use in my SveltiaCMS editor.
 
 ### 4. YouTube Video Summarizer
-It isn't just for images. I can paste a YouTube link, and the bot is smart enough to structure it into a video post. 
+It handles videos too. I can paste a YouTube link, and the bot is smart enough to structure it into a video post. 
 If I type a message along with the YouTube link (for instance, placing a title on the first line and my thoughts on the lines below), the bot cleanly structures that into the Markdown frontmatter so it displays nicely on the Gallery.
 
 ### 5. Instant Cloud Commits

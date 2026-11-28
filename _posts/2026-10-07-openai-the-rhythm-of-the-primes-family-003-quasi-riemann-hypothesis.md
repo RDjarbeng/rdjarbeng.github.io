@@ -130,7 +130,7 @@ By showing that no non-trivial zeros can exist in this outer strip for the analy
 
 ## The role of Lean 4: Eliminating the hallucination risk
 
-The defining aspect of this achievement is not merely that an AI generated the mathematical argument, but that the argument was compiled into Lean 4.
+The key detail is that the AI's argument was compiled into Lean 4.
 
 In natural language, language models are notorious for producing proofs that look rigorous to graduate students but harbor subtle logical gaps or circular definitions. Human peer review of complex analytic number theory can take months or years, and human referees frequently overlook edge-case errors.
 

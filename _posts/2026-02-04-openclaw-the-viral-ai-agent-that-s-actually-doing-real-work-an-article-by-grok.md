@@ -86,7 +86,7 @@ That said: support is there, it's improving fast (weekly releases), and if you'r
 
 ### Bottom Line
 
-OpenClaw isn't just another AI toy. It's a glimpse of what personal AI assistants could (and probably will) become: local-first, user-controlled, truly agentic, and powered by whatever model you trust most.
+OpenClaw gives a glimpse of what personal AI assistants could (and probably will) become: local-first, user-controlled, truly agentic, and powered by whatever model you trust most.
 
 If you're curious:
 

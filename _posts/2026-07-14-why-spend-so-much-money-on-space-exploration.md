@@ -6,7 +6,7 @@ category: Space
 tags:
   - NASA
 key_points:
-  - "Space exploration is not just about rockets and launches; every dollar spent is invested in Earth's problems."
+  - "Money spent on space exploration also pays for work on problems here on Earth."
   - "NASA's budget is a significant economic driver, supporting hundreds of thousands of jobs and generating tens of billions of dollars annually."
   - "The investment in space exploration leads to numerous"
   - "spinoffs"

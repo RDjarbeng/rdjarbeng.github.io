@@ -70,7 +70,7 @@ Expanding this to $N = 43$ requires numerators and denominators spanning dozens 
 
 ## From cubes to elliptic curves
 
-The reason the sum of two cubes is so profound is that it is not merely an arithmetic curiosity. It is an elliptic curve in disguise.
+The sum of two cubes matters because it is an elliptic curve in disguise.
 
 Through a birational change of variables, the equation $x^3 + y^3 = N$ can be mapped onto the generalized Weierstrass form:
 

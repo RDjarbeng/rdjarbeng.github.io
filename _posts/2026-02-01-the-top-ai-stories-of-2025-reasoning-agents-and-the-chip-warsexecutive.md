@@ -50,7 +50,7 @@ In 2025, AI moved from "System 1" (fast, intuitive chat) to "System 2" (slow, de
 
 **Timeline: February – December 2025**
 
-Coding became the primary domain for "Agentic AI"—systems that don't just suggest text but autonomously execute workflows.
+Coding became the primary domain for "Agentic AI"—systems that carry out multi-step tasks on their own instead of only suggesting text.
 
 *   **February 2025:** Anthropic introduced [Claude Code](https://www.anthropic.com/news), a command-line agent that handled multi-file refactoring and bug fixes, becoming an immediate industry standard.
 *   **April 2025:** [Devin](https://cognition.ai/blog/devin-annual-performance-review-2025) launched, demonstrating an 83% increase in task completion rate over its predecessor. Case studies showed [Devin AI](https://truescho.com/read-blog/3622_devin-ai-autonomous-coding-review-2025.html) handling core ETL migrations for firms like Nubank 12 times more efficiently than human teams.

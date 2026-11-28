@@ -49,7 +49,7 @@ END WRITER NOTE -->
 
 Over the past two years, generative video evolved from erratic, morphing blobs into controllable video synthesis engines. What began on social media as viral novelty clips of static portraits dancing to pop music quickly developed into a sophisticated branch of computer vision. 
 
-Today, creators, animators, and game designers use these platforms not just for short-form entertainment, but for pre-visualization, digital doubles, and automated motion retargeting. Understanding how these tools function requires looking past user interfaces to examine the underlying diffusion architectures.
+Today, creators, animators, and game designers use these platforms for short-form entertainment and also for pre-visualization, digital doubles, and automated motion retargeting. Understanding how these tools function requires looking past user interfaces to examine the underlying diffusion architectures.
 
 ## The Mechanics of Motion Transfer: Kinematics Versus Appearance
 

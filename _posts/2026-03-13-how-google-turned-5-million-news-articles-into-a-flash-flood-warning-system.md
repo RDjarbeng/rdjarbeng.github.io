@@ -126,7 +126,7 @@ Africa remains the clearest gap. As Google's own paper states directly: "Many co
 
 ## Why the Method Matters More Than This One Dataset
 
-The deeper story here is not just flash floods. Google frames Groundsource explicitly as a general methodology. The same pipeline that converted news into flood event data could, in principle, be applied to droughts, landslides, or avalanches: any hazard where decades of physical sensor data simply do not exist.
+The method reaches beyond flash floods. Google frames Groundsource explicitly as a general methodology. The same pipeline that converted news into flood event data could, in principle, be applied to droughts, landslides, or avalanches: any hazard where decades of physical sensor data simply do not exist.
 
 In much of the world, monitoring networks are too expensive to build and maintain. But local journalists have been inadvertently building a global hazard record for decades. With a capable enough AI to extract and validate what they wrote, that record becomes trainable scientific data.
 

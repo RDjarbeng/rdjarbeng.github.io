@@ -50,7 +50,7 @@ Google advertised AI coding with **5-hour reset limits** in its agent-first IDE,
 
 ## The Grand Promise vs. The 120-Hour Reality Check
 
-When Google first launched **Antigravity**, they promised a revolutionary, seamless AI coding experience. It wasn't just billed as a smart auto-complete tool; it was designed to be a full-fledged agentic workspace. Out of the gate, developers were promised the following:
+When Google first launched **Antigravity**, they promised a revolutionary, seamless AI coding experience. It was billed as a full agentic workspace, more than a smart auto-complete tool. Out of the gate, developers were promised the following:
 
 * **A Multi-Model Ecosystem:** The freedom to choose from a variety of top-tier models, including:
     - Gemini 3.1 (High & Low)

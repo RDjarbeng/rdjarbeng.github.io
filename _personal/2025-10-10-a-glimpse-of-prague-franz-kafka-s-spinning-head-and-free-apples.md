@@ -61,7 +61,7 @@ And yes, Kafka is absolutely related to the word **"Kafkaesque"**! This adjectiv
 
 ## Prague's Ancient Astronomical Wonder: The Orloj
 
-Robert also shared a picture of another incredible Prague landmark, the **Astronomical Clock**, known locally as the Orloj, located on the Old Town Hall. This isn't just any clock; it's a masterpiece of medieval engineering and art!
+Robert also shared a picture of another incredible Prague landmark, the **Astronomical Clock**, known locally as the Orloj, located on the Old Town Hall. It's a masterpiece of medieval engineering and art!
 
 ![Astronomical clock in Prague](/assets/images/1000272100.jpg "Astronomical clock in Prague")
 
@@ -71,7 +71,7 @@ And yes, it's absolutely related to zodiac signs! The outer ring of the clock di
 
 ## You Mean Apples Grow on Trees for Free?!
 
-But it wasn't just giant metal heads and ancient clocks today. Later on, Robert saw something that really surprised him: apple trees in a public park, with real, edible apples just hanging there for free.
+Later on, Robert saw something that really surprised him: apple trees in a public park, with real, edible apples just hanging there for free.
 
 ![Apple trees in Prague from Robert](/assets/images/1000268085.jpg "Apple trees in Prague from Robert")
 

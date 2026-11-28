@@ -40,7 +40,7 @@ The final capture, executed by the giant "chopstick" arms of the launch tower, r
 
 This achievement is a monumental step towards the holy grail of rocketry: full and rapid reusability. By catching and reusing the most expensive part of the rocket, SpaceX is drastically cutting the cost of launching payloads (and eventually people) into orbit and beyond.
 
-This isn't just an engineering marvel; it's a critical milestone that breaks down the financial barriers to space exploration. It brings us one giant leap closer to a future where interplanetary travel between Earth, the Moon, and Mars could become routine.
+Reusing boosters this way cuts one of the biggest costs of a launch. It brings us one giant leap closer to a future where interplanetary travel between Earth, the Moon, and Mars could become routine.
 
 ### Watch the Historic Moment
 

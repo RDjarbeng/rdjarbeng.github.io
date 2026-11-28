@@ -57,7 +57,7 @@ If a phone could communicate directly with approaching cars to announce a pedest
 
 ## Visibility Limits: Stopping Distance vs Sight Distance in Fog
 
-The fundamental danger of driving in dense fog is not simply that things look blurry. It is a severe mathematical mismatch between how far ahead a driver can see and the physical distance required to bring a vehicle to a complete stop.
+The danger of driving in dense fog is a mismatch between two distances: how far ahead the driver can see, and how far the car needs to come to a complete stop.
 
 | Vehicle Speed | Reaction Distance (1.5s Perception) | Wet Braking Distance | Total Stopping Distance | Fog Sight Distance (Dense Mist) | Safety Margin |
 | :--- | :--- | :--- | :--- | :--- | :--- |

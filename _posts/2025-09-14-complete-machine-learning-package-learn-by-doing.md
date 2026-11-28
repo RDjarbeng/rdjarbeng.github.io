@@ -40,13 +40,13 @@ Introducing the **Complete Machine Learning Package**, an open-source project de
 
 ## Why This Resource is Different (And Better for Beginners)
 
-This isn't just another list of links. It's a cohesive learning experience built around a core philosophy: **"Learn Machine Learning by understanding and doing."**
+It is a single course built around one idea: **"Learn Machine Learning by understanding and doing."**
 
 Here’s what makes it so effective:
 
 - **Structured, Not Scattered:** The curriculum is laid out in a logical order. You'll build your knowledge brick by brick, ensuring you never feel lost. Each new topic builds upon the last, creating a solid foundation.
-- **Interactive Learning with Notebooks:** The entire package consists of **35 end-to-end Jupyter Notebooks**. This means you don't just read about code; you run it, tweak it, and see the results instantly. It's the most effective way to make concepts stick.
-- **Practical, Not Just Theoretical:** Every notebook is packed with practical examples and focuses on real-world application. You'll learn the skills that are actually used in the industry.
+- **Interactive Learning with Notebooks:** The entire package consists of **35 end-to-end Jupyter Notebooks**. You run the code, change it and see the results straight away. It's the most effective way to make concepts stick.
+- **Practical examples:** Every notebook is packed with practical examples and focuses on real-world application. You'll learn the skills that are actually used in the industry.
 
 ---
 

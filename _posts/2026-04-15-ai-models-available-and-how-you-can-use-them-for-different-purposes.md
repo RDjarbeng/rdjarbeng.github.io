@@ -8,7 +8,7 @@ tags:
 key_points:
   - "Not all AI models are built the same. Some excel at reasoning through complex logic puzzles, while others are masterfully tuned to transcribe audio with near-human accuracy."
   - "Matching the model to the task from the outset avoids unnecessary complexity, sluggish performance, and bloated infrastructure costs later."
-  - "Reasoning models don't just spit out the first word that comes to mind. They 'think' through a problem step-by-step, making them highly capable in mathematics, coding, and logical deduction."
+  - "Reasoning models work through a problem before answering. They 'think' through a problem step-by-step, making them highly capable in mathematics, coding, and logical deduction."
 title: "The Right AI Model for the Job: A Practical Guide"
 image: /assets/images/posts/covers/ai_models_guide_cover.jpg
 image_alt: 'Flat vector illustration of AI model icons on a leaderboard'
@@ -51,7 +51,7 @@ Here is a breakdown of the exact tasks different AI models are best suited for, 
 ---
 
 ## Reasoning
-Reasoning models don't just spit out the first word that comes to mind. They "think" through a problem step-by-step, making them highly capable in mathematics, coding, and logical deduction.
+Reasoning models work through a problem before answering. They "think" through a problem step-by-step, making them highly capable in mathematics, coding, and logical deduction.
 
 **The Models:**
 * **GPT OSS 120B (OpenAI):** A massive open-source model released by OpenAI. At 117 billion parameters, it has the depth required to handle highly complex, multi-hop reasoning tasks with near-frontier accuracy. 

@@ -91,7 +91,7 @@ Because Eleventy supports Liquid natively, virtually all existing markdown posts
 
 ## The architectural solution in Eleventy 3.x
 
-Switching to Eleventy was not just a runtime swap from Ruby to Node.js. It allowed targeted performance optimizations directly in `eleventy.config.js`.
+Switching to Eleventy also moved the site from Ruby to Node.js, which allowed targeted performance optimizations directly in `eleventy.config.js`.
 
 ### 1. In-memory template caching with include_cached
 

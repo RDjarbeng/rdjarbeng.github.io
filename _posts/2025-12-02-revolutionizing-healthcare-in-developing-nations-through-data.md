@@ -50,7 +50,7 @@ This approach is already showing results in various implementations:
 
 By embracing these technological solutions, developing nations can potentially bypass traditional healthcare development stages. This leapfrogging effect could help establish more efficient, accessible, and affordable healthcare systems where they're needed most.
 
-The future of healthcare in developing nations doesn't just lie in adding more doctors. It's about smartly using technology to maximize the impact of existing medical expertise.
+Developing nations need more doctors, and technology can also help the doctors they already have reach more patients.
 
 Reference:
 

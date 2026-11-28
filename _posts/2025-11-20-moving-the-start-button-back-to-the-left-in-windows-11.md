@@ -49,7 +49,7 @@ That’s it! Your Start button and all pinned icons will instantly snap back to 
 
 ### Why Change It?
 
-For many, this isn't just about aesthetics; it's about efficiency. The bottom-left corner is an "infinite target" (mostly). You can throw your mouse cursor into that corner without looking and click, knowing you'll hit the Start button. With a centered taskbar, the position of the Start button shifts depending on how many icons you have open, requiring you to actually *aim* each time.
+For many people the reason is speed. The bottom-left corner is an "infinite target" (mostly). You can throw your mouse cursor into that corner without looking and click, knowing you'll hit the Start button. With a centered taskbar, the position of the Start button shifts depending on how many icons you have open, requiring you to actually *aim* each time.
 
 By moving it back to the left, you regain that consistent anchor point, potentially speeding up your workflow just a tiny bit every time you launch an app.
 

@@ -14,7 +14,7 @@ card_items: []
 category: "Sport"
 ---
 
-Football loves a good full-circle story, and Newcastle United delivered one of the best on March 4, 2026. Newcastle United didn't just beat Manchester United with a 90th-minute winner, they also used a 12-year-old trophy photo to deliver the ultimate social media burn.
+Football loves a good full-circle story, and Newcastle United delivered one of the best on March 4, 2026. Newcastle United beat Manchester United with a 90th-minute winner, then used a 12-year-old trophy photo to deliver the ultimate social media burn.
 
 In a dramatic Premier League clash at St. James' Park, 10-man Newcastle United came from behind (after going down to 10 men in the first half) to beat Manchester United 2-1 with a stunning 90th-minute winner from substitute striker **William Osula**.
 

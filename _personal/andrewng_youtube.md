@@ -41,7 +41,7 @@ The **lecture videos are 100% free on YouTube**. If you want graded assignments 
 
 ## My Take
 
-If you're serious about understanding machine learning (not just using libraries blindly), this is the course to do. Andrew Ng doesn't just show you *how* to run the code, he explains *why* it works. That intuition is what separates someone who can apply ML from someone who can debug and improve it.
+If you're serious about understanding machine learning (not just using libraries blindly), this is the course to do. Andrew Ng shows you *how* to run the code and explains *why* it works. That intuition is what separates someone who can apply ML from someone who can debug and improve it.
 
 ---
 

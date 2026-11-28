@@ -98,7 +98,7 @@ Instead of building their own massive data centers in every city, Nvidia often p
 
 ## Why Technical Readers Should Care: The Optimization Layer
 
-For the technical reader, the real value of Nvidia's API is not just the convenience. It is the integration of **TensorRT**.
+For the technical reader, the main draw of Nvidia's API is its integration of **TensorRT**.
 
 When you run a model on generic hardware, the performance is often suboptimal. Nvidia uses a technology called TensorRT to "compile" these AI models. This process simplifies the mathematical operations within the model without losing accuracy.
 

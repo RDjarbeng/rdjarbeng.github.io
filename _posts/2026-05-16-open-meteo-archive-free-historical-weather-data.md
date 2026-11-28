@@ -58,7 +58,7 @@ content_type: guide
 
 ![Open Meteo Archive: Free Historical Weather Data](/assets/images/posts/covers/open_meteo_cover.jpg)
 
-Have you ever wondered what the weather was exactly like on the day you were born? Or maybe you're building an app that needs to know how much it rained last summer? Weather data isn't just for meteorologists. Whether you are a farmer trying to understand seasonal shifts, a developer building a new weather app, a student studying climate change, or simply a curious hobbyist, having access to reliable past weather data is incredibly useful. 
+Have you ever wondered what the weather was exactly like on the day you were born? Or maybe you're building an app that needs to know how much it rained last summer? Plenty of people besides meteorologists need weather data. Whether you are a farmer trying to understand seasonal shifts, a developer building a new weather app, a student studying climate change, or simply a curious hobbyist, having access to reliable past weather data is incredibly useful. 
 
 The problem is that finding good, free historical weather data can be a massive headache. That's where the **Open-Meteo Archive** comes in. In this post, I'm going to introduce you to this amazing free resource that makes climate data accessible to everyone. We will talk about what makes it so special, the types of weather data you can track, and where you can go to start building with it.
 

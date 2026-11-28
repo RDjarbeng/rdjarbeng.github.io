@@ -40,7 +40,7 @@ category: "Security"
 >
 > The rest of this post is the original from November 2025.
 
-In the vast world of software, a recent conflict has flared up between Google's elite security team and the volunteer maintainers of FFmpeg, a project that powers countless apps you use every day. This isn't just a technical squabble; it's a story about AI, corporate responsibility, and the foundations of the open-source world.
+In the vast world of software, a recent conflict has flared up between Google's elite security team and the volunteer maintainers of FFmpeg, a project that powers countless apps you use every day. The argument is about who should fix bugs that AI tools find in free software that big companies depend on.
 
 What happens when a trillion-dollar company uses advanced AI to find flaws in software run by volunteers? And who is responsible for fixing the mess? Let's break down what happened.
 
