@@ -137,6 +137,10 @@ When wind speed $U$ falls near zero and mixing height $H$ drops twentyfold, the 
 
 The historic Great Smog of London in December 1952 provides a stark illustration of this thermodynamic trap. A persistent anticyclone created a deep radiation inversion over the Thames basin, reducing the mixing height to under sixty meters. Coal smoke from millions of fireplaces and industrial boilers accumulated beneath the stagnant ceiling, resulting in estimated excess mortality exceeding 10,000 deaths over several weeks and prompting modern clean air legislation worldwide.
 
+## A tropical example: Kigali
+
+Inversions are not only a mid-latitude winter problem. Kigali sits in a hilly equatorial region, and a year-long aerosol mass spectrometer study there found that fine particle mass follows the daily rhythm of the boundary layer. Organic aerosol, black carbon and nitrate all peaked between 06:00 and 09:00 and again between 18:00 and 22:00, with a dip at midday. The authors attribute the peaks to traffic, cooking and a shallower boundary layer at night and in the morning, and the annual mean PM1 was 31 ± 15 µg/m³ ([Habineza et al., 2025](https://doi.org/10.5194/acp-25-15953-2025)). The study did not measure inversions or boundary layer height directly, so the shallow-layer explanation comes from the authors' reasoning, not from their own soundings.
+
 ## Modern monitoring and dispersion forecasting
 
 Environmental agencies monitor inversion dynamics using automated atmospheric sounding tools:
