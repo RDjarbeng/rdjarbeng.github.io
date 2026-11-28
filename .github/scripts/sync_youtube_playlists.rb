@@ -105,7 +105,14 @@ Dir.glob("#{COLLECTIONS_DIR}/*.md").each do |file|
   # Extract YAML front matter
   if content =~ /\A(---\s*\n.*?\n?)^((---|\.\.\.)\s*$\n?)/m
     front_matter = YAML.safe_load($1)
-    
+
+    # `sync: false` in a collection's front matter: never import or tag from this playlist.
+    # Use it when the site should keep a hand-picked set (the rest lives on YouTube).
+    if front_matter['sync'] == false
+      puts "Skipping #{front_matter['title']} (sync: false)"
+      next
+    end
+
     playlist_url = front_matter['youtube_playlist_url']
     genre = front_matter['genre'] || 'Other'
     
