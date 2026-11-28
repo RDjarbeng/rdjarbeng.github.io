@@ -350,11 +350,14 @@ function checkPost(file) {
     }
 
     // Negative parallelisms ("not only... but", "it is not that... it is that")
-    if (/\bnot only\b[\s\S]*?\bbut (also)?\b/i.test(line) || /\bit('s| is) not (about|just)[\s\S]*?\bit('s| is)\b/i.test(line)) {
+    // Also "This isn't just X; it's Y", "He didn't just X; he Y", "not merely X, but Y"
+    if (/\bnot only\b[\s\S]*?\bbut (also)?\b/i.test(line) || /\bit('s| is) not (about|just)[\s\S]*?\bit('s| is)\b/i.test(line) ||
+        /\b(isn't|is not|aren't|are not|wasn't|was not|doesn't|don't|didn't) (just|merely|simply)\b/i.test(line) ||
+        /\bnot (just|merely) (a|an|about)\b[^.]*[;,]\s*(it|they|but|he|she)\b/i.test(line)) {
       warnings.push({
         line: lineNum,
         rule: "Negative Parallelism",
-        message: "Negative parallelism ('not only... but' or 'it's not about... it's about') detected (Humanizer §9).",
+        message: "Negative parallelism ('isn't just X, it's Y', 'not only... but', 'it's not about... it's about') detected (Humanizer §9).",
         penalty: 6,
       });
     }
