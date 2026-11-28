@@ -153,9 +153,9 @@ COVERS = {
         "A server rack with status lights beside a clock face with a small slice marked, under the headline 'How many nines is enough?' and the line '99.9% is 9 hours of downtime a year. 99.999% is 5 minutes'",
         "2026-11-28-how-many-nines-what-99-99-percent-availability-means"),
     "power_laws_venture_capital": (
-        "A FEW DEALS MAKE ALL THE RETURNS", "HORSLEY BRIDGE DATA: 6% OF DEALS PRODUCED ABOUT 60% OF RETURNS",
+        "A FEW DEALS MAKE MOST RETURNS", "HORSLEY BRIDGE DATA: 6% OF DEALS PRODUCED ABOUT 60% OF RETURNS",
         art_power_laws, "primaries",
-        "A bar chart with one very tall bar followed by a steep drop to many tiny bars, under the headline 'A few deals make all the returns' and the line 'Horsley Bridge data: 6% of deals produced about 60% of returns'",
+        "A bar chart with one very tall bar followed by a steep drop to many tiny bars, under the headline 'A few deals make most returns' and the line 'Horsley Bridge data: 6% of deals produced about 60% of returns'",
         "2026-11-28-power-laws-in-venture-capital-horsley-bridge-data"),
     "system_design_tricks": (
         "SIX OLD TRICKS BEHIND BIG SYSTEMS", "CACHING, INDIRECTION, BATCHING, REDUNDANCY AND TWO MORE",
