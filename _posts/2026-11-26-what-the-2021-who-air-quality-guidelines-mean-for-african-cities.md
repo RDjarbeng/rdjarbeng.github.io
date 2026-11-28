@@ -153,3 +153,12 @@ For policymakers and researchers in Africa, the guidelines point to four practic
 4. **Treat clean cooking as an outdoor air issue.** Direct climate finance and clean energy subsidies toward LPG and electric induction cooking, because household smoke drives neighborhood pollution too.
 
 The WHO cut the annual PM2.5 guideline in half, to 5 µg/m³, and few African cities will get there soon. They do not have to get there in one jump. The ladder of 35, 25, 15 and 10 µg/m³, then 5, lets a city like Kampala aim first for 35 and count lives saved at every step down.
+
+## Sources
+
+- World Health Organization (2021). [WHO global air quality guidelines: particulate matter (PM2.5 and PM10), ozone, nitrogen dioxide, sulfur dioxide and carbon monoxide](https://www.who.int/publications/i/item/9789240034228). Source for every guideline value and interim target in the tables above.
+- WHO (2021). [Press release: New WHO Global Air Quality Guidelines aim to save millions of lives from air pollution](https://www.who.int/news/item/22-09-2021-new-who-global-air-quality-guidelines-aim-to-save-millions-of-lives-from-air-pollution). Source for the estimate that meeting the PM2.5 guideline could avoid almost 80% of PM2.5-related deaths.
+- Brook, R. D. et al. (2010). [Particulate matter air pollution and cardiovascular disease: an update to the scientific statement from the American Heart Association](https://doi.org/10.1161/CIR.0b013e3181dbece1). Circulation 121. Source for the cardiovascular effects of PM2.5.
+- Orellano, P. et al. (2021). [Short-term exposure to sulphur dioxide (SO2) and all-cause and respiratory mortality: a systematic review and meta-analysis](https://doi.org/10.1016/j.envint.2021.106434). Environment International. Source for the revised 24-hour SO2 guideline.
+- Sharps, K. et al. (2021). [Quantifying the impact of ozone on crops in Sub-Saharan Africa demonstrates regional and local hotspots of production loss](https://doi.org/10.1007/s11356-021-14967-3). Environmental Science and Pollution Research. Source for the 2 to 13% wheat and up to 21% bean yield losses. These are modeled estimates for 2015, not field measurements.
+- Other figures (city averages, monitor counts, local policies) are cited to the news, agency and government pages linked in the text. Those are secondary sources, so treat them as less firm than the studies above.
