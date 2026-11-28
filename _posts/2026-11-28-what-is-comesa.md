@@ -11,6 +11,8 @@ key_points:
   - "Sixteen members take part in its Free Trade Area, which started on 31 October 2000. DRC, Eritrea, Eswatini, Ethiopia and Somalia do not."
   - "COMESA papers put intra-COMESA trade at roughly 7 to 14 percent of the bloc's total trade, against 69 percent within Europe."
   - "For a given shipment, the exporter's proof of origin decides which bloc's rules apply."
+image: /assets/images/posts/covers/comesa_trade_blocs_cover.jpg
+image_alt: "Three overlapping circles with a shipping crate in the middle where they meet, under the headline 'One shipment, three trade blocs' and the line 'Which rules apply when a country is in several trade blocs?'"
 content_type: explainer
 ai_assistance:
   - drafting
@@ -18,6 +20,8 @@ layout: post
 ---
 
 Kenya belongs to the Common Market for Eastern and Southern Africa (COMESA), the East African Community (EAC) and the African Continental Free Trade Area (AfCFTA). It is also in the Tripartite Free Trade Area that links COMESA, the EAC and the Southern African Development Community (SADC).
+
+![Three overlapping circles with a shipping crate in the middle where they meet, under the headline 'One shipment, three trade blocs' and the line 'Which rules apply when a country is in several trade blocs?'](/assets/images/posts/covers/comesa_trade_blocs_cover.jpg)
 
 So when a Kenyan company ships tea to Zambia, which rules apply? This post explains what COMESA is and where it overlaps with the other blocs, then answers that question at the end.
 
