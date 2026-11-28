@@ -1,0 +1,12 @@
+---
+layout: default
+title: Personal drafts
+eleventyExcludeFromCollections: true
+pagination:
+  data: draftPersonal
+  size: 12
+  alias: paged_drafts
+# Built only in the private drafts preview (BUILD_DRAFTS=1) and on the local dev server.
+permalink: "{% if buildDrafts or devReview %}{% if pagination.pageNumber == 0 %}/drafts/personal/{% else %}/drafts/personal/page-{{ pagination.pageNumber | plus: 1 }}/{% endif %}{% else %}false{% endif %}"
+---
+{% include drafts-list.html kind="personal" items=paged_drafts base_url="/drafts/personal/" %}

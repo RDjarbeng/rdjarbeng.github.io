@@ -1133,11 +1133,12 @@ ${jsonLd}
   // BUILD_DRAFTS=1 builds unpublished posts at /drafts/<slug>/ for the private phone preview
   // (.github/workflows/drafts-preview.yml). The live deploy never sets it.
   eleventyConfig.addGlobalData("buildDrafts", process.env.BUILD_DRAFTS === "1");
-  // Card data for the /drafts/ list page (drafts.liquid), newest first. Empty in the live build.
-  eleventyConfig.addGlobalData("draftPosts", () => {
+  // Card data for the drafts list pages, newest first: draftPosts for /drafts/ (drafts.liquid) and
+  // draftPersonal for /drafts/personal/ (drafts-personal.liquid). Empty in the live build.
+  const draftCards = (dir, pre, kind) => {
     if (process.env.BUILD_DRAFTS !== "1" && !devReview) return [];
     const out = [];
-    for (const [dir, pre, kind] of [["_posts", "/drafts/", "Post"], ["_personal", "/drafts/personal/", "Personal"]]) {
+    {
       for (const f of fs.readdirSync(path.join(__dirname, dir))) {
         if (!f.endsWith(".md")) continue;
         const { data: fm, content } = matter(fs.readFileSync(path.join(__dirname, dir, f), "utf8"));
@@ -1156,7 +1157,9 @@ ${jsonLd}
       }
     }
     return out.sort((a, b) => b.date - a.date);
-  });
+  };
+  eleventyConfig.addGlobalData("draftPosts", () => draftCards("_posts", "/drafts/", "Post"));
+  eleventyConfig.addGlobalData("draftPersonal", () => draftCards("_personal", "/drafts/personal/", "Personal"));
   eleventyConfig.addGlobalData("devReview", devReview);
   // Review sets: each Claude session lists the files it is working on in review/sets/<id>.json
   // ({title, session, updated, files[]}, written by scripts/review-set.mjs). /review/ shows each set

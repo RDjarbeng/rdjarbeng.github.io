@@ -1,0 +1,23 @@
+{%- comment -%}
+  Shared body of the drafts list pages (drafts.liquid, drafts-personal.liquid).
+  Options: kind="posts" or "personal", items=the paged drafts, total=all drafts of that kind, base_url.
+{%- endcomment -%}
+<h1>Drafts</h1>
+<div class="posts-page-intro">
+  Unpublished posts, newest first. These pages exist only in the private preview and on the local dev server, never on rdjarbeng.com.
+</div>
+<p class="drafts-tabs">
+  {% if include.kind == "posts" %}<strong>Technical posts ({{ draftPosts | size }})</strong>{% else %}<a href="{{ '/drafts/' | relative_url }}">Technical posts ({{ draftPosts | size }})</a>{% endif %}
+  &middot;
+  {% if include.kind == "personal" %}<strong>Personal ({{ draftPersonal | size }})</strong>{% else %}<a href="{{ '/drafts/personal/' | relative_url }}">Personal ({{ draftPersonal | size }})</a>{% endif %}
+</p>
+
+<div class="post-list">
+  {% for post in include.items %}
+  {% include post-card.html post=post %}
+  {% endfor %}
+</div>
+
+{% if pagination.pages.size > 1 %}
+{% include pagination_eleventy.html pagination=pagination base_url=include.base_url %}
+{% endif %}
