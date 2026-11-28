@@ -11,6 +11,8 @@ key_points:
   - "A peer-reviewed study estimated about 47,000 hectares of vegetation in southwestern Ghana were converted to mining between 2007 and 2017."
   - "Ghana's Water Company has described river turbidity above 10,000 NTU. The WHO guideline limit is 5 NTU."
   - "Operation Vanguard ran from 2017 until it was suspended in 2021, and in October 2026 President Mahama said illegal miners had entered 48 of Ghana's 288 forest reserves."
+image: /assets/images/posts/covers/galamsey_ghana_cover.jpg
+image_alt: "Forest on one side, open mining pits on the other and a muddy river in front, under the headline 'What galamsey did to Ghana's rivers' and the line 'Illegal gold mining has damaged land and turned rivers muddy'"
 content_type: explainer
 ai_assistance:
   - drafting
@@ -18,6 +20,8 @@ layout: post
 ---
 
 Galamsey is the Ghanaian word for illegal small-scale gold mining. It is a daily subject in Ghanaian news because it damages rivers, farmland and forests at the same time.
+
+![Forest on one side, open mining pits on the other and a muddy river in front, under the headline 'What galamsey did to Ghana's rivers' and the line 'Illegal gold mining has damaged land and turned rivers muddy'](/assets/images/posts/covers/galamsey_ghana_cover.jpg)
 
 Ghana has fought it with soldiers, task forces and licence revocations since 2017. The rivers show whether any of it worked.
 
