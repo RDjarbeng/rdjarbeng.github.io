@@ -23,10 +23,10 @@ Through trial, error, and sheer determination, we see him learn the ways of the 
 
 ## A Message of Growth and Potential
 
-Phil Collins' lyrics are more than just background music; they are a motivational anthem. Lines like *"In learning you will teach, and in teaching you will learn"* perfectly capture the essence of Tarzan's journey. He isn't just surviving in the jungle; he is adapting, innovating, and bridging the gap between his human intellect and his animal upbringing.
+Phil Collins' lyrics work as a motivational anthem. Lines like *"In learning you will teach, and in teaching you will learn"* perfectly capture the essence of Tarzan's journey. He learns to use his human intellect in the jungle he grew up in.
 
 The song's core message—that true strength comes from belief, understanding, and patience—resonates deeply. It reminds us that no matter our beginnings, we all have to climb our own mountains and discover our own potential.
 
 ## Phil Collins' Enduring Legacy
 
-"Son of Man" is yet another testament to why Phil Collins' work on the *Tarzan* soundtrack is so widely celebrated. He didn't just write pop songs to play over the credits; he wrote the internal monologue of the characters. By blending classic rock sensibilities with jungle-inspired rhythms, he created an energetic, timeless track that still makes you want to get up and conquer the day.
+"Son of Man" is yet another testament to why Phil Collins' work on the *Tarzan* soundtrack is so widely celebrated. His songs carry the characters' inner thoughts. By blending classic rock sensibilities with jungle-inspired rhythms, he created an energetic, timeless track that still makes you want to get up and conquer the day.
