@@ -10,6 +10,8 @@ key_points:
   - "Many large systems lean on a small set of old ideas, which Lampson listed as slogans in 1983."
   - "Each trick fixes the problem the last one left behind, and each costs something."
   - "Every idea here has a public, well-documented example, from Facebook's memcache to Spark's lazy transformations."
+image: /assets/images/posts/covers/system_design_tricks_cover.jpg
+image_alt: "A user icon connected through a chain of six boxes to a database, under the headline 'Six old tricks behind big systems' and the line 'Caching, indirection, batching, redundancy and two more'"
 content_type: explainer
 ai_assistance:
   - drafting
@@ -17,6 +19,8 @@ layout: post
 ---
 
 Architecture diagrams can look like a pile of unrelated parts. Many large systems lean on a small set of ideas, and Butler Lampson listed them as slogans in his 1983 paper [Hints for Computer System Design](https://www.cs.princeton.edu/courses/archive/fall15/cos518/papers/hints-design.pdf). The summary figure there includes "Cache answers", "Batch processing" and "Divide and conquer".
+
+![A user icon connected through a chain of six boxes to a database, under the headline 'Six old tricks behind big systems' and the line 'Caching, indirection, batching, redundancy and two more'](/assets/images/posts/covers/system_design_tricks_cover.jpg)
 
 To see how they fit, follow one imaginary app as it grows. It is a photo-sharing site, and the story is a made-up illustration. The examples in each section are real.
 
