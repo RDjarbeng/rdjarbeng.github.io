@@ -677,11 +677,10 @@ pagination:
   data: collections.posts
   size: 10
   reverse: true
-  alias: pagePosts
 ---
 <h1>Blog</h1>
 <ul>
-  {% for post in pagePosts %}
+  {% for post in pagination.items %}
   <li><a href="{{ post.url }}">{{ post.data.title }}</a></li>
   {% endfor %}
 </ul>
@@ -691,6 +690,8 @@ pagination:
   {% if pagination.href.next %}<a href="{{ pagination.href.next }}">Older posts</a>{% endif %}
 </nav>
 ```
+
+The loop reads `pagination.items`, the list of posts on the current page. It stays a list whatever `size` is. (A shortcut you may see elsewhere is `alias`, which gives that list a name of your own. With `size: 1`, though, the alias holds a single post instead of a list, so the loop prints empty bullets. `pagination.items` avoids that.)
 
 **Note on testing pagination:** Because we only have two posts right now, both fit within `size: 10`. Eleventy only renders the "Newer posts" and "Older posts" links when there is an actual next or previous page, so the `<nav class="pager">` block will appear empty for now. To test and see the pagination links immediately, temporarily change `size: 10` to `size: 1` so each post gets its own page.
 
