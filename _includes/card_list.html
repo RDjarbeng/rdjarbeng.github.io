@@ -6,15 +6,13 @@
   </div>
   <div class="concepts-index">
     {% for item in current_cards %}
-    {% assign item_name = item.name | default: item.title %}
-    {% assign item_desc = item.description | default: item.content %}
     <div class="concepts-index__item">
       <div class="concepts-index__meta">
         <h4 class="concepts-index__name">
           {% if item.url %}
-          <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer">{{ item_name }}</a>
+          <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer">{{ item.name }}</a>
           {% else %}
-          {{ item_name }}
+          {{ item.name }}
           {% endif %}
         </h4>
         <div class="concepts-index__tags">
@@ -24,7 +22,7 @@
       </div>
       <div class="concepts-index__content">
         <div class="concepts-index__desc">
-          {{ item_desc | markdownify }}
+          {{ item.description | markdownify }}
         </div>
         {% if item.url %}
         <div class="concepts-index__footer">
