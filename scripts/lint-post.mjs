@@ -363,6 +363,24 @@ function checkPost(file) {
       });
     }
 
+    // Unlinked attribution: a paragraph that reports what someone said or quotes them
+    // must link to the source in that paragraph, otherwise it reads as hearsay.
+    // Generic subjects ("the agent says", "the same passage says") are hypotheticals or
+    // continue a source linked just before, so they don't count.
+    const generic = /\b(agent|model|summary|suite|tests?|passage|it|they|you)\s+(says|said|wrote|claims|reports)\b/i.test(line) ||
+      /\b(I|we|you|only)\s+(say|said|tell|told|wrote)\b/.test(line) || /^#/.test(line);
+    const attributes = !generic && /\b(said|says|saying|told|wrote|writes|posted|tweeted|claimed|claims|quoted|according to|stated|announced|denied|responded|replied)\b/i.test(line);
+    const quotes = /"[^"]{12,}"|“[^”]{12,}”/.test(line);
+    if (attributes && quotes && !/\]\((https?:|\/)/.test(line) && !/^\s*(<!--|\|)/.test(line)) {
+      issues.push({
+        line: lineNum,
+        rule: "Unlinked Attribution",
+        message: "Paragraph quotes or reports what someone said but has no link to the source. Link the post, statement or article inline in this paragraph.",
+        severity: "HIGH",
+        penalty: 15,
+      });
+    }
+
     // Superficial -ing endings at end of clauses
     if (/,\s+(highlighting|underscoring|emphasizing|symbolizing|fostering|showcasing)\b/i.test(line)) {
       warnings.push({
