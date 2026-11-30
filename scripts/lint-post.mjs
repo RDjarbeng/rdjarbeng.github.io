@@ -15,6 +15,7 @@
 
 import fs from "node:fs";
 import path from "node:path";
+import { checkCmsSchema } from "./lib/cms-schema.mjs";
 
 const args = process.argv.slice(2);
 const doFetch = args.includes("--fetch");
@@ -379,6 +380,17 @@ function checkPost(file) {
     warnings.reduce((acc, w) => acc + (w.penalty || 5), 0);
 
   score = Math.max(0, 100 - totalPenalties);
+
+  // CMS schema gate: admin/config.yml is the source of truth for front matter.
+  // A post that breaks it can't be edited safely in the CMS (or doesn't build), so its
+  // score is capped at 30/100 however good the prose is.
+  const cms = checkCmsSchema(file, content);
+  if (cms.problems.length) {
+    for (const p of cms.problems) {
+      issues.push({ rule: "CMS schema", message: p, severity: "CRITICAL", penalty: 0 });
+    }
+    score = Math.min(score, 30);
+  }
   const criticalCount = issues.filter((i) => i.severity === "CRITICAL").length;
   const pass = criticalCount === 0 && (strict ? score >= 90 : score >= 80);
 
