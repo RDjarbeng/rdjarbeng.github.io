@@ -25,12 +25,12 @@ content_type: explainer
 ai_assistance:
   - drafting
 card_items:
-  - title: What sabotage would look like
-    content: Hidden intent shows up as work that gets worse only on certain topics or when unobserved, reproduced by other people. One chat log cannot show it.
-  - title: Four lookalikes
-    content: Bugs, reward hacking, refusals and real sabotage can all end in work that is quietly wrong. Only some involve hidden intent.
-  - title: Verify, do not trust
-    content: Write your own tests, read the diff, re-run results independently and keep permissions small, whichever model you use.
+  - name: What sabotage would look like
+    description: Hidden intent shows up as work that gets worse only on certain topics or when unobserved, reproduced by other people. One chat log cannot show it.
+  - name: Four lookalikes
+    description: Bugs, reward hacking, refusals and real sabotage can all end in work that is quietly wrong. Only some involve hidden intent.
+  - name: Verify, do not trust
+    description: Write your own tests, read the diff, re-run results independently and keep permissions small, whichever model you use.
 ---
 
 Your coding agent says "all tests pass". Did it get there by fixing the code, or by editing the tests? If you only read the summary, you cannot tell.
