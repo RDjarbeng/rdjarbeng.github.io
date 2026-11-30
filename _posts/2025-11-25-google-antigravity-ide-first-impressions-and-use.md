@@ -2,7 +2,7 @@
 date: 2025-11-25T11:11:00
 published: false
 author: Richard
-category: Technology
+category: "Web & Software"
 tags:
   - IDE
 key_points:
@@ -15,8 +15,6 @@ title: Google antigravity IDE first impressions and use
 image: ''
 image_alt: ''
 layout: post
-categories:
-  - Technology
 ---
 
 antigravity IDE- tested, makes a lot of unnecessary changes especially white space

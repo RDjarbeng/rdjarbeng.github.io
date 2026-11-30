@@ -1,9 +1,8 @@
 ---
+category: "Money & Fintech"
 date: 2026-04-28T22:28:00+02:00
 published: false
 author: Richard
-categories:
-  - Venture & Startups
 tags:
   - Ycombinator
 title: "YC's Shopping List: What the World's Top Accelerator Is Begging You to Build in 2025"

@@ -1,9 +1,8 @@
 ---
+category: "Climate & Environment"
 date: 2025-10-16T14:23:00
 published: false
 author: Richard
-categories:
-  - Air Quality
 tags:
   - Air Quality
   - Africa Air Quality

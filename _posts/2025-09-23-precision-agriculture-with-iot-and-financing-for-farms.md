@@ -1,9 +1,8 @@
 ---
+category: "IoT & Hardware"
 date: 2025-09-23T09:42:00
 published: false
 author: Richard
-categories:
-  - IoT & Hardware
 tags:
   - Precision Agriculture
   - IoT

@@ -2,7 +2,7 @@
 date: 2025-10-05T14:26:00
 published: false
 author: Richard
-category: Technology
+category: "Career & Growth"
 tags:
   - Nvidia
   - NVIDIA Developer Program
@@ -25,8 +25,6 @@ image: ''
 image_alt: 'Cover image for Accelerate Your Skills: A Deep Dive into the NVIDIA Developer Program'
 layout: post
 card_items: []
-categories:
-  - Technology
 ---
 
 For anyone involved in technology, from seasoned developers to curious enthusiasts, the name NVIDIA is synonymous with cutting-edge graphics and AI. But beyond the hardware, NVIDIA has cultivated a rich ecosystem for creators and innovators through its **NVIDIA Developer Program**. This post will explore what the program offers, its impact, and what you can learn from their excellent technical blog.

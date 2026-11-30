@@ -1,9 +1,8 @@
 ---
+category: "IoT & Hardware"
 date: 2025-08-11T10:02:00
 published: false
 author: Richard
-categories:
-  - IoT & Hardware
 tags:
   - C-V2X
   - IoT

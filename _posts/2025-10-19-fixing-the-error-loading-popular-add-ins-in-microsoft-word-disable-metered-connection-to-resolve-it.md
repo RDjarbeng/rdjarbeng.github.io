@@ -1,9 +1,8 @@
 ---
+category: "How-to Guides"
 date: 2025-10-19T17:56:00
 published: false
 author: Richard
-categories:
-  - How-to Guides
 tags:
   - Microsoft Word
   - Windows 11

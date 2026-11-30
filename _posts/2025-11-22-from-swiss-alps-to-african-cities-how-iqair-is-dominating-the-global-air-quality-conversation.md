@@ -1,9 +1,8 @@
 ---
+category: "Climate & Environment"
 date: 2025-11-22T17:24:00
 published: false
 author: Richard
-categories:
-  - Climate & Environment
 tags:
   - Air Quality
   - IQAir

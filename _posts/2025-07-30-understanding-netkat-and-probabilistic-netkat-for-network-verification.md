@@ -1,9 +1,8 @@
 ---
+category: "Research & Learning"
 date: 2025-07-30T11:19:00
 published: false
 author: Richard
-categories:
-  - Research & Learning
 tags:
   - NetKAT
   - Formal Verification

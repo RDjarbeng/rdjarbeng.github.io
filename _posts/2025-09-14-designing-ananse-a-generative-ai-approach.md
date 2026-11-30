@@ -1,9 +1,8 @@
 ---
+category: "AI"
 date: 2025-09-14T19:19:00
 published: false
 author: Richard
-categories:
-  - Design
 tags:
   - Ananse
   - Ghana

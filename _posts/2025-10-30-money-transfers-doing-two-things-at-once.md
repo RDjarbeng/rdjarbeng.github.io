@@ -1,9 +1,8 @@
 ---
+category: "Money & Fintech"
 date: 2025-10-30T14:37:00
 published: false
 author: Richard
-categories:
-  - Money & Fintech
 tags:
   - Money Transfers
   - Banking

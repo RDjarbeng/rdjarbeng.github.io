@@ -1,9 +1,8 @@
 ---
+category: "AI"
 date: 2025-09-24T10:30:00
 published: false
 author: Richard
-categories:
-  - AI
 tags:
   - AI
   - GenAI

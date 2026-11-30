@@ -1,9 +1,8 @@
 ---
+category: "IoT & Hardware"
 date: 2025-09-21T10:21:00
 published: false
 author: Richard
-categories:
-  - IoT & Hardware
 tags:
   - Apple Silicon
   - MacBook Pro

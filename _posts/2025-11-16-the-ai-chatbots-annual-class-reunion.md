@@ -1,9 +1,8 @@
 ---
+category: "AI"
 date: 2025-11-16T13:36:00
 published: false
 author: Richard
-categories:
-  - AI
 tags:
   - AI
 key_points:

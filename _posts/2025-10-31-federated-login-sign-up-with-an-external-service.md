@@ -1,9 +1,8 @@
 ---
+category: "Security"
 date: 2025-10-31T18:28:00
 published: false
 author: Richard
-categories:
-  - Security
 tags:
   - Security
   - Authentication

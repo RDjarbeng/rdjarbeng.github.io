@@ -1,9 +1,8 @@
 ---
+category: "AI"
 date: 2025-09-19T00:14:00
 published: false
 author: Richard
-categories:
-  - AI
 tags:
   - Agent57
   - Reinforcement Learning
