@@ -32,7 +32,14 @@ function postUrl(filePath) {
 const abs = (u) => (/^\//.test(u) && !u.startsWith("//") ? SITE + u : u);
 
 const raw = fs.readFileSync(file, "utf8");
-const { data: fm, content } = matter(raw);
+const { data: postFm, content: postBody } = matter(raw);
+// --body-file=<adapted.md>: upload an adapted version. Its body replaces the post's; its front matter
+// may override title, description and tags. canonical_url and the cover still come from the post.
+const bodyArg = args.find((a) => a.startsWith("--body-file="));
+const adapted = bodyArg ? matter(fs.readFileSync(bodyArg.slice(12), "utf8")) : null;
+const fm = adapted ? { ...postFm, ...Object.fromEntries(["title", "description", "tags"].filter((k) => adapted.data[k]).map((k) => [k, adapted.data[k]])) } : postFm;
+const content = adapted ? adapted.content : postBody;
+if (adapted) delete fm.key_points; // the adaptation decides what goes at the top
 const canonical = postUrl(file);
 const unconverted = [];
 

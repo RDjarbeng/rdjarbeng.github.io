@@ -23,3 +23,17 @@ node scripts/devto-draft.mjs _posts/2026-05-16-open-meteo-archive-free-historica
 - Prints the draft's edit URL.
 
 Medium has no usable API: use Medium's "Import a story" with the post URL.
+
+## Adapted versions (preferred)
+
+Cross-posts should be versions written for dev.to, not copies of the whole post: shorter
+(about 1,200 to 1,800 words), a developer hook, the core explanation and practical tips, and one
+closing line linking the full post. Write them in `devto/<name>.md` (kept out of the build by
+`.eleventyignore`) and upload with:
+
+```bash
+node scripts/devto-draft.mjs _posts/<post>.md --body-file=devto/<name>.md --dry-run
+```
+
+The adapted file's front matter can set `title`, `description` and `tags`; `canonical_url` and the
+cover come from the original post. Use PNG or JPG images: dev.to doesn't render SVG reliably.
