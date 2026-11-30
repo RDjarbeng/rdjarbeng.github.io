@@ -548,7 +548,7 @@ module.exports = function (eleventyConfig) {
 ```
 After this change when you start the server the css should apply and the site should look like this:
 
-![Eleventy starter screenshot after CSS](eleventy _starter_after_css.png)
+![Eleventy starter screenshot after CSS](/assets/images/eleventy-tutorial/eleventy%20_starter_after_css.png)
 
 Docs: [Copy Files to Output](https://www.11ty.dev/docs/copy/), [Sass](https://www.11ty.dev/docs/languages/sass/)
 
@@ -626,7 +626,9 @@ eleventyNavigation:
 
 The only difference on the root page is in the navigation menu, which now includes a Blog link between Home and About because order: 2 places it in the middle.
 
-Click Blog in the menu or navigate to `http://localhost:8080/blog/` to view the post listing.
+Click Blog in the menu or navigate to `http://localhost:8080/blog/` to view the post listing. The screenshot below shows what it should look like: both posts, newest first, each with its date.
+
+![The /blog/ page of the tutorial site listing "A Second Post" (January 22, 2026) above "My First Post" (January 15, 2026), with Home, Blog and About in the menu](/assets/images/eleventy-tutorial/eleventy_starter_blog_listing.png "The blog listing after Section 8")
 
 **Caution:** On Windows, Eleventy's watcher often misses newly created files until a restart. While testing this tutorial on Windows, I experience a bug where `blog` didn't show up in the navigation even aftr a hard refresh until I restarted the server.
 
@@ -689,6 +691,10 @@ pagination:
 **Note on testing pagination:** Because we only have two posts right now, both fit within `size: 10`. Eleventy only renders the "Newer posts" and "Older posts" links when there is an actual next or previous page, so the `<nav class="pager">` block will appear empty for now. To test and see the pagination links immediately, temporarily change `size: 10` to `size: 1` so each post gets its own page.
 
 Left without a custom `permalink` of its own, Eleventy paginates using this template's own path automatically: `/blog/`, `/blog/1/`, `/blog/2/`, and so on. You'll see this in action after we add more posts.
+
+The `size` and `data` keys used above come from the Pagination docs, shown below; the yellow highlight is the passage that explains them.
+
+![Eleventy's Pagination docs with one passage highlighted: pagination is enabled with the data key, and size controls how many items go in each chunk](/assets/images/eleventy-tutorial/src-11ty-pagination.jpg "Eleventy Pagination docs, captured 30 November 2026. Highlight added.")
 
 Docs: [Permalinks](https://www.11ty.dev/docs/permalinks/), [Pagination](https://www.11ty.dev/docs/pagination/), [`get*CollectionItem` filters](https://www.11ty.dev/docs/filters/collection-items/)
 
@@ -792,7 +798,9 @@ Update the `<title>` line in `base.liquid` so it falls back to the tag name on p
 <title>{{ title | default: tag }} - {{ site.title }}</title>
 ```
 
-Each post already links out to its own tags via the tag list added to `post.liquid` back in Section 5.
+Each post already links out to its own tags via the tag list added to `post.liquid` back in Section 5. Click one of those tag links, or open `http://localhost:8080/tags/javascript/`, and you should get a page like the one below.
+
+![The /tags/javascript/ page of the tutorial site, headed “Posts tagged “javascript”” and listing only My First Post](/assets/images/eleventy-tutorial/eleventy_starter_tag_page.png "A tag page after Section 11")
 
 Docs: [Collections](https://www.11ty.dev/docs/collections/), [Pagination](https://www.11ty.dev/docs/pagination/), [`slugify`](https://www.11ty.dev/docs/filters/slugify/)
 
@@ -1071,7 +1079,13 @@ Feed reader apps and browser extensions check for this tag when a user enters yo
 </footer>
 ```
 
-If you need full control over the markup instead, the docs also cover a Manual Template method where you hand-author the XML yourself: [RSS plugin docs](https://www.11ty.dev/docs/plugins/rss/).
+If you need full control over the markup instead, the docs also cover a Manual Template method where you hand-author the XML yourself: [RSS plugin docs](https://www.11ty.dev/docs/plugins/rss/). The screenshot below shows where the docs compare the two methods.
+
+![The Eleventy RSS plugin docs with the line "Virtual templates let you create a feed with a few lines of configuration" highlighted, above the Manual templates option](/assets/images/eleventy-tutorial/src-11ty-rss-virtual-template.jpg "Eleventy RSS plugin docs, captured 30 November 2026. Highlight added.")
+
+To check the feed, open `http://localhost:8080/feed.xml`. Chrome shows the raw XML, like the screenshot below: one `<entry>` per post, newest first.
+
+![The /feed.xml page in Chrome showing the Atom feed: the site title "My Blog", the author, and an entry element for each post with its title, link and date](/assets/images/eleventy-tutorial/eleventy_starter_feed.png "The generated feed.xml")
 
 ***
 
@@ -1110,6 +1124,10 @@ eleventyExcludeFromCollections: true
 - `eleventyExcludeFromCollections: true` prevents the sitemap itself from being listed inside `collections.all`.
 - `collections.all` grabs every generated page (posts, static pages, tag archives).
 - `{% unless entry.data.draft %}` ensures no draft URLs leak into search engines.
+
+Open `http://localhost:8080/sitemap.xml` to check it. The screenshot below shows the result: one `<url>` block per page, each with its address and date.
+
+![The /sitemap.xml page in Chrome listing url elements for the blog posts, the gallery item, the home page, the about page and the blog page, each with a loc and lastmod value](/assets/images/eleventy-tutorial/eleventy_starter_sitemap.png "The generated sitemap.xml")
 
 Once your site is deployed, you can submit `https://yourdomain.com/sitemap.xml` to Google Search Console.
 
@@ -1175,6 +1193,14 @@ eleventyNavigation:
 
 **Important Dev Server Note:** Pagefind runs during `npm run build` when indexing the compiled static files. While developing locally with `npm start`, Pagefind's index is not regenerated on every file save. To test search locally, run `npm run build` first.
 
+The screenshot below shows what `npm run build` prints: Eleventy writes the pages, then Pagefind walks `_site` and builds its index.
+
+![Terminal output of npm run build: Eleventy writes feed.xml, sitemap.xml and the other pages, then Pagefind finds 11 HTML files and indexes 11 pages and 89 words](/assets/images/eleventy-tutorial/eleventy_starter_build_terminal.png "npm run build with Pagefind, shortened")
+
+Then start the server again with `npm start` and open the Search page. Typing a word shows matching posts as you type, as in the screenshot below.
+
+![The tutorial site's Search page with "highlight" typed into the Pagefind search box and the post "Highlighting Code at Build Time" shown as the top result, with the matching word highlighted](/assets/images/eleventy-tutorial/eleventy_starter_search.png "Pagefind search on the tutorial site")
+
 Docs: [Pagefind Documentation](https://pagefind.app/)
 
 ***
@@ -1238,7 +1264,9 @@ Add this section near the bottom of your post layout:
 {% endif %}
 ```
 
-The filter compares the current article's tags against all other posts, calculates an overlap score, orders the matches by relevance, and displays up to 3 recommendations.
+The filter compares the current article's tags against all other posts, calculates an overlap score, orders the matches by relevance, and displays up to 3 recommendations. The screenshot below shows "My First Post" with a Related Articles list under the prev/next link; both other posts share at least one tag with it.
+
+![The My First Post page with a "Related Articles" heading at the bottom listing "Highlighting Code at Build Time" and "A Second Post" with their dates](/assets/images/eleventy-tutorial/eleventy_starter_related.png "Related posts at the end of a post")
 
 Docs: [Custom Filters](https://www.11ty.dev/docs/filters/)
 
@@ -1370,6 +1398,10 @@ function greet(name) {
 }
 ```
 ````
+
+The screenshot below shows that block in a post, rendered with the Prism Tomorrow theme.
+
+![A post titled "Highlighting Code at Build Time" showing the greet function in a dark code block, with keywords, the function name and the template string in different colors](/assets/images/eleventy-tutorial/eleventy_starter_highlight.png "A highlighted code block with the Prism Tomorrow theme")
 
 Docs: [Eleventy Syntax Highlighting Plugin](https://www.11ty.dev/docs/plugins/syntaxhighlight/)
 
