@@ -2136,6 +2136,19 @@ pre.highlight span,
   }
 }
 
+/* Desktop: the open input floats over the nav links to the left of the icon instead of
+   taking layout space. When it took space, the nav wrapped, the form jumped to the next
+   line out from under the mouse, :hover was lost and the input collapsed again (flicker). */
+@media (min-width: 601px) {
+  .header-search-form .search-input {
+    position: absolute;
+    right: 100%;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 5;
+  }
+}
+
 /* Mobile responsive check */
 @media (max-width: 600px) {
   .header-search-form {
