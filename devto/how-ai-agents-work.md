@@ -16,7 +16,7 @@ An hour into a session, I watched my coding agent break a strict rule I had give
 
 The agent wasn't being careless. As far as it could tell, I really hadn't said it. Once you see why, the fix is simple: a matter of where you write things down. My examples come from Claude Code, but Cursor, Copilot, Codex, Gemini CLI and Cline work on the same principle: each rereads a limited window, summarises when it fills, and reloads an instruction file you control.
 
-## The agent doesn't remember. It rereads.
+## The agent rereads everything at every step
 
 A language model keeps nothing between requests. Each time I send a message, Claude Code sends the model the whole conversation so far plus its instructions, and the model writes the next step. For the step after that, all of it is sent again.
 
@@ -37,7 +37,7 @@ Some rough weights (where a number is my estimate, I say so):
 | A 200-line CLAUDE.md | a few thousand (my estimate) |
 | A test run that prints 1 MB of output | 290,000 to 370,000 (my estimate, at roughly 3 characters per token for log text) |
 
-The last row is the one that bites. An hour of chat might add up to tens of thousands of tokens. One noisy test run can outweigh all of it.
+The last row causes most of the trouble: an hour of chat might add up to tens of thousands of tokens, and one noisy test run can outweigh all of it.
 
 ![The same desk after the agent reads a test run that printed 1 MB of output. That output is one wide block covering three full rows, bigger than everything else on the desk put together.](/assets/images/diagrams/context-desk-3.png)
 
@@ -122,10 +122,10 @@ The [best practices page](https://code.claude.com/docs/en/best-practices) says t
 
 When you do compact, give it a focus: `/compact keep the API changes and the test commands` ([best practices](https://code.claude.com/docs/en/best-practices)). Afterwards, ask the agent to list the rules you've given it this session. If one is missing, move it into CLAUDE.md.
 
-## It didn't forget. I never wrote it down.
+## Rules that matter belong in a file
 
 The agent never had a memory to lose. It has a desk it rereads every step, and when the desk fills, the chat gets squeezed into a summary. What survives is what lives in files.
 
-If that rule about the live database matters, it doesn't belong in the chat. It belongs in the file.
+So the rule about the live database goes in CLAUDE.md, where the agent rereads it at every step and after every compaction.
 
 *The full version, with a tool-by-tool comparison, token costs, and why context windows can't just keep growing, is on [my blog](https://rdjarbeng.com/how-ai-agents-work-tokens-context-and-memory/).*
