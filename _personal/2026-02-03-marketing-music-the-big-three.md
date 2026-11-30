@@ -2,7 +2,6 @@
 title: "The Titans of Sound: Inside the Big Three Music Labels"
 date: 2026-02-03
 layout: personal
-author: Richard
 tags: [Music Business, Sony, Universal, Warner, Economics]
 image: /assets/images/music_big_three_cover.jpg
 image_alt: "The Big 3 Music Labels: Universal, Sony, and Warner"

@@ -27,7 +27,6 @@ tags:
 image: /assets/images/durov_mountains.jpg
 image_alt: Cover image for Is this where Durov's French journey began
 layout: personal
-author: Richard
 category: "Internet & Culture"
 ---
 

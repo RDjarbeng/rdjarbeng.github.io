@@ -2,7 +2,6 @@
 title: 'AVATAR: THE LAST AIRBENDER Season 2 Trailer Has been Released - First Look at Toph!'
 date: 2025-12-11T09:54:00
 published: true
-author: Richard
 tags:
   - Toph
   - Avatar
