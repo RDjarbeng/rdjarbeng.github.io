@@ -442,6 +442,11 @@ body {
   line-height: 1.6;
 }
 
+img {
+  max-width: 100%;
+  height: auto;
+}
+
 nav ul {
   display: flex;
   gap: 1rem;
