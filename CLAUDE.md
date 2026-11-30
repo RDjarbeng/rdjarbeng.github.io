@@ -44,3 +44,10 @@ These rules apply when you run from `.github/workflows/maintainer.yml` on a `bug
 - Read a file before editing it, and copy `old_string` from that read exactly.
 - The repo stores text as LF (`.gitattributes`), but older checkouts may still have CRLF on disk.
   If an Edit fails to match, re-read the file instead of guessing at the whitespace.
+
+## Sources in posts
+- Every "X said / wrote / announced" links X's own post or statement in the same paragraph
+  (lint rule "Unlinked Attribution").
+- Show the key sources: `node scripts/screenshot-source.cjs <url> assets/images/posts/<slug>/src-<name>.jpg
+  --text "<passage>"` scrolls to and highlights the passage and adds a dated watermark strip.
+  Caption it "<source>, captured <date>. Highlight added." Do this unasked for sourced posts.
