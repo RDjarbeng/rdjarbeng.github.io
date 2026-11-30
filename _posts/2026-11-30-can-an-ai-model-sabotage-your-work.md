@@ -145,15 +145,14 @@ Back to the green test suite. Episodes like the one in November 2026 will come a
 
 If you do three things, do these: keep the acceptance tests where the agent cannot edit them, read the diff before you trust "all tests pass", and re-run important results yourself from a clean checkout. None of this assumes bad intent. It is the same discipline you would apply to a new contractor whose work you cannot yet judge.
 
-## Postscript, 30 Nov 2026: the market and who checks the labs
+## Postscript, 30 Nov 2026: the market, and who sets the limits
 
 Anthropic listed on the Nasdaq under ANT on 19 November 2026. Per [Al Jazeera](https://www.aljazeera.com/economy/2026/11/19/anthropic-starts-trading-in-the-us-after-blockbuster-ipo), 980 million shares were priced at $83, raising about $81.3 billion, the largest US IPO on record. The stock opened at $111.50 and closed its first day at $97.17. The allegations broke over the US Thanksgiving weekend, about a week after the listing.
 
 <!-- VERIFY: Before publishing, look up the ANT close for Fri 27 Nov and Mon 30 Nov on Nasdaq.com or Reuters/Bloomberg, and say whether anything moved. Figures in my original notes ($91.88 close, +10.98%, market cap, analyst targets) came from a Google AI summary and BingX, so I left them out. -->
 
-My own question was whether Anthropic is a self-appointed police for AI, and what that does to trust. Self-policing gives early, public findings that include unflattering ones about its own models, but the company chooses what to test and publish, while outside testers such as the UK AI Security Institute, the US Center for AI Standards and Innovation and METR can publish results the vendor does not control, though their access to labs is reported to be voluntary. Either way, no outside tester checks your repo.
+The question underneath all this is whether a company like Anthropic should be able to limit what its model does for some kinds of work, such as AI research. Every AI vendor already restricts its models through usage policies, and a customer who disagrees can switch to another model. What made the June 2026 Fable 5 episode contentious was that the limit was applied without telling users: Anthropic's own fix was to make the safeguards "visible". A restriction the user can see is a policy they can argue with or work around. One they cannot see is, from the user's side, hard to tell apart from sabotage, whatever the intent behind it. Who gets to set those limits, and whether they must be disclosed, is a question for users, regulators and the companies themselves, and no outside tester checks your repo either way.
 
-<!-- VERIFY: UK AISI and US CAISI details come from secondary reports (a May 2026 report of CAISI pre-deployment agreements with several labs, and reports that UK testing is voluntary with a statutory bill proposed). Check aisi.gov.uk and nist.gov/caisi, then add links and confirm the voluntary status and METR's role. -->
 
 ## Sources
 
