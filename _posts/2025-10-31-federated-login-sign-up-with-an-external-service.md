@@ -22,11 +22,11 @@ key_points:
   - OAuth 2.0 provides delegated authorization, whereas OpenID Connect adds an identity verification layer issuing signed JSON Web Tokens.
   - Implementations must enforce strict redirect URI matching, dynamic state validation, and proof key code exchanges to prevent token interception.
 card_items:
-  - title: The Federation Triad
+  - name: The Federation Triad
     description: Contrasting the operational roles of User Agents, Relying Parties, and authoritative Identity Providers.
-  - title: Cryptographic Token Proof
+  - name: Cryptographic Token Proof
     description: Verifying asymmetric RSA-2048 and ECDSA signatures on incoming ID tokens using remote JWKS keystores.
-  - title: Defense Against Account Takeover
+  - name: Defense Against Account Takeover
     description: Mitigating identity spoofing caused by trusting unverified email claims across multi-tenant social logins.
 ---
 <!-- WRITER NOTE (for the writer only, remove before publishing)

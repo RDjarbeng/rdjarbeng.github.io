@@ -22,11 +22,11 @@ key_points:
   - Thermal management diverges between a single-fan chassis on the baseline fourteen-inch model and dual-fan cooling loops on Pro and Max configurations.
   - Importing premium developer workstations into African markets introduces twenty to forty percent customs and freight markups above United States retail prices.
 card_items:
-  - title: Silicon Microarchitecture
+  - name: Silicon Microarchitecture
     description: Evaluating wide-decode performance cores, dynamic cache allocation, and memory bandwidth scaling up to 546 GB/s.
-  - title: Thermal Dissipation Dynamics
+  - name: Thermal Dissipation Dynamics
     description: Analyzing centrifugal blower profiles, acoustic noise thresholds, and sustained package power limits under sustained loads.
-  - title: African Procurement Realities
+  - name: African Procurement Realities
     description: Dissecting import tariffs, VAT structures, and freight forwarding routes into Ghana, Nigeria, and Rwanda.
 ---
 <!-- WRITER NOTE (for the writer only, remove before publishing)

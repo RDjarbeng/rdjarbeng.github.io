@@ -22,11 +22,11 @@ key_points:
   - Relational database constraints in legacy core banking engines historically prevented multi-asset account balances.
   - Decoupling messaging from foreign exchange settlement grants consumers capital autonomy and transparent mid-market pricing.
 card_items:
-  - title: The Coupled Transfer Trap
+  - name: The Coupled Transfer Trap
     description: Analyzing how traditional commercial banks extract wide spreads by forcing instant currency liquidation.
-  - title: Vector Ledger Architecture
+  - name: Vector Ledger Architecture
     description: Representing user account balances as multi-dimensional currency vectors rather than single scalar values.
-  - title: Regulatory Surrender Mandates
+  - name: Regulatory Surrender Mandates
     description: Understanding how sovereign central banks restrict foreign currency retention to prevent domestic dollarization.
 ---
 <!-- WRITER NOTE (for the writer only, remove before publishing)

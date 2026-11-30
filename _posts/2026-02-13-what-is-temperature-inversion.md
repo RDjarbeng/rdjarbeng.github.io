@@ -20,12 +20,12 @@ key_points:
   - The positive potential temperature gradient produces a positive Brunt-Väisälä frequency, acting as a stable fluid cap over urban emissions.
   - When the boundary layer mixing height collapses from two kilometers to under one hundred meters, ground-level PM2.5 and nitrogen dioxide reach hazardous concentrations.
 card_items:
-  - title: Negative Lapse Rate Mechanics
-    content: Terrestrial radiative cooling or synoptic subsidence causes temperature to increase with height, eliminating the thermal buoyancy needed for dispersion.
-  - title: Inversion Topography
-    content: Valleys and geographical basins pool cold nocturnal drainage winds, sealing millions of citizens beneath persistent winter pollution lids.
-  - title: Box Model Concentration Surges
-    content: Shrinking the boundary layer mixing height by ninety percent causes local particulate concentrations to multiply tenfold under constant source emissions.
+  - name: Negative Lapse Rate Mechanics
+    description: Terrestrial radiative cooling or synoptic subsidence causes temperature to increase with height, eliminating the thermal buoyancy needed for dispersion.
+  - name: Inversion Topography
+    description: Valleys and geographical basins pool cold nocturnal drainage winds, sealing millions of citizens beneath persistent winter pollution lids.
+  - name: Box Model Concentration Surges
+    description: Shrinking the boundary layer mixing height by ninety percent causes local particulate concentrations to multiply tenfold under constant source emissions.
 ---
 
 Under typical tropospheric conditions, atmospheric air temperature decreases steadily with increasing altitude. Sunlight heats the ground, and the warmed surface transfers sensible heat upward into the air column through conduction and turbulent convection. Because atmospheric pressure falls exponentially with height according to the barometric formula, rising air parcels expand adiabatically and cool. The standard environmental lapse rate averages a decrease of roughly 6.5 degrees Celsius for every 1,000 meters of vertical ascent, as documented by the [NOAA National Weather Service](https://www.weather.gov/jetstream/atmos).

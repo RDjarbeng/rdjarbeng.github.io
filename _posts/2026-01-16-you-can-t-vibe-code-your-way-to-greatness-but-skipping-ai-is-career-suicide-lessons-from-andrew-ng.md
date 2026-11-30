@@ -20,12 +20,12 @@ key_points:
   - Software developers who integrate prompt engineering, retrieval augmented generation, and agentic loops produce significantly more output than manual coders.
   - The premier tier of modern engineering comprises experienced systems architects who embrace AI tools rather than either pure manual coders or superficial prompters.
 card_items:
-  - title: The Limits of Vibe Coding
-    content: Relying strictly on conversational prompts without grasping runtime memory, concurrency, or network protocols leads to brittle, unmaintainable codebases.
-  - title: The 70/30 Knowledge Split
-    content: While rote syntax memorization has lost its competitive edge, systems architecture, distributed consistency, and data structures remain irreplaceable.
-  - title: Modern AI Engineering Stack
-    content: Mastering retrieval augmented generation, test-driven evaluation harnesses, and autonomous tool calling defines the modern technical hiring frontier.
+  - name: The Limits of Vibe Coding
+    description: Relying strictly on conversational prompts without grasping runtime memory, concurrency, or network protocols leads to brittle, unmaintainable codebases.
+  - name: The 70/30 Knowledge Split
+    description: While rote syntax memorization has lost its competitive edge, systems architecture, distributed consistency, and data structures remain irreplaceable.
+  - name: Modern AI Engineering Stack
+    description: Mastering retrieval augmented generation, test-driven evaluation harnesses, and autonomous tool calling defines the modern technical hiring frontier.
 ---
 
 In early 2025, artificial intelligence researcher Andrej Karpathy coined the phrase "vibe coding" to describe an emerging style of software creation: interacting with a large language model purely through conversational English prompts, accepting generated code diffs without reading individual lines, and relying on runtime errors to guide the next iteration. For non-technical creators building weekend prototypes, the approach was revelatory. By communicating intent rather than syntax, functional browser applications and mobile widgets could be assembled in an afternoon.

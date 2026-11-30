@@ -22,11 +22,11 @@ key_points:
   - High-frequency soil permittivity sensors quantify volumetric moisture and nutrient ion concentrations at the root zone.
   - Ground sensor telemetry provides financial institutions with verifiable production data, enabling parametric crop insurance and collateral-free lending.
 card_items:
-  - title: Dielectric Soil Metrology
+  - name: Dielectric Soil Metrology
     description: Applying Topp polynomial equations to convert high-frequency electromagnetic reflectance into volumetric water content.
-  - title: Low-Power Wide-Area Mesh
+  - name: Low-Power Wide-Area Mesh
     description: Utilizing sub-gigahertz LoRaWAN chirped spread spectrum modulation to achieve 15 kilometer transmission radii.
-  - title: Parametric Credit De-Risking
+  - name: Parametric Credit De-Risking
     description: Replacing physical crop inspections with smart contract insurance triggers indexed to automated moisture thresholds.
 ---
 <!-- WRITER NOTE (for the writer only, remove before publishing)

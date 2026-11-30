@@ -20,12 +20,12 @@ key_points:
   - While originally attributed to reducing internal covariate shift, modern optimization proofs show the speedup stems from smoothing the loss landscape.
   - Empirical experimentation routinely outpaces formal mathematical theory across deep learning architecture design.
 card_items:
-  - title: 14.1x Faster Convergence
-    content: Inception reached state of the art accuracy in 2.2 million steps rather than 31 million, unlocking massive computational savings.
-  - title: Normalization Mechanics
-    content: Mini-batch mean and variance calculations stabilize intermediate representations, permitting learning rates up to 30 times higher.
-  - title: Loss Surface Smoothness
-    content: Mathematical analysis proves batch normalization controls the Lipschitz constant of the gradient, preventing gradient explosion.
+  - name: 14.1x Faster Convergence
+    description: Inception reached state of the art accuracy in 2.2 million steps rather than 31 million, unlocking massive computational savings.
+  - name: Normalization Mechanics
+    description: Mini-batch mean and variance calculations stabilize intermediate representations, permitting learning rates up to 30 times higher.
+  - name: Loss Surface Smoothness
+    description: Mathematical analysis proves batch normalization controls the Lipschitz constant of the gradient, preventing gradient explosion.
 ---
 
 Scientific progress advances along two distinct tracks. On one track walks the theoretician, who deduces principles from first principles and predicts physical reality before confirming it through observation. Dmitri Mendeleev exemplified this approach in 1869 when he organized known elements by atomic mass and predicted the precise atomic weight and chemical properties of gallium and germanium years before their physical isolation.

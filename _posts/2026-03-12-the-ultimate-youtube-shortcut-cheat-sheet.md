@@ -20,12 +20,12 @@ key_points:
   - The J-K-L triad originates from professional film editing suites to enable rapid scrubbing without mouse interaction.
   - Number keys 0 through 9 instantly seek to decimal percentages of total video runtime.
 card_items:
-  - title: The Focus Trap Remedy
-    content: The K key acts as a dedicated hardware toggle that controls playback regardless of where user cursor focus resides.
-  - title: Frame-By-Frame Inspection
-    content: Stepping single frames via period and comma reveals microsecond visual details in technical tutorials and sports footage.
-  - title: Fine-Grained Speed Overrides
-    content: While standard keyboard shortcuts adjust velocity up to 2.0x, browser console scripts can unlock arbitrary playback rates.
+  - name: The Focus Trap Remedy
+    description: The K key acts as a dedicated hardware toggle that controls playback regardless of where user cursor focus resides.
+  - name: Frame-By-Frame Inspection
+    description: Stepping single frames via period and comma reveals microsecond visual details in technical tutorials and sports footage.
+  - name: Fine-Grained Speed Overrides
+    description: While standard keyboard shortcuts adjust velocity up to 2.0x, browser console scripts can unlock arbitrary playback rates.
 ---
 
 Navigating long-form technical lectures, software tutorials, and scientific demonstrations on YouTube using a mouse is inefficient. Scrubbing through a progress bar by hand frequently skips critical timestamps or causes unwanted page buffering.

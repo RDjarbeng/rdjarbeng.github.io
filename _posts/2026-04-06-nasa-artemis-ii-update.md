@@ -20,12 +20,12 @@ key_points:
   - The mission concluded with high-speed skip atmospheric reentry and recovery in the Pacific Ocean.
   - Telemetry and operational data from Artemis II establish the baseline for the Artemis III human landing at the lunar South Pole.
 card_items:
-  - title: Free-Return Orbital Mechanics
-    content: A figure-eight gravity assist carried the Orion spacecraft around the lunar far side without requiring retrograde orbital insertion burns.
-  - title: Integrated Image Archives
-    content: Ten dedicated media galleries document launch operations, crew milestones, and high-resolution lunar photography.
-  - title: Path to Artemis III
-    content: Successful deep-space systems validation paves the way for human surface landings using the Starship Human Landing System.
+  - name: Free-Return Orbital Mechanics
+    description: A figure-eight gravity assist carried the Orion spacecraft around the lunar far side without requiring retrograde orbital insertion burns.
+  - name: Integrated Image Archives
+    description: Ten dedicated media galleries document launch operations, crew milestones, and high-resolution lunar photography.
+  - name: Path to Artemis III
+    description: Successful deep-space systems validation paves the way for human surface landings using the Starship Human Landing System.
 ---
 
 NASA's Artemis II mission restored human deep-space exploration beyond low Earth orbit for the first time since the Apollo 17 lunar landing in December 1972. Operating the Space Launch System (SLS) Block 1 rocket and the crewed Orion spacecraft, the ten-day flight carried four astronauts on a figure-eight trajectory around the Moon and returned them safely to Earth.

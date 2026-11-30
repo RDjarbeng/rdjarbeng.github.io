@@ -22,11 +22,11 @@ key_points:
   - Microsoft Office respects Network List Manager policies by suppressing non-essential HTTP catalog queries within Edge WebView2.
   - Toggling connection cost to unrestricted via Windows Settings or PowerShell immediately restores AppSource store connectivity.
 card_items:
-  - title: The NLM Cost Engine
+  - name: The NLM Cost Engine
     description: How the Windows Network List Manager signals WinINet to throttle background catalog requests on cellular interfaces.
-  - title: PowerShell Remediation
+  - name: PowerShell Remediation
     description: Using administrative NetConnectionProfile cmdlets to inspect and clear metered flags programmatically.
-  - title: WebView2 Store Pipeline
+  - name: WebView2 Store Pipeline
     description: Diagnosing how Office.js runtimes communicate with remote AppSource XML manifests over WinHTTP.
 ---
 

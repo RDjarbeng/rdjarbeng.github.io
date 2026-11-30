@@ -20,12 +20,12 @@ key_points:
   - Spectral indices like the Normalized Difference Vegetation Index and Normalized Difference Built-up Index provide strong predictive signals for surface temperature.
   - Rapid iteration with LightGBM regressors and spatial block cross-validation yielded competitive leaderboard scores within hours of the deadline.
 card_items:
-  - title: Urban Thermodynamics
-    content: Replacing natural vegetative canopies with low-albedo asphalt and dense concrete creates microclimatic heat domes exceeding surrounding rural temperatures by up to seven degrees Celsius.
-  - title: Spatial Leakage Mitigation
-    content: Partitioning training folds into discrete geographic blocks prevents spatial autocorrelation from producing artificially optimistic cross-validation metrics.
-  - title: Spectral Feature Engineering
-    content: Combining multispectral bands into normalized difference indices captures the inverse relationship between photosynthetic transpiration and thermal retention.
+  - name: Urban Thermodynamics
+    description: Replacing natural vegetative canopies with low-albedo asphalt and dense concrete creates microclimatic heat domes exceeding surrounding rural temperatures by up to seven degrees Celsius.
+  - name: Spatial Leakage Mitigation
+    description: Partitioning training folds into discrete geographic blocks prevents spatial autocorrelation from producing artificially optimistic cross-validation metrics.
+  - name: Spectral Feature Engineering
+    description: Combining multispectral bands into normalized difference indices captures the inverse relationship between photosynthetic transpiration and thermal retention.
 ---
 <!-- WRITER NOTE (for the writer only, remove before publishing)
 Original draft, kept so you remember where this post was going:

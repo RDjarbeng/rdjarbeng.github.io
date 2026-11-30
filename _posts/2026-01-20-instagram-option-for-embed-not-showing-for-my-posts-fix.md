@@ -20,12 +20,12 @@ key_points:
   - Enabling Website Embeds restores the Embed button inside both mobile and web share sheets.
   - Web developers can fetch embed payloads programmatically using Meta Graph API oEmbed endpoints and process dynamic containers in single-page apps.
 card_items:
-  - title: Mobile Permission Toggle
-    content: Navigate to Settings, tap Sharing and reuse, and toggle Allow people to embed your posts or reels to On.
-  - title: Account Restriction Auditing
-    content: Check Professional Dashboard settings to ensure age limits or geographic restrictions are not blocking unauthenticated viewers.
-  - title: Developer oEmbed Integration
-    content: Use the Meta Graph API oEmbed endpoint to retrieve compliant iframe markup and initialize window.instgrm.Embeds.process().
+  - name: Mobile Permission Toggle
+    description: Navigate to Settings, tap Sharing and reuse, and toggle Allow people to embed your posts or reels to On.
+  - name: Account Restriction Auditing
+    description: Check Professional Dashboard settings to ensure age limits or geographic restrictions are not blocking unauthenticated viewers.
+  - name: Developer oEmbed Integration
+    description: Use the Meta Graph API oEmbed endpoint to retrieve compliant iframe markup and initialize window.instgrm.Embeds.process().
 ---
 <!-- WRITER NOTE (for the writer only, remove before publishing)
 Original draft, kept so you remember where this post was going:

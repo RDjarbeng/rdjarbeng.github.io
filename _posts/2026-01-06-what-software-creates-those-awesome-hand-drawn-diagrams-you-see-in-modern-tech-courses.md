@@ -20,12 +20,12 @@ key_points:
   - The tldraw canvas engine computes pressure-sensitive polygon outlines around parametric splines, offering smooth handwriting dynamics.
   - Technical educators produce step-by-step video lessons by grouping canvas elements and recording incremental reveals in OBS Studio.
 card_items:
-  - title: Algorithmic Sketching
-    content: Rather than drawing manual strokes with a stylus, engines like Rough.js perturb straight geometric paths into organic hand-drawn lines on HTML5 canvas.
-  - title: Progressive Layering
-    content: Structuring infrastructure components into hierarchical groups permits educators to reveal complex topologies one subsystem at a time.
-  - title: Production Pipeline
-    content: Combining open-source whiteboards with OBS Studio screen capture and DaVinci Resolve produces studio-grade lectures without motion graphics software.
+  - name: Algorithmic Sketching
+    description: Rather than drawing manual strokes with a stylus, engines like Rough.js perturb straight geometric paths into organic hand-drawn lines on HTML5 canvas.
+  - name: Progressive Layering
+    description: Structuring infrastructure components into hierarchical groups permits educators to reveal complex topologies one subsystem at a time.
+  - name: Production Pipeline
+    description: Combining open-source whiteboards with OBS Studio screen capture and DaVinci Resolve produces studio-grade lectures without motion graphics software.
 ---
 
 Anyone who has followed contemporary cloud computing courses, DevOps walkthroughs, or system design breakdowns over recent years has likely encountered a distinct visual style. Technical educators like Adrian Cantrill, ByteByteGo, and modern engineering YouTubers have largely abandoned corporate PowerPoint decks and sterile Visio charts. In their place stands an engaging, sketch-driven visual language: slightly wobbly rectangular borders, hand-written typography, custom cloud vendor icons, and progressive step-by-step reveals that unpack complex distributed systems piece by piece.

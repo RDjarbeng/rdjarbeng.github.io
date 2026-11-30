@@ -20,12 +20,12 @@ key_points:
   - Some platforms hardcode distribution multipliers directly into candidate retrieval pipelines for paid subscribers.
   - Boosting content that lacks organic retention damages long-term algorithmic baselines by attracting low-intent traffic.
 card_items:
-  - title: Dual-Stream Feed Ranking
-    content: Multi-task neural rankers combine predicted completion rates with expected cost-per-mille ad bids to balance user retention and revenue.
-  - title: Platform Boost Mechanics
-    content: Native tools like TikTok Promote, Meta Post Boosting, and LinkedIn Thought Leader Ads inject content directly into target auctions.
-  - title: The Audience Contamination Trap
-    content: Paying for initial impressions on weak creative dilutes core audience engagement signals, impairing future organic discovery.
+  - name: Dual-Stream Feed Ranking
+    description: Multi-task neural rankers combine predicted completion rates with expected cost-per-mille ad bids to balance user retention and revenue.
+  - name: Platform Boost Mechanics
+    description: Native tools like TikTok Promote, Meta Post Boosting, and LinkedIn Thought Leader Ads inject content directly into target auctions.
+  - name: The Audience Contamination Trap
+    description: Paying for initial impressions on weak creative dilutes core audience engagement signals, impairing future organic discovery.
 ---
 <!-- WRITER NOTE (for the writer only, remove before publishing)
 Original draft, kept so you remember where this post was going:

@@ -20,12 +20,12 @@ key_points:
   - Linux utilizes POSIX inode unlinking to replace running shared libraries on disk without terminating active processes.
   - Modern platforms deploy dual-slot A/B system partitions and memory-level hotpatching to eliminate user interruptions entirely.
 card_items:
-  - title: Win32 File Locking
-    content: When a process loads an executable image into memory, Windows locks the disk binary, deferring file writes until the system restarts.
-  - title: POSIX Inode Replacement
-    content: Unix file systems allow unlinking active binaries from directory trees, permitting package managers to write patches while running software continues uninterrupted.
-  - title: Seamless A/B Partitions
-    content: Android and ChromeOS flash dormant partition slots in the background, making system upgrades as brief as a standard ten-second device restart.
+  - name: Win32 File Locking
+    description: When a process loads an executable image into memory, Windows locks the disk binary, deferring file writes until the system restarts.
+  - name: POSIX Inode Replacement
+    description: Unix file systems allow unlinking active binaries from directory trees, permitting package managers to write patches while running software continues uninterrupted.
+  - name: Seamless A/B Partitions
+    description: Android and ChromeOS flash dormant partition slots in the background, making system upgrades as brief as a standard ten-second device restart.
 ---
 <!-- WRITER NOTE (for the writer only, remove before publishing)
 Original draft, kept so you remember where this post was going:

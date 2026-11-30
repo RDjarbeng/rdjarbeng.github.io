@@ -23,11 +23,11 @@ key_points:
   - SWIFT functions strictly as a secure messaging transport rather than a settlement clearinghouse.
   - Modern remittance aggregators eliminate cross-border wire delays by operating local liquidity pools connected via double-entry ledger netting.
 card_items:
-  - title: Messaging versus Settlement
+  - name: Messaging versus Settlement
     description: Understanding the separation between SWIFT payment instructions and central bank gross settlement systems.
-  - title: Liquidity Pool Netting
+  - name: Liquidity Pool Netting
     description: How international remittance networks match internal bilateral cash flows without triggering foreign exchange wires.
-  - title: Telecom Signaling Rails
+  - name: Telecom Signaling Rails
     description: Mobile money architectures leverage SS7 USSD sessions and ISO 8583 financial switches to bank rural populations.
 ---
 <!-- WRITER NOTE (for the writer only, remove before publishing)

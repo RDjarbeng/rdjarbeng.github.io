@@ -21,11 +21,11 @@ key_points:
   - Demographic scale bears almost no correlation to currency market turnover due to sovereign capital controls and international reserve dynamics.
   - Physical banknote geometry reflects cultural engineering, contrasting uniform US Dollar notes with tiered European and Swiss denominations.
 card_items:
-  - title: The Two-Hundred Percent Rule
+  - name: The Two-Hundred Percent Rule
     description: Understanding why foreign exchange turnover tallies sum to 200 percent across bilateral settlement pairs.
-  - title: The Demographic Disconnect
+  - name: The Demographic Disconnect
     description: Analyzing why nations with massive populations like India and Nigeria command tiny shares of global FX transactions.
-  - title: Continuous Linked Settlement
+  - name: Continuous Linked Settlement
     description: How the CLS payment-versus-payment engine mitigates Herstatt settlement risk across seventeen member currencies.
 ---
 <!-- WRITER NOTE (for the writer only, remove before publishing)

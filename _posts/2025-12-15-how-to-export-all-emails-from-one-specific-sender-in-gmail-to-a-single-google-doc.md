@@ -21,12 +21,12 @@ key_points:
   - Regular expression filters remove repeated blockquotes from replies, preventing bloated duplicate text across multi-turn exchanges.
   - Users can revoke script OAuth permissions immediately following compilation through the Google Account security dashboard.
 card_items:
-  - title: In-Account Execution
-    content: The script executes entirely within the Google cloud runtime under your existing credentials, ensuring complete data confidentiality.
-  - title: Thread Deduplication
-    content: Automated regex patterns strip nested reply headers and quoted text to produce a concise, chronological transcript.
-  - title: Custom Drive Routing
-    content: Setting a target parent folder ID places the generated archive directly into a designated project directory in Google Drive.
+  - name: In-Account Execution
+    description: The script executes entirely within the Google cloud runtime under your existing credentials, ensuring complete data confidentiality.
+  - name: Thread Deduplication
+    description: Automated regex patterns strip nested reply headers and quoted text to produce a concise, chronological transcript.
+  - name: Custom Drive Routing
+    description: Setting a target parent folder ID places the generated archive directly into a designated project directory in Google Drive.
 ---
 
 Archiving every email from a specific contact, whether for legal discovery, project retrospectives, tax audits, or client handover records, is a common administrative requirement. While Gmail provides search operators and full account export via Google Takeout, it lacks a native feature to export correspondence from a single sender into a consolidated, formatted text document.

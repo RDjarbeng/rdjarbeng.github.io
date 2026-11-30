@@ -21,12 +21,12 @@ key_points:
   - Ground-level ozone forms quickly under strong sun and fire smoke, and it damages crops as well as lungs.
   - Interim targets give African cities steps they can reach now, each with a health gain, before the final guideline.
 card_items:
-  - title: PM2.5 guideline halved
-    content: The annual PM2.5 guideline fell from 10 to 5 µg/m³ because studies found health damage at levels once considered safe.
-  - title: Particles reach the blood
-    content: Fine particles get past the lung's defenses, and the smallest may enter the bloodstream, where they help stiffen blood vessels and make clots more likely.
-  - title: Targets in steps
-    content: Interim targets of 35, 25, 15 and 10 µg/m³ give cities with dirty air milestones they can actually reach.
+  - name: PM2.5 guideline halved
+    description: The annual PM2.5 guideline fell from 10 to 5 µg/m³ because studies found health damage at levels once considered safe.
+  - name: Particles reach the blood
+    description: Fine particles get past the lung's defenses, and the smallest may enter the bloodstream, where they help stiffen blood vessels and make clots more likely.
+  - name: Targets in steps
+    description: Interim targets of 35, 25, 15 and 10 µg/m³ give cities with dirty air milestones they can actually reach.
 ---
 
 In September 2021 the [World Health Organization](https://www.who.int/publications/i/item/9789240034228) updated its Global Air Quality Guidelines for the first time in sixteen years. The headline change is that the recommended annual average for fine particles (PM2.5) dropped by half, from 10 to 5 micrograms per cubic meter (µg/m³). The reason is simple: the evidence now shows heart and lung damage at concentrations well below what the 2005 guidelines treated as acceptable.

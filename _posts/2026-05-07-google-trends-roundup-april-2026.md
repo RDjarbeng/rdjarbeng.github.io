@@ -20,12 +20,12 @@ key_points:
   - Multilingual search queries require semantic concept clustering rather than literal token-by-token translation.
   - Programmatic time series retrieval requires careful anchoring to prevent normalization distortion across dates.
 card_items:
-  - title: Relative Search Volume Math
-    content: Normalization scales raw query counts against total regional searches to produce comparable 0 to 100 indices.
-  - title: Regional Query Clusters
-    content: North America emphasized AI developer tools while West Africa concentrated on cross-border payment corridors and energy resilience.
-  - title: Multilingual Semantic Mapping
-    content: Analyzing non-English search volume demands topic entity identification to avoid losing colloquial local vocabulary.
+  - name: Relative Search Volume Math
+    description: Normalization scales raw query counts against total regional searches to produce comparable 0 to 100 indices.
+  - name: Regional Query Clusters
+    description: North America emphasized AI developer tools while West Africa concentrated on cross-border payment corridors and energy resilience.
+  - name: Multilingual Semantic Mapping
+    description: Analyzing non-English search volume demands topic entity identification to avoid losing colloquial local vocabulary.
 ---
 <!-- WRITER NOTE (for the writer only, remove before publishing)
 Original draft, kept so you remember where this post was going:

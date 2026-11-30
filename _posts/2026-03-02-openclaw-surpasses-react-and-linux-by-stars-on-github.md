@@ -20,12 +20,12 @@ key_points:
   - The milestone marks a structural transition from declarative UI component engineering to autonomous agent orchestration.
   - Hyper-iterative development velocity highlights the compounding advantage of using agents to build agent software.
 card_items:
-  - title: The GitHub Star Barometer
-    content: While stars do not measure enterprise runtime deployments, they serve as a reliable leading indicator of developer attention and hobbyist momentum.
-  - title: The Velocity Differential
-    content: A small open-source collective shipping 90 commits daily outpaced corporate committee release cadences.
-  - title: The New Substrate
-    content: Developer attention shifted from manual UI state reconciliation to autonomous Model Context Protocol tool execution.
+  - name: The GitHub Star Barometer
+    description: While stars do not measure enterprise runtime deployments, they serve as a reliable leading indicator of developer attention and hobbyist momentum.
+  - name: The Velocity Differential
+    description: A small open-source collective shipping 90 commits daily outpaced corporate committee release cadences.
+  - name: The New Substrate
+    description: Developer attention shifted from manual UI state reconciliation to autonomous Model Context Protocol tool execution.
 ---
 <!-- WRITER NOTE (for the writer only, remove before publishing)
 Original draft, kept so you remember where this post was going:
