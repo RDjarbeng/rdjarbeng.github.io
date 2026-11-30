@@ -13,7 +13,7 @@ title: "The Hidden Cost of Poor Indoor Air: Fact-Checking Pediatric Health and C
 image: /assets/images/posts/covers/pediatric_indoor_air_quality_cover.jpg
 image_alt: Infographic showing classroom CO2 concentration curves, neurotoxicant pathways, and ventilation standards for pediatric learning environments
 layout: post
-description: A fact-check of four claims about indoor air and children: classroom ventilation and test scores, lead and development, secondhand smoke and ear disease, and asthma absences.
+description: "A fact-check of four claims about indoor air and children: classroom ventilation and test scores, lead and development, secondhand smoke and ear disease, and asthma absences."
 key_points:
   - Classrooms with lower ventilation rates have lower standardized test pass rates (2.9% fewer passing math per liter per second per person less), an association from 100 US classrooms.
   - The claim about developmental and motor disabilities is misleading as worded; the supported version is about lead exposure from all routes, not stuffy air.
