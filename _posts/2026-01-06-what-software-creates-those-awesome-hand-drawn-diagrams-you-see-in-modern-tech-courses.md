@@ -30,7 +30,7 @@ card_items:
 
 Anyone who has followed contemporary cloud computing courses, DevOps walkthroughs, or system design breakdowns over recent years has likely encountered a distinct visual style. Technical educators like Adrian Cantrill, ByteByteGo, and modern engineering YouTubers have largely abandoned corporate PowerPoint decks and sterile Visio charts. In their place stands an engaging, sketch-driven visual language: slightly wobbly rectangular borders, hand-written typography, custom cloud vendor icons, and progressive step-by-step reveals that unpack complex distributed systems piece by piece.
 
-This visual transformation is not an accident of graphic design. It reflects deliberate cognitive engineering. Understanding the software tools and rendering mathematics behind this style allows developers and instructors to replicate this aesthetic across their own technical documentation and video presentations.
+This visual change is a deliberate choice about how people take in information. Understanding the software tools and rendering mathematics behind this style allows developers and instructors to replicate this aesthetic across their own technical documentation and video presentations.
 
 | Diagramming Paradigm | Era & Representative Software | Cognitive & Visual Characteristics |
 | :--- | :--- | :--- |

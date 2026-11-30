@@ -132,7 +132,7 @@ Every prime in this demonstrated family is provably the sum of two rational cube
 
 ## Compiling number theory in Lean 4
 
-The decisive characteristic of this work is that the proof was not presented in informal mathematical English. It was coded in Lean 4.
+The decisive characteristic of this work is that the proof was written in Lean 4 rather than informal mathematical English.
 
 Algebraic geometry is notorious for lengthy, multi-layered deductions where minor sign errors, unverified field extensions, or incorrect branch cuts can invalidate an entire thesis. By constructing the proof within Lean 4, every lemma was verified against the Lean mathematical library (Mathlib).
 

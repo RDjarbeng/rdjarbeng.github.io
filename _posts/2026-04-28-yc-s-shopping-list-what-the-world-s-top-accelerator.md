@@ -22,7 +22,7 @@ _Primary Source:_ [_ycombinator.com/rfs_](https://www.ycombinator.com/rfs) _,  S
 
 ## TL;DR
 
-Y Combinator's Request for Startups (RFS) is their public wishlist, the ideas they _actively want_ founders to pitch. Think of it as a cheat code: you don't have to guess what YC wants to fund. They tell you.
+Y Combinator's Request for Startups (RFS) is their public wishlist, the ideas they _actively want_ founders to pitch.
 
 If you don't want to read, but query the list  to see whether it has what you're looking for I built an app for that, because you're not the only lazy person.  You can just search for what you need. I'm implementing a chat functionality so you can simply discuss with an LLM. https://ycombinator-rfs.netlify.app/
 
@@ -435,7 +435,7 @@ _Source:_ [_ycombinator.com/rfs_](https://www.ycombinator.com/rfs) _| Analysis c
 
 ## TL;DR
 
-Y Combinator's Request for Startups (RFS) is their public wishlist, the ideas they _actively want_ founders to pitch them. Think of it as a cheat code: you don't have to guess what YC wants to fund. They tell you outright.
+Y Combinator's Request for Startups (RFS) is their public wishlist, the ideas they _actively want_ founders to pitch them.
 
 The 2025 edition is the most AI-saturated in YC history (\~70% of categories have an explicit AI component), but it's also the most _physical_, robotics, defense, energy, construction, and biotech all have dedicated slots. The message is clear: **software is eating the world, but AI is now eating software, and the next frontier is atoms, not just bits.**
 
