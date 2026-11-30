@@ -1004,3 +1004,4 @@ https://unsloth.ai/docs
 - [ ] Conversation model trained only on speech
 https://block.xyz/dessa
 - [ ] Paper: A FIX FOR SOFTMAX AND CROSS-ENTROPY, has this been implemented in pytorch and the other places it's used?
+- [ ] Paper: Training language models to follow instructions with human feedback - can we replicate this with a 2B parameter model or less?
