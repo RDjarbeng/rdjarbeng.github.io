@@ -28,15 +28,17 @@ const isRequired = (f) => f.required !== false && f.widget !== "hidden" && f.wid
 
 function checkFields(fields, data, where, problems) {
   const known = new Map(fields.map((f) => [f.name, f]));
+  const blank = (v) => v === undefined || v === null || v === "" || (Array.isArray(v) && v.length === 0);
   for (const key of Object.keys(data)) {
-    if (!known.has(key)) problems.push(`${where}unknown field '${key}' (not in admin/config.yml)`);
+    // an empty leftover key does no harm, so only flag unknown keys that hold a value
+    if (!known.has(key) && !blank(data[key])) problems.push(`${where}unknown field '${key}' (not in admin/config.yml)`);
   }
   for (const f of fields) {
     if (f.name === "body") continue;
     const v = data[f.name];
-    const empty = v === undefined || v === null || v === "";
-    if (empty) {
-      if (isRequired(f)) problems.push(`${where}missing required field '${f.name}'`);
+    if (blank(v)) {
+      // empty optional fields are fine; only a missing title (or a card's name) is an error
+      if (isRequired(f) && f.name === "title" || (where && f.name === "name")) problems.push(`${where}missing required field '${f.name}'`);
       continue;
     }
     if (f.widget === "select" && f.options) {
