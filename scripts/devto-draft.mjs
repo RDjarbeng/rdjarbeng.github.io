@@ -109,8 +109,7 @@ function report() {
 }
 
 if (dryRun) {
-  const shown = { ...article, body_markdown: article.body_markdown.length > 1500 ? article.body_markdown.slice(0, 1500) + `\n...[${article.body_markdown.length} chars total]` : article.body_markdown };
-  console.log(JSON.stringify({ headers: { "api-key": "[REDACTED]" }, article: shown }, null, 2));
+  console.log(JSON.stringify({ headers: { "api-key": "[REDACTED]" }, article }, null, 2));
   report();
   process.exit(0);
 }
