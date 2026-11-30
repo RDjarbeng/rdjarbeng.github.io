@@ -10,7 +10,7 @@ image_alt: "A desk piled to a dashed limit line with stacked pages, while a cora
 published: false
 source_post: _posts/2026-11-23-how-ai-agents-work-tokens-context-and-memory.md
 ---
-An hour into a session, I watched my coding agent break a rule I had given it at the start. Not a vague preference, a hard rule: run database commands only against my local copy. It had followed that rule all morning. Then, a little after a message saying the conversation was being "compacted", it acted as if I had never said it.
+An hour into a session, I watched my coding agent break a strict rule I had given it at the start: run database commands only against my local copy. It had followed that rule all morning. Then, a little after a message saying the conversation was being "compacted", it acted as if I had never said it.
 
 ![A desk piled to a dashed limit line with stacked pages, while a coral sticky note slides off the edge, under the headline Why your AI agent forgets](/assets/images/posts/covers/ai_agent_forgets_cover.jpg)
 
@@ -20,7 +20,7 @@ The agent wasn't being careless. As far as it could tell, I really hadn't said i
 
 A language model keeps nothing between requests. Each time I send a message, Claude Code sends the model the whole conversation so far plus its instructions, and the model writes the next step. For the step after that, all of it is sent again.
 
-So the agent's "memory" is one big document it rereads at every step. Anthropic calls it the **context window** and describes it as the model's "working memory" ([context windows guide](https://platform.claude.com/docs/en/build-with-claude/context-windows)). Andrej Karpathy compares LLMs to someone with anterograde amnesia, the condition in *Memento*: no new long-term memories ([Software Is Changing (Again)](https://www.youtube.com/watch?v=LCEmiRjPEtQ), June 2025).
+So the agent's "memory" is one big document it rereads at every step. Anthropic calls it the **context window** and describes it as the model's "working memory" ([context windows guide](https://platform.claude.com/docs/en/build-with-claude/context-windows)). Andrej Karpathy compares LLMs to someone with anterograde amnesia, the condition of the hero in the 2000 film *Memento*: no new long-term memories ([Software Is Changing (Again)](https://www.youtube.com/watch?v=LCEmiRjPEtQ), June 2025).
 
 Picture it as a desk. Everything the agent needs for the next step has to fit on it, and the desk has a fixed size, measured in **tokens**: chunks of text roughly the size of a short word or part of a long one.
 
@@ -41,7 +41,7 @@ The last row is the one that bites. An hour of chat might add up to tens of thou
 
 ![The same desk after the agent reads a test run that printed 1 MB of output. That output is one wide block covering three full rows, bigger than everything else on the desk put together.](/assets/images/diagrams/context-desk-3.png)
 
-Type `/context` in Claude Code to see how full your window is, broken down by category ([commands reference](https://code.claude.com/docs/en/commands)). In my sessions it shows about 7 percent used before I've typed anything: about 14,000 tokens of a 200,000-token window, or 70,000 of a 1 million one.
+Type `/context` in Claude Code to see how full your window is, broken down by category ([commands reference](https://code.claude.com/docs/en/commands)). In my sessions it shows about 7 percent used before I've typed anything. Yours will differ with how many skills, plug-ins and instruction files you have.
 
 ![Claude Code /context output showing token usage by category](/assets/images/posts/claude-code-context-command.png)
 
@@ -77,7 +77,7 @@ A summary is lossy by design. Here's what tends to fall out (illustrations, not 
 
 A 1 million token window often never compacts, and the agent can still drift. The instruction is on the desk, just buried. Anthropic notes that "as token count grows, accuracy and recall degrade" and calls this **context rot** ([context windows guide](https://platform.claude.com/docs/en/build-with-claude/context-windows)). The [Lost in the Middle](https://arxiv.org/abs/2307.03172) study found models struggle most with information in the middle of a long input.
 
-A rule given once in chat, two hours and fifty files ago, competes with everything after it. A rule in CLAUDE.md is sent fresh every time. Both kinds of forgetting have the same fix.
+A rule given once in chat, two hours and fifty files ago, competes with everything after it. A rule in CLAUDE.md is sent fresh every time. Both kinds of forgetting have the same main fix: put the rule in a file.
 
 ## How to stop losing instructions
 
