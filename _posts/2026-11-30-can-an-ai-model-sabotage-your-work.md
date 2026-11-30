@@ -82,6 +82,8 @@ Reports like these, about any vendor's model, come down to a few separate questi
 | Is it overcaution rather than sabotage? | The rule or refusal shows up in the transcript or the model's stated reasoning, and changing the instructions changes the behavior. |
 | Was it a vendor-side change? | The company says so, as Anthropic did for Fable 5's first two days, or behavior shifts for everyone at the same moment. |
 
+![Timeline: 9 June 2026 Fable 5 released with hidden limits described in its system card; about 11 June Anthropic reverses and makes the safeguards visible; 19 November the ANT IPO; 27 to 29 November developers report sabotage and it trends; 28 November Anthropic denies it, per TechCrunch](/assets/images/posts/ai-sabotage/timeline.jpg "Claude sabotage claims and the June 2026 precedent, in date order")
+
 <!-- VERIFY: I could not find the Wired original (Engadget and Fortune both cover it). Also, TechCrunch says "first two days" without dates. I tied it to 9 to 11 June 2026 from Fortune and Engadget. Confirm this is the episode Arbus meant. -->
 
 ## Alignment and misalignment in plain words
