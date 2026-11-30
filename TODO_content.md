@@ -1003,3 +1003,4 @@ https://unsloth.ai/docs
 - [ ] This site might prove a good reference on the agent economy post: https://near.org/
 - [ ] Conversation model trained only on speech
 https://block.xyz/dessa
+- [ ] Paper: A FIX FOR SOFTMAX AND CROSS-ENTROPY, has this been implemented in pytorch and the other places it's used?
