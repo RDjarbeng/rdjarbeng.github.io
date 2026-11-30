@@ -130,6 +130,9 @@ body_class: post-page has-side-toc
       </aside>
       {% endif %}
       {{ content | replace: 'src="assets/images/', 'src="/assets/images/' | replace: "src='assets/images/", "src='/assets/images/" }}
+      {% if post_card_items %}
+      {% include card_list.html %}
+      {% endif %}
       {% include author-card.html author=post_author %}
       {% if minutes >= 10 or page.cite %}
       {% assign cite_year = page.date | date: "%Y" %}
@@ -166,9 +169,6 @@ body_class: post-page has-side-toc
         <p class="series-continue__label"><strong>{{ series_card_label }}: Part {{ series_card.number }} of {{ series_nav.total }}</strong> in <a href="{{ series_nav.url }}">{{ series_nav.name }}</a></p>
         {% include post-card.html post=series_card.card horizontal=true %}
       </section>
-      {% endif %}
-      {% if post_card_items %}
-      {% include card_list.html %}
       {% endif %}
     </div>
   </div>
