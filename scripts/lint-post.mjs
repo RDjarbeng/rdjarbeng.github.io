@@ -227,8 +227,13 @@ function checkPost(file) {
   }
 
   // 3. Punctuation checks (Zero tolerance)
+  // Code is code: spaced hyphens ('a - b') and file trees in code blocks or `inline code` are fine.
+  let inCode = false;
   bodyLines.forEach((line, idx) => {
     const lineNum = fmMatch[0].split("\n").length + idx;
+    const fence = /^\s*(```|~~~)/.test(line);
+    if (fence) inCode = !inCode;
+    const prose = inCode || fence ? "" : line.replace(/`[^`]*`/g, "``");
 
     // Em dash check (— \u2014)
     if (line.includes("\u2014") || line.includes("—")) {
@@ -253,7 +258,7 @@ function checkPost(file) {
     }
 
     // Spaced hyphen as dash substitute: " word - word "
-    if (/[^\s-]\s+-\s+[^\s-]/.test(line)) {
+    if (/[^\s-]\s+-\s+[^\s-]/.test(prose)) {
       // Ignore markdown math or table lines
       if (!line.trim().startsWith("|") && !line.includes("$$") && !/^(>\s*)+[-*]\s/.test(line.trim())) {
         issues.push({
@@ -267,7 +272,7 @@ function checkPost(file) {
     }
 
     // Decorative ASCII diagrams (boxes / tree diagrams)
-    if (/[┌┐└┘├┤┬┴┼│─═║]/.test(line) || /^\s*\+[-=+]{6,}\+\s*$/.test(line)) {
+    if (/[┌┐└┘├┤┬┴┼│─═║]/.test(prose) || /^\s*\+[-=+]{6,}\+\s*$/.test(prose)) {
       issues.push({
         line: lineNum,
         rule: "ASCII Diagram",
