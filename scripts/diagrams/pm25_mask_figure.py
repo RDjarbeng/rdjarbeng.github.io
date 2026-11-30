@@ -9,7 +9,7 @@ import os, math
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = os.path.join(os.path.dirname(__file__), "..", "..")
-SRC = os.path.join(ROOT, "assets", "images", "rd", "rd_avatars_brown_plain_centered.png")
+SRC = os.path.join(ROOT, "assets", "images", "rd", "rd_avatars_looking_generic_n95_mask.jpg")
 OUT = os.path.join(ROOT, "assets", "images", "posts", "pm25", "pm25-avatar-mask-particle-sizes.jpg")
 PAPER, INK, INK2 = "#f4f1e6", "#141414", "#57514a"
 SLATE, TERRA, OCHRE = "#2d4763", "#b84d43", "#cfa14a"
@@ -26,67 +26,16 @@ def font(size, bold=False):
 img = Image.new("RGB", (W * S, H * S), PAPER)
 d = ImageDraw.Draw(img)
 
-# ---- left: avatar crop (head and shoulders, sparkle watermark is outside the crop)
+# ---- left: avatar already wearing an N95 (edited with Antigravity), head and shoulders crop
 src = Image.open(SRC).convert("RGB")
-CX0, CY0, CX1, CY1 = 425, 0, 1035, 672
+CX0, CY0, CX1, CY1 = 600, 20, 1211, 692
 crop = src.crop((CX0, CY0, CX1, CY1))
 PW, PH = 520, 572            # panel size
 PX, PY = 40, 14
 k = PH / crop.height
-crop = crop.resize((round(crop.width * k * S), round(PH * S)), Image.LANCZOS)
-panel = Image.new("RGB", (PW * S, PH * S), "#c95f0f")
+crop = crop.resize((round(PW * S), round(PH * S)), Image.LANCZOS)
+panel = Image.new("RGB", (PW * S, PH * S), "#ffffff")
 panel.paste(crop, (0, 0))
-pd = ImageDraw.Draw(panel)
-
-def to_panel(x, y):
-    return ((x - CX0) * k * S, (y - CY0) * k * S)
-
-# mask drawn upright on its own layer, then rotated to the head tilt
-MW, MH = 240, 185
-LS = 4
-layer = Image.new("RGBA", (int(MW * 1.5 * S), int(MH * 1.5 * S)), (0, 0, 0, 0))
-ld = ImageDraw.Draw(layer)
-cx, cy = layer.width / 2, layer.height / 2
-sc = k * S
-def P(x, y):  # local mask coords (source px) -> layer
-    return (cx + x * sc, cy + y * sc)
-lw = max(2, round(3.2 * S))
-# ear loops
-ld.line([P(-MW/2 + 6, -35), P(-MW/2 - 38, -95), P(-MW/2 - 42, -125)], fill=INK, width=lw, joint="curve")
-ld.line([P(MW/2 - 6, -35), P(MW/2 + 30, -70), P(MW/2 + 34, -120)], fill=INK, width=lw, joint="curve")
-# body: nose bridge up top, widening, rounded chin
-pts = []
-N = 40
-def bez(p0, p1, p2, p3, n=N):
-    out = []
-    for i in range(n + 1):
-        t = i / n
-        out.append(tuple((1-t)**3*a + 3*(1-t)**2*t*b + 3*(1-t)*t**2*c + t**3*e for a, b, c, e in zip(p0, p1, p2, p3)))
-    return out
-top = -MH * 0.5
-pts += bez((-26, top), (-12, top - 14), (12, top - 14), (26, top))                      # nose bridge arc
-pts += bez((26, top), (80, top + 6), (MW/2 + 8, -30), (MW/2, 30))                      # right cheek
-pts += bez((MW/2, 30), (MW/2 - 6, 105), (60, MH/2 + 10), (0, MH/2 + 14))                # right jaw
-pts += bez((0, MH/2 + 14), (-60, MH/2 + 10), (-MW/2 + 6, 105), (-MW/2, 30))             # left jaw
-pts += bez((-MW/2, 30), (-MW/2 - 8, -30), (-80, top + 6), (-26, top))                  # left cheek
-poly = [P(x, y) for x, y in pts]
-ld.polygon(poly, fill="#ffffff")
-# fold lines
-for fy, inset in ((-30, 12), (25, 20)):
-    ld.line([P(-MW/2 + inset + 4, fy), P(0, fy + 10), P(MW/2 - inset - 4, fy)], fill="#c9c4b8", width=lw, joint="curve")
-# nose clip
-ld.line([P(-30, top + 7), P(0, top - 2), P(30, top + 7)], fill=SLATE, width=round(lw * 1.6), joint="curve")
-ld.line(poly + [poly[0]], fill=INK, width=round(lw * 1.5), joint="curve")
-# valve
-vx, vy = P(0, 40)
-r = 16 * sc
-ld.ellipse([vx - r, vy - r, vx + r, vy + r], fill=OCHRE, outline=INK, width=lw)
-for j in (-1, 0, 1):
-    ld.line([(vx - r * 0.55, vy + j * r * 0.4), (vx + r * 0.55, vy + j * r * 0.4)], fill=INK, width=max(2, lw // 2))
-TILT = -9
-layer = layer.rotate(TILT, resample=Image.BICUBIC)
-mx, my = to_panel(813, 372)
-panel.paste(layer, (round(mx - layer.width / 2), round(my - layer.height / 2)), layer)
 
 # rounded corners
 mask = Image.new("L", panel.size, 0)
