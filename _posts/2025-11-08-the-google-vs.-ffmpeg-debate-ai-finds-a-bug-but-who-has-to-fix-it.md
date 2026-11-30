@@ -73,7 +73,7 @@ This model works, until it doesn't. Past crises like the [2014 Heartbleed bug](h
 
 ## The Spark: Google's AI Finds a "Big Sleep" of Bugs
 
-The dispute ignited in July 2025, when Google's **Project Zero** (their team of elite bug hunters) announced a new "Reporting Transparency" policy. In short, they would publicly announce the _existence_ of a bug just one week after finding it, though they'd keep the technical details private for 90 days to give maintainers time to create a fix.
+The dispute ignited in July 2025, when Google's **Project Zero** (their team of elite bug hunters) announced a new ["Reporting Transparency" policy](https://googleprojectzero.blogspot.com/2025/07/reporting-transparency.html). In short, they would publicly announce the _existence_ of a bug just one week after finding it, though they'd keep the technical details private for 90 days to give maintainers time to create a fix.
 
 Then, in August 2025, Google unveiled **"Big Sleep,"** an AI tool that autonomously hunts for vulnerabilities. Big Sleep immediately found about 20 issues across several projects, including FFmpeg.
 
