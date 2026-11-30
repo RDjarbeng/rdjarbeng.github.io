@@ -370,6 +370,49 @@ function checkPost(file) {
       });
     }
 
+    // Bare "Not X, Y" contrast opening a sentence: "Not a vague preference, a hard rule."
+    // Same move as the negative parallelism above, shorter. Richard, 2026-11-30: just say what
+    // it was ("a strict rule: ..."). The trailing form ("a model estimate, not a monitor
+    // reading") is often a real clarification, so it's left to the draft-judge.
+    const prose = !inFence && !/^\s*(#|\||<|-\s|\*\s|\d+\.\s|>)/.test(line);
+    if (prose && /(^|[.!?]\s+)Not (a|an|the|just|some|my|your|one|really)\b[^.!?;:]{2,60},\s*(but\s+)?(a|an|the|just|one|my|your)\b[^.!?]{1,60}[.:!]/.test(line)) {
+      warnings.push({
+        line: lineNum,
+        rule: "Not-X-But-Y Fragment",
+        message: "'Not X, (but) Y' contrast (e.g. 'Not a vague preference, a hard rule.'). State what it is plainly instead of correcting a claim nobody made (Humanizer §9).",
+        penalty: 6,
+      });
+    }
+
+    // Punchline fragments: a verbless 1-4 word sentence inside a paragraph ("A hard rule.",
+    // "Every time.", "Gone.") that acts as a drumbeat instead of telling the story.
+    if (prose && line.trim().split(/\s+/).length >= 15) {
+      const VERB = /\b(is|are|was|were|be|been|am|has|have|had|do|does|did|can|could|will|would|should|may|might|must|go|goes|went|get|gets|got|see|saw|run|runs|ran|work|works|worked|make|makes|made|take|takes|took|try|tried|stop|stops|stopped|let|lets|use|uses|used|said|says)\b|\w+(ed|ing|'s|'re|'ll|n't)\b/i;
+      // Drop links, inline code and file names (CLAUDE.md, .cursor/rules) so dots in them
+      // don't cut sentences; split only where a sentence really ends.
+      const clean = line.replace(/\[([^\]]*)\]\([^)]*\)/g, "$1").replace(/`[^`]*`/g, "X")
+        .replace(/[\w./-]*\w\.(md|js|mjs|cjs|json|ya?ml|html|css|py|txt|toml|io|com|org|dev|ai)\b/gi, "X")
+        .replace(/\b(e\.g|i\.e|etc|vs|Dr|Mr|Ms|St)\./g, "$1");
+      const sentences = clean.split(/(?<=[.!?]["”’)]?)\s+(?=["“(]?[A-Z])/);
+      // Punchlines start like "A hard rule." / "Every time." / "No exceptions." / "Just once."
+      const OPENER = /^(A|An|The|Every|Each|No|Not|Just|Only|Always|Never|One|Zero|Nothing|Gone|Again|Same|Exactly|Twice|Still|Instantly|Silently)\b/;
+      for (const s of sentences) {
+        const t = s.trim().replace(/[*_"“”]/g, "");
+        const words = t.split(/\s+/).filter(Boolean);
+        // "The research agrees." has a verb (-s ending after a subject); "The U.S." / "A." are abbreviations.
+        const presentVerb = words.length >= 3 && /^(The|A|An|One|Every|Each)$/.test(words[0]) && /[a-z]s[.!]$/.test(t) && !/ss[.!]$/.test(t);
+        const abbrev = /^((The|A|An)\s+)?([A-Z]\.)+$/.test(t);
+        if (words.length >= 1 && words.length <= 4 && /[.!]$/.test(t) && OPENER.test(t) && !VERB.test(t) && !/\d/.test(t) && !presentVerb && !abbrev) {
+          warnings.push({
+            line: lineNum,
+            rule: "Punchline Fragment",
+            message: `Verbless fragment '${t}' used as a punchline. Fold it into the sentence it belongs to; tell the story instead of landing a beat in every paragraph.`,
+            penalty: 3,
+          });
+        }
+      }
+    }
+
     // Unlinked attribution: a paragraph that reports what someone said or quotes them
     // must link to the source in that paragraph, otherwise it reads as hearsay.
     // Generic subjects ("the agent says", "the same passage says") are hypotheticals or
