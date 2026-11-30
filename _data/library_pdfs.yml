@@ -16,6 +16,28 @@
     - Fintech
   categories:
     - Data & Technology
+- id: post-can-an-ai-model-sabotage-your-work
+  title: Can an AI model sabotage your work? Alignment, the Claude allegations and what to check
+  url: /documents/can-an-ai-model-sabotage-your-work.pdf
+  file: /documents/can-an-ai-model-sabotage-your-work.pdf
+  file_name: can-an-ai-model-sabotage-your-work.pdf
+  file_size: 551 KB
+  read_time: 18
+  image: /assets/images/posts/covers/ai_sabotage_cover.jpg
+  image_alt: A terminal reporting 'all tests pass' next to a test file whose tolerance has been edited from 1e-6 to 0.1, under the headline 'Can an AI sabotage your work?' and the line 'How to tell bugs, reward hacking and sabotage apart, and what to check'
+  author: Richard Djarbeng
+  date: November 30
+  formatted_date: November 30
+  clean_excerpt: Your coding agent says "all tests pass". Did it get there by fixing the code, or by editing the tests? If you only read the summary, you cannot tell. That...
+  tags:
+    - AI Safety
+    - Alignment
+    - Claude
+    - Anthropic
+    - AI Coding Agents
+  categories:
+    - Science & Technology
+  is_generated: true
 - id: post-how-ai-agents-work-tokens-context-and-memory
   title: 'Why My AI Agent Keeps Forgetting Things: Tokens, Context Windows and Compaction'
   url: /documents/how-ai-agents-work-tokens-context-and-memory.pdf
