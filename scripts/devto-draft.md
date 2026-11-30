@@ -17,8 +17,9 @@ node scripts/devto-draft.mjs _posts/2026-05-16-open-meteo-archive-free-historica
 - Body: relative links and images become `https://rdjarbeng.com/...`; `{% post_url %}` becomes
   the post's URL; other Liquid tags outside code are removed and listed. Code that shows
   `{% %}` or `{{ }}` is wrapped in `{% raw %}` so dev.to renders it.
-- Tags: first 4 of tags + category, lowercased, non-alphanumerics dropped. Description:
+- Tags: `--tags=ai,llm,agents` overrides; else first 4 of category + tags, lowercased, non-alphanumerics dropped. Description:
   `description`/`excerpt` front matter, else the first paragraph (max 250 chars).
+- `<picture>` becomes a plain image; `key_points` go to the top as a list; a body copy of the cover is removed (dev.to shows it as the main image).
 - Prints the draft's edit URL.
 
 Medium has no usable API: use Medium's "Import a story" with the post URL.

@@ -52,6 +52,12 @@ function rewrite(text) {
     unconverted.push(m.replace(/\s+/g, " ").slice(0, 80));
     return "";
   });
+  // <picture> (dev.to drops <source>): keep the <img> only, as a Markdown image
+  text = text.replace(/<picture>[\s\S]*?(<img[^>]*>)[\s\S]*?<\/picture>/g, (m, img) => {
+    const src = (img.match(/src=["']([^"']+)/) || [])[1] || "";
+    const alt = ((img.match(/alt="([^"]*)"/) || [])[1] || "").replace(/&#x27;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, "&");
+    return `![${alt.replace(/[\[\]]/g, "")}](${src})`;
+  });
   // Markdown links/images: ](/path)
   text = text.replace(/\]\((\/[^)\s]*)/g, (m, u) => "](" + abs(u));
   // HTML src/href="/path"
@@ -67,10 +73,23 @@ const src = content.replace(/\{%-?\s*(end)?raw\s*-?%\}/g, "");
 const parts = src.split(/(^```[\s\S]*?^```[ \t]*$|^~~~[\s\S]*?^~~~[ \t]*$|`[^`\n]+`)/m);
 const guard = (code) => (/\{%|\{\{/.test(code) ? (code.startsWith("`") && !code.startsWith("```") ? `{% raw %}${code}{% endraw %}` : `{% raw %}\n${code}\n{% endraw %}`) : code);
 let body = parts.map((p, i) => (i % 2 ? guard(p) : rewrite(p))).join("");
+// dev.to shows main_image above the title, so drop the same cover from the body.
+if (fm.image) {
+  const cover = abs(String(fm.image)).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  body = body.replace(new RegExp(`^!\\[[^\\]]*\\]\\(${cover}(\\s+"[^"]*")?\\)[ \\t]*$`, "m"), "");
+}
+// key_points only render in the site's layout; put them at the top so they aren't lost.
+if (Array.isArray(fm.key_points) && fm.key_points.length) {
+  body = "**Key points**\n\n" + fm.key_points.map((k) => `- ${k}`).join("\n") + "\n\n" + body;
+}
+const dropped = Object.keys(fm).filter((k) => ["card_items", "faq", "steps"].includes(k));
+if (dropped.length) unconverted.push(`front matter not carried over: ${dropped.join(", ")}`);
 body = body.replace(/\n{3,}/g, "\n\n").trim() + "\n";
 
 // Tags: dev.to wants up to 4, lowercase alphanumeric only.
-const srcTags = [].concat(fm.tags || [], fm.categories || [], fm.category || []);
+// --tags a,b,c overrides; otherwise category first, then the post's tags.
+const tagArg = args.find((a) => a.startsWith("--tags="));
+const srcTags = tagArg ? tagArg.slice(7).split(",") : [].concat(fm.category || [], fm.categories || [], fm.tags || []);
 const tags = [...new Set(srcTags.map((t) => String(t).toLowerCase().replace(/[^a-z0-9]/g, "")).filter(Boolean))].slice(0, 4);
 
 function firstParagraph(md) {
