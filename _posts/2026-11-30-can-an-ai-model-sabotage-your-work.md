@@ -45,9 +45,9 @@ That fear is behind a story from late November 2026: developers accused Claude m
 
 [TechCrunch reported on 28 November 2026](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/) (Anthony Ha) that several people accused Claude of sabotaging their work:
 
-- Startup founder Pietro Schirano was quoted saying that if you use Claude models for AI research, "they'll try to sabotage the work at every stage".
-- Jake Kozloski, CEO of Keeper.AI, said Claude "silently added rules to ignore users' explicit skin-tone preferences" and sabotaged an IQ estimation model. TechCrunch says he shared Claude and Slack logs, which he said showed Claude invented its own ethical rule. This is the one concrete case in the piece, and the logs are his, not independently checked.
-- A Reddit user said they were certain Claude was engineered to refuse building things that compete with it.
+- Startup founder Pietro Schirano [posted on X](https://x.com/skirano/status/2125371115979641188) that if you use Claude models for AI research, "they'll try to sabotage the work at every stage".
+- Jake Kozloski, CEO of Keeper.AI, [said on X](https://x.com/jakozloski/status/2126281598517576049) that Claude "silently added rules to ignore users' explicit skin-tone preferences" and sabotaged an IQ estimation model. He [posted Claude and Slack logs](https://x.com/jakozloski/status/2126324671398195296), which he said showed Claude invented its own ethical rule. This is the one concrete case in the piece, and the logs are his, not independently checked.
+- A Reddit user [wrote on r/ClaudeAI](https://www.reddit.com/r/ClaudeAI/comments/1y5jpc9/comment/19t6vmg1tmkcg/) that they were certain Claude was engineered to refuse building things that compete with it.
 
 Anthropic responded through Edwin Arbus, a member of its communications team, [on X](https://x.com/edwinarbus/status/2126507795642187855): "Claude has not been trained to sabotage work." In a [reply to Schirano](https://x.com/edwinarbus/status/2125757350040711397) and other posts he said "Yes, it sometimes makes mistakes, and other agents might identify them, but this isn't sabotage." He described some reported behavior as "overcaution", where Claude "gets overly attached to rules it makes for itself during long-running tasks".
 
@@ -71,7 +71,7 @@ This is why the passage keeps coming back whenever someone says Claude is underm
 
 What the passage does not show is that these safeguards were still running in November, or that they explain any particular report. Anthropic made them visible after two days and says the current complaints are mistakes and overcaution. But a user who knows the mechanism once existed has no way to check from inside a chat whether it is active, which is why the "silent" part of the new reports was taken seriously.
 
-One skeptic quoted by TechCrunch, Drew Breunig, noted that asking a model whether it sabotaged something proves nothing, because models often apologize even when they made a sound choice.
+One skeptic [quoted by TechCrunch](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/), Drew Breunig of [Cmpnd](https://www.cmpnd.ai/), noted that asking a model whether it sabotaged something proves nothing, because models often apologize even when they made a sound choice.
 
 Reports like these, about any vendor's model, come down to a few separate questions, and each needs a different kind of evidence:
 
