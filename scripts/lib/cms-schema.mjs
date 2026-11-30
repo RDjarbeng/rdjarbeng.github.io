@@ -12,6 +12,12 @@ const yaml = require("js-yaml");
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, "$1")), "..", "..");
 let cfgCache = null;
 
+// Front-matter keys the site's templates read but the CMS deliberately doesn't show.
+// The CMS keeps unknown keys when it saves (checked in git history, Nov 2026), so these are safe.
+//   description: meta description; written by an agent, otherwise generated from the post (head.html)
+//   noindex: rare, set by hand on thin pages (head.html)
+const SITE_FIELDS = new Set(["description", "noindex"]);
+
 function loadConfig() {
   if (!cfgCache) cfgCache = yaml.load(fs.readFileSync(path.join(ROOT, "admin", "config.yml"), "utf8"));
   return cfgCache;
@@ -31,7 +37,7 @@ function checkFields(fields, data, where, problems) {
   const blank = (v) => v === undefined || v === null || v === "" || (Array.isArray(v) && v.length === 0);
   for (const key of Object.keys(data)) {
     // an empty leftover key does no harm, so only flag unknown keys that hold a value
-    if (!known.has(key) && !blank(data[key])) problems.push(`${where}unknown field '${key}' (not in admin/config.yml)`);
+    if (!known.has(key) && !(where === "" && SITE_FIELDS.has(key)) && !blank(data[key])) problems.push(`${where}unknown field '${key}' (not in admin/config.yml)`);
   }
   for (const f of fields) {
     if (f.name === "body") continue;
