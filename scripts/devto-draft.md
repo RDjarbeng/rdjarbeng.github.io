@@ -1,0 +1,24 @@
+# devto-draft.mjs
+
+Uploads a post to dev.to as an **unpublished draft** with `canonical_url` set to the post on
+rdjarbeng.com. You press Publish on dev.to yourself.
+
+```bash
+node scripts/devto-draft.mjs _posts/2026-05-16-open-meteo-archive-free-historical-weather-data.md --dry-run
+node scripts/devto-draft.mjs _posts/2026-05-16-open-meteo-archive-free-historical-weather-data.md
+```
+
+- Key: `DEVTO_API_KEY`, else `~/.config/devto/api_key` (dev.to → Settings → Extensions → API keys).
+  Never commit it.
+- `--dry-run` prints the payload (key redacted) and calls nothing.
+- If an article with the same canonical URL or title exists, it updates that draft instead of
+  creating a new one. It refuses to touch a published article unless `--force-update-published`
+  is passed (and even then it never changes the published state).
+- Body: relative links and images become `https://rdjarbeng.com/...`; `{% post_url %}` becomes
+  the post's URL; other Liquid tags outside code are removed and listed. Code that shows
+  `{% %}` or `{{ }}` is wrapped in `{% raw %}` so dev.to renders it.
+- Tags: first 4 of tags + category, lowercased, non-alphanumerics dropped. Description:
+  `description`/`excerpt` front matter, else the first paragraph (max 250 chars).
+- Prints the draft's edit URL.
+
+Medium has no usable API: use Medium's "Import a story" with the post URL.
