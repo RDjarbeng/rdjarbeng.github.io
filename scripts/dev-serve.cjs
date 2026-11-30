@@ -31,6 +31,9 @@ const nodeArgs = [
   path.join(root, "node_modules", "@11ty", "eleventy", "cmd.cjs"),
   "--serve",
   "--incremental",
+  // Own output folder: `npm run build` writes _site and deletes the dev-only review scripts from it,
+  // which used to break /review/ and comments on the running dev server until a restart.
+  "--output=_site_dev",
   ...process.argv.slice(2),
 ];
 

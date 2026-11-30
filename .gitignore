@@ -46,3 +46,4 @@ assets/css/styles.css
 
 # Dev-only review comments (scripts/dev-serve.cjs, assets/js/review-mode.js)
 review/
+_site_dev

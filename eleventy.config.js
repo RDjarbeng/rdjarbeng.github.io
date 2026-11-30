@@ -755,6 +755,7 @@ ${jsonLd}
   eleventyConfig.ignores.add(".agent/**");
   eleventyConfig.ignores.add(".agents/**");
   eleventyConfig.ignores.add("_site/**");
+  eleventyConfig.ignores.add("_site_dev/**");
   eleventyConfig.ignores.add("*.rb");
   eleventyConfig.ignores.add("Gemfile*");
   eleventyConfig.ignores.add("_config*.yml");
@@ -767,7 +768,7 @@ ${jsonLd}
   // built only by `npm run start:journey`. Otherwise remove old output so it can't be served stale.
   if (process.env.npm_lifecycle_event !== "serve:11ty:journey") {
     eleventyConfig.ignores.add("journey/**");
-    fs.rmSync(path.join(__dirname, "_site", "journey"), { recursive: true, force: true });
+    for (const out of ["_site", "_site_dev"]) fs.rmSync(path.join(__dirname, out, "journey"), { recursive: true, force: true });
   }
   eleventyConfig.ignores.add("lighthouse.json");
   eleventyConfig.ignores.add("*.png");
