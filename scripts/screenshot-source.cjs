@@ -69,17 +69,31 @@ const zoom = Number(opt("zoom", 1));
   }
   await browser.close();
 
-  // Watermark strip: site, capture date, and the blog name.
+  // Watermark strip: exact page URL (host + path + query), capture date, and the blog name.
   const date = new Date().toISOString().slice(0, 10);
-  const host = new URL(url).hostname.replace(/^www\./, "");
+  const u = new URL(url);
+  const host = u.hostname.replace(/^www\./, "");
+  let shown = (host + u.pathname + u.search).replace(/\/$/, "");
   const meta = await sharp(buf).metadata();
   const w = meta.width;
   const bar = Math.round(30 * zoom);
   const fs_ = Math.round(14 * zoom);
+  // Estimate the text width (~0.55 em per character) and keep it clear of the right-hand
+  // "rdjarbeng.com" label (~160px). If the URL is too long, shorten the middle with an ellipsis.
+  const charW = 0.55 * fs_;
+  const avail = w - 12 * zoom - 160 * zoom;
+  const fixedLen = `Screenshot of  · captured ${date}`.length;
+  const maxChars = Math.floor(avail / charW) - fixedLen;
+  if (shown.length > maxChars) {
+    const keep = Math.max(maxChars - 1, 2);
+    const head = Math.ceil(keep * 0.6);
+    const tail = keep - head;
+    shown = shown.slice(0, head) + "…" + shown.slice(shown.length - tail);
+  }
   const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${bar}">
     <rect width="100%" height="100%" fill="#1f2937"/>
-    <text x="${12 * zoom}" y="${bar * 0.68}" font-family="Segoe UI, Arial" font-size="${fs_}" fill="#e5e7eb">Screenshot of ${esc(host)} · captured ${date}</text>
+    <text x="${12 * zoom}" y="${bar * 0.68}" font-family="Segoe UI, Arial" font-size="${fs_}" fill="#e5e7eb">Screenshot of ${esc(shown)} · captured ${date}</text>
     <text x="${w - 12 * zoom}" y="${bar * 0.68}" font-family="Segoe UI, Arial" font-size="${fs_}" fill="#9ca3af" text-anchor="end">rdjarbeng.com</text>
   </svg>`;
   await sharp(buf)
@@ -87,7 +101,7 @@ const zoom = Number(opt("zoom", 1));
     .composite([{ input: Buffer.from(svg), gravity: "south" }])
     .jpeg({ quality: 85 })
     .toFile(out);
-  console.log(JSON.stringify({ out, url, host, date }));
+  console.log(JSON.stringify({ out, url, host, shown, date }));
 })().catch((e) => {
   console.error(e.message);
   process.exit(1);
