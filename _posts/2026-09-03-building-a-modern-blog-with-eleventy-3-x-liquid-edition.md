@@ -717,7 +717,7 @@ We're going to wrap this plugin in a **shortcode**, a small reusable snippet you
 Add the shortcode in `eleventy.config.js`. The `require` line goes at the top of the file; the `addAsyncShortcode` call goes inside the function, before the `return`:
 
 ```js
-const Image = require("@11ty/eleventy-img");
+const Image = require("@11ty/eleventy-img").default;
 
 eleventyConfig.addAsyncShortcode(
   "image",
@@ -744,6 +744,8 @@ eleventyConfig.addAsyncShortcode(
   }
 );
 ```
+
+Why `.default`? Version 7 of the image plugin is an ES module. When you load it with `require`, Node hands back the whole module, and the image function sits on its `default` property. Without `.default`, the build fails with "Image is not a function".
 
 Use it in any Markdown or Liquid page, for example in `src/posts/my-first-post.md`, below the front matter. The image file must exist at `src/images/hero.jpg`:
 
@@ -820,7 +822,7 @@ Here's the complete `eleventy.config.js` as it stands at this checkpoint, useful
 
 ```js
 const eleventyNavigationPlugin = require("@11ty/eleventy-navigation");
-const Image = require("@11ty/eleventy-img");
+const Image = require("@11ty/eleventy-img").default;
 
 module.exports = function (eleventyConfig) {
   eleventyConfig.addPlugin(eleventyNavigationPlugin);
@@ -1476,7 +1478,7 @@ Here is the complete, production-ready `eleventy.config.js` file combining all c
 
 ```js
 const eleventyNavigationPlugin = require("@11ty/eleventy-navigation");
-const Image = require("@11ty/eleventy-img");
+const Image = require("@11ty/eleventy-img").default;
 const { feedPlugin } = require("@11ty/eleventy-plugin-rss");
 const pluginSEO = require("eleventy-plugin-seo");
 const syntaxHighlight = require("@11ty/eleventy-plugin-syntaxhighlight");
