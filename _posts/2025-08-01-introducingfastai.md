@@ -34,7 +34,7 @@ What you'll learn:
 
 This is the book that forms the basis for the course. It is recommended to read this as you complete the course. There’s a few ways to read the book: you can buy it as a paper book or Kindle ebook, or you can read it for free [online](https://github.com/fastai/fastbook). The whole book is written as Jupyter notebooks, so you can also execute all the code in the book yourself.
 
-Google’s Director of Research, Peter Norvig, says “_The book does an impressive job of covering the key applications of deep learning in computer vision, natural language processing, and tabular data processing, but also covers key topics like data ethics that some other books miss. Altogether, this is one of the best sources for a programmer to become proficient in deep learning._”
+Google’s Director of Research, Peter Norvig, says in the [book's front matter](https://www.oreilly.com/library/view/deep-learning-for/9781492045519/) “_The book does an impressive job of covering the key applications of deep learning in computer vision, natural language processing, and tabular data processing, but also covers key topics like data ethics that some other books miss. Altogether, this is one of the best sources for a programmer to become proficient in deep learning._”
 
 Here is  a breakdown of the chapters:
 

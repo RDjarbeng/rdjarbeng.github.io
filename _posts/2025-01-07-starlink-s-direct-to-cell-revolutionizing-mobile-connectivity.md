@@ -45,7 +45,7 @@ Starlink Direct to Cell leverages SpaceX’s advanced satellite network to provi
 
 ## **How Does It Work?**
 
-"Starlink satellites with Direct to Cell capability have an advanced eNodeB modem onboard that acts like a cellphone tower in space, allowing network integration similar to a standard roaming partner.", according to SpaceX.
+"Starlink satellites with Direct to Cell capability have an advanced eNodeB modem onboard that acts like a cellphone tower in space, allowing network integration similar to a standard roaming partner.", according to [SpaceX's Direct to Cell page](https://www.starlink.com/business/direct-to-cell).
 
 Starlink satellites equipped with Direct to Cell technology act as roaming partners for mobile networks. These satellites communicate directly with phones on the ground, bypassing the need for terrestrial cell towers. The system integrates seamlessly with participating telecom carriers, such as T-Mobile in the U.S., Rogers in Canada, KDDI in Japan, and others globally.
 

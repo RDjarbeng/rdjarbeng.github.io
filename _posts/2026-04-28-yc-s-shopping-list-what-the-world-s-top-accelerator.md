@@ -376,7 +376,7 @@ Was trending in earlier analyses, but absent from S26. The housing crisis hasn't
 1. **Don't build another ChatGPT wrapper.** The S26 RFS has zero categories that can be satisfied by wrapping an LLM with a prompt.
 2. **Don't ignore the hardware shift.** \~50% of S26 categories involve atoms (chips, space, agriculture, defense hardware, supply chains). This is the biggest physical-world emphasis in RFS history.
 3. **Don't be a tourist.** YC can tell when you picked "counter-swarm defense" because it sounded cool vs. because you spent 10 years in the military thinking about this exact problem.
-4. **Don't start with an easy SaaS Challenger target.** Jared Friedman explicitly says: "Don't go after project management tools. Go after chip design software, ERPs, industrial control systems." The easy targets are crowded.
+4. **Don't start with an easy SaaS Challenger target.** Jared Friedman explicitly says in [YC's Requests for Startups](https://www.ycombinator.com/rfs): "Don't go after project management tools. Go after chip design software, ERPs, industrial control systems." The easy targets are crowded.
 5. **Don't confuse "hard to build" with "bad opportunity."** Moon manufacturing (literally) is the hardest category here. It's also where SpaceX-level outcomes hide.
 
 ### 📊 The Meta-Pattern
