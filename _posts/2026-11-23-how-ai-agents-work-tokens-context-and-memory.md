@@ -27,7 +27,7 @@ Well, the reason is how these agents handle memory, and the fix is mostly a matt
 
 ![A desk piled to a dashed limit line with stacked pages, while a coral sticky note slides off the edge, under the headline Why your AI agent forgets](/assets/images/posts/covers/ai_agent_forgets_cover.jpg "Why your AI agent forgets")
 
-## The agent does not remember. It rereads.
+## The agent rereads everything at every step
 
 It turns out that a language model has no memory between requests. When I send a message, Claude Code sends the model the full conversation so far, plus a set of instructions, and the model writes its next step. Then all of it is sent again for the step after that.
 
@@ -63,7 +63,7 @@ Some rough weights give a feel for what fills it. Where a number is my own estim
 | A 200-line CLAUDE.md | a few thousand (my estimate) |
 | A test run or build that prints 1 MB of output | about 290,000 to 370,000 (my estimate from 1 million characters) |
 
-The last row is the one to notice. An hour of chatting with the agent might add up to tens of thousands of tokens. One noisy test run that prints everything can outweigh all of it.
+The last row causes most of the trouble: an hour of chatting with the agent might add up to tens of thousands of tokens, and one noisy test run that prints everything can outweigh all of it.
 
 <picture>
 <source srcset="/assets/images/diagrams/context-desk-3.static.svg" media="(prefers-reduced-motion: reduce)">
@@ -255,13 +255,13 @@ Third, the model has to learn to use long inputs, and the same Anthropic post no
 
 A bigger window costs more compute, more memory and more training, and it still gets worse at finding things as it fills. Windows will keep growing, but there will always be a desk, and it will always fill up.
 
-## The agent didn't forget. I never wrote it down.
+## Rules that matter belong in a file
 
 I started this post annoyed that my agent kept forgetting what I told it. After reading the docs, I see it differently. The agent never had a memory to lose. It has a desk that it rereads at every step, and when the desk fills up, the conversation is squeezed into a summary. Anything I only said in chat was a note on that desk, and notes get swept into summaries or buried under an hour of test output.
 
 What does survive is what lives in files. A rule in CLAUDE.md or AGENTS.md comes back word for word after every compaction, in every new session, in whichever tool you use. A progress file still holds the decision you made on Tuesday and the reason behind it. So the fix is less about the agent and more about me: one task per session, short instruction files, and anything that matters written down where the agent will read it again.
 
-If that rule about the live database matters, it does not belong in the chat. It belongs in the file.
+So the rule about the live database goes in CLAUDE.md, where the agent rereads it at every step and after every compaction.
 
 ## Sources
 
