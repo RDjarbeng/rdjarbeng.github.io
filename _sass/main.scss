@@ -2147,6 +2147,14 @@ pre.highlight span,
     transform: translateY(-50%);
     z-index: 5;
   }
+
+  /* The form is now just the icon, so size the dropdown itself, anchored to the right edge. */
+  .header-search-form .nav-search-results {
+    left: auto;
+    right: 0;
+    width: 360px;
+    max-width: calc(100vw - 30px);
+  }
 }
 
 /* Mobile responsive check */
