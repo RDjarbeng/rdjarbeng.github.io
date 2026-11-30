@@ -43,6 +43,9 @@ if (!files.length) {
 
 // Banned words & AI vocabulary from humanizer §7 & §1
 const AI_BUZZWORDS = [
+  { word: "the one that bites", weight: 5, hint: "Manufactured drama; say what the problem is (Richard, 2026-11-30)" },
+  { word: "here's the kicker", weight: 5, hint: "Manufactured drama; say the point plainly" },
+  { word: "here's the thing", weight: 5, hint: "Manufactured drama; say the point plainly" },
   { word: "testament", weight: 8, hint: "Copula avoidance / inflated significance (Humanizer §1, §7)" },
   { word: "pivotal", weight: 8, hint: "Overused AI vocabulary (Humanizer §7)" },
   { word: "delve", weight: 10, hint: "High-frequency AI vocabulary (Humanizer §7)" },
@@ -382,6 +385,23 @@ function checkPost(file) {
         message: "'Not X, (but) Y' contrast (e.g. 'Not a vague preference, a hard rule.'). State what it is plainly instead of correcting a claim nobody made (Humanizer §9).",
         penalty: 6,
       });
+    }
+
+    // Negation then a short correcting sentence, in headings too: "The agent doesn't remember.
+    // It rereads." / "It didn't forget. I never wrote it down." / "It doesn't belong in the chat.
+    // It belongs in the file." Richard, 2026-11-30: state the point plainly instead.
+    if (!inFence && !/^\s*(\||<)/.test(line)) {
+      const re = /([^.!?]*\b(doesn't|does not|didn't|did not|isn't|is not|wasn't|was not|don't|do not|can't|cannot|won't|never)\b[^.!?]{0,80}[.!])\s+((It|It's|They|This|That|I|We|You|He|She)\b[^.!?]{1,45}[.!])/g;
+      for (const m of line.matchAll(re)) {
+        if (m[3].trim().split(/\s+/).length <= 7) {
+          warnings.push({
+            line: lineNum,
+            rule: "Negation Punchline",
+            message: `'${(m[1].trim() + " " + m[3].trim()).replace(/^#+\s*/, "").slice(0, 90)}': a denial followed by a short correcting sentence. Say the positive point in one plain sentence (Humanizer §9).`,
+            penalty: 6,
+          });
+        }
+      }
     }
 
     // Punchline fragments: a verbless 1-4 word sentence inside a paragraph ("A hard rule.",
