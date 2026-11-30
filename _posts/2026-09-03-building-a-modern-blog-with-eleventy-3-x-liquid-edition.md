@@ -698,7 +698,9 @@ pagination:
 
 The loop reads `pagination.items`, the list of posts on the current page. It stays a list whatever `size` is. (A shortcut you may see elsewhere is `alias`, which gives that list a name of your own. With `size: 1`, though, the alias holds a single post instead of a list, so the loop prints empty bullets. `pagination.items` avoids that.)
 
-**Note on testing pagination:** Because we only have two posts right now, both fit within `size: 10`. Eleventy only renders the "Newer posts" and "Older posts" links when there is an actual next or previous page, so the `<nav class="pager">` block will appear empty for now. To test and see the pagination links immediately, temporarily change `size: 10` to `size: 1` so each post gets its own page.
+**Note on testing pagination:** Because we only have two posts right now, both fit within `size: 10`. Eleventy only renders the "Newer posts" and "Older posts" links when there is an actual next or previous page, so the `<nav class="pager">` block will appear empty for now. To test and see the pagination links immediately, temporarily change `size: 10` to `size: 1` so each post gets its own page. The screenshot below shows the second page, `/blog/1/`, with `size: 1`: one post and a "Newer posts" link back to `/blog/`.
+
+![The /blog/1/ page of the tutorial site with size set to 1, listing only My First Post, followed by a "Newer posts" link](/assets/images/eleventy-tutorial/eleventy_starter_pagination.png "Page 2 of the blog listing with size: 1")
 
 Left without a custom `permalink` of its own, Eleventy paginates using this template's own path automatically: `/blog/`, `/blog/1/`, `/blog/2/`, and so on. You'll see this in action after we add more posts.
 
@@ -974,7 +976,10 @@ eleventyNavigation:
 
 Because these files are tagged `gallery` instead of `posts`, they live in `collections.gallery`, entirely separate from `collections.posts`, your RSS feed, and your blog index, unless you explicitly pull them in. This same pattern works for any other content type you want to add later (notes, projects, recipes).
 
-`collections.gallery` gives you an array of all items tagged `gallery`. Adding `reversed` displays the newest photos first. This pattern can be repeated for any content type you want to introduce, such as `/projects/` or `/notes/`.
+`collections.gallery` gives you an array of all items tagged `gallery`. Adding `reversed` displays the newest photos first. The screenshot below shows the Gallery page with the one sample item; the `img` rule in `style.css` keeps the photo inside the content column.
+
+![The tutorial site's Photo Gallery page with Gallery in the menu, showing the sunset sample image fitted to the page width and its title "Sunset at Half Dome" as a link below](/assets/images/eleventy-tutorial/eleventy_starter_gallery.png "The gallery index page")
+ This pattern can be repeated for any content type you want to introduce, such as `/projects/` or `/notes/`.
 
 Docs: [Collections](https://www.11ty.dev/docs/collections/), [Directory Data Files](https://www.11ty.dev/docs/data-template-dir/)
 
