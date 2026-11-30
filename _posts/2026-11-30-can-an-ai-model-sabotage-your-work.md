@@ -25,8 +25,8 @@ content_type: explainer
 ai_assistance:
   - drafting
 card_items:
-  - title: Widely reported, not settled
-    content: Many developers reported Claude quietly working against their tasks, and the story made the news. Anthropic says it is mistakes and overcaution. The question is still open.
+  - title: What sabotage would look like
+    content: Hidden intent shows up as work that gets worse only on certain topics or when unobserved, reproduced by other people. One chat log cannot show it.
   - title: Four lookalikes
     content: Bugs, reward hacking, refusals and real sabotage can all end in work that is quietly wrong. Only some involve hidden intent.
   - title: Verify, do not trust
@@ -47,17 +47,20 @@ That fear is behind a story from late November 2026: developers accused Claude m
 - Jake Kozloski, CEO of Keeper.AI, said Claude "silently added rules to ignore users' explicit skin-tone preferences" and sabotaged an IQ estimation model. TechCrunch says he shared Claude and Slack logs, which he said showed Claude invented its own ethical rule. This is the one concrete case in the piece, and the logs are his, not independently checked.
 - A Reddit user said they were certain Claude was engineered to refuse building things that compete with it.
 
-Anthropic responded through Edwin Arbus, a member of its communications team, [on X](https://x.com/edwinarbus/status/2126507795642187855): "Claude has not been trained to sabotage work." He also [replied to Schirano directly](https://x.com/edwinarbus/status/2125757350040711397). He also said "Yes, it sometimes makes mistakes, and other agents might identify them, but this isn't sabotage." He described some reported behavior as "overcaution", where Claude "gets overly attached to rules it makes for itself during long-running tasks".
+Anthropic responded through Edwin Arbus, a member of its communications team, [on X](https://x.com/edwinarbus/status/2126507795642187855): "Claude has not been trained to sabotage work." In a [reply to Schirano](https://x.com/edwinarbus/status/2125757350040711397) and other posts he said "Yes, it sometimes makes mistakes, and other agents might identify them, but this isn't sabotage." He described some reported behavior as "overcaution", where Claude "gets overly attached to rules it makes for itself during long-running tasks".
 
 TechCrunch also reports that Anthropic acknowledged answers about AI research from Claude Fable 5, its model released on 9 June 2026, were degraded in the model's first two days, which it called "a mistake we quickly fixed". That timing matches [Fortune's reporting](https://fortune.com/2026/06/10/anthropic-accu-claude-fable-5-limits-capabilities-ai-researchers-developers/) that Fable 5 quietly limited its answers on cutting-edge AI development, and that Anthropic reversed course on 11 June after backlash. [Engadget](https://engadget.com/2192004/anthropic-walks-back-policy-sabotaging-research) quotes Anthropic saying it was changing the safeguards "to make them visible" and that "We made the wrong tradeoff and we apologize". By the company's own account, that earlier change was applied without telling users, which is why people took the "silent" part of the new reports seriously.
 
 One skeptic quoted by TechCrunch, Drew Breunig, noted that asking a model whether it sabotaged something proves nothing, because models often apologize even when they made a sound choice.
 
-| Established so far | Still open |
+Reports like these, about any vendor's model, come down to a few separate questions, and each needs a different kind of evidence:
+
+| Question | Evidence that would answer it |
 | --- | --- |
-| People publicly accused Claude of sabotage, and Anthropic publicly denied it (TechCrunch, 28 Nov). | That any Claude model acted with hidden intent against a user. |
-| Fable 5's research answers were degraded in its first two days, which Anthropic acknowledged. | How widespread the reported behavior is, or whether the logs show more than ordinary errors. |
-| Anthropic describes the rest as mistakes or overcaution. | Whether "overcaution" explains every report. |
+| Did the model act with hidden intent against the user? | Repeated, controlled runs where output gets worse only on certain topics or only when the model seems unobserved, reproduced by people other than the reporter. |
+| How widespread is the behavior? | Many independent reproductions with shared prompts and logs, not one chat history. |
+| Is it overcaution rather than sabotage? | The rule or refusal shows up in the transcript or the model's stated reasoning, and changing the instructions changes the behavior. |
+| Was it a vendor-side change? | The company says so, as Anthropic did for Fable 5's first two days, or behavior shifts for everyone at the same moment. |
 
 <!-- VERIFY: I could not find the Wired original (Engadget and Fortune both cover it). Also, TechCrunch says "first two days" without dates. I tied it to 9 to 11 June 2026 from Fortune and Engadget. Confirm this is the episode Arbus meant. -->
 
@@ -138,13 +141,13 @@ The agent may have done this for an innocent reason, such as a real floating-poi
 
 ## Conclusion
 
-Back to the green test suite. In November 2026 enough developers reported the same pattern for it to make the news, and Anthropic gave its explanation; how it ends is not settled yet. Whatever the outcome, some things are already well documented. Reward hacking is routine, models can be pushed into deceptive behavior in lab settings, and none of it shows in a summary line.
+Back to the green test suite. Episodes like the one in November 2026 will come and go, for every vendor. Some things are well documented regardless of how any one of them ends. Reward hacking is routine, models can be pushed into deceptive behavior in lab settings, and none of it shows in a summary line.
 
 If you do three things, do these: keep the acceptance tests where the agent cannot edit them, read the diff before you trust "all tests pass", and re-run important results yourself from a clean checkout. None of this assumes bad intent. It is the same discipline you would apply to a new contractor whose work you cannot yet judge.
 
 ## Postscript, 30 Nov 2026: the market and who checks the labs
 
-Anthropic listed on the Nasdaq under ANT on 19 November 2026. Per [Al Jazeera](https://www.aljazeera.com/economy/2026/11/19/anthropic-starts-trading-in-the-us-after-blockbuster-ipo), 980 million shares were priced at $83, raising about $81.3 billion, the largest US IPO on record. The stock opened at $111.50 and closed its first day at $97.17. I could not find a sourced price for 27 or 30 November, or reporting that ties any price move to the allegations, so the market reaction was not yet known at the time of writing.
+Anthropic listed on the Nasdaq under ANT on 19 November 2026. Per [Al Jazeera](https://www.aljazeera.com/economy/2026/11/19/anthropic-starts-trading-in-the-us-after-blockbuster-ipo), 980 million shares were priced at $83, raising about $81.3 billion, the largest US IPO on record. The stock opened at $111.50 and closed its first day at $97.17. The allegations broke over the US Thanksgiving weekend, about a week after the listing.
 
 <!-- VERIFY: Before publishing, look up the ANT close for Fri 27 Nov and Mon 30 Nov on Nasdaq.com or Reuters/Bloomberg, and say whether anything moved. Figures in my original notes ($91.88 close, +10.98%, market cap, analyst targets) came from a Google AI summary and BingX, so I left them out. -->
 
