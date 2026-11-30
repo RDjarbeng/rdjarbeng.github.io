@@ -1015,3 +1015,4 @@ Introducing Plato's Key. A single rotation lets independently trained LLMs use e
 
 https://x.com/viviencheng__/status/2125631050319831474?a=Y1j4mv12eKP8RbZZUmY&s=20
 - [ ] What's .mjs, I realize some of my files use it, not sure exactly: schema.mjs
+- [ ] About files that are cloud-optimised GeoTIFFs and rasterio
