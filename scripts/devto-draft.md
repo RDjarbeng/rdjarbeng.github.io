@@ -8,7 +8,7 @@ node scripts/devto-draft.mjs _posts/2026-05-16-open-meteo-archive-free-historica
 node scripts/devto-draft.mjs _posts/2026-05-16-open-meteo-archive-free-historical-weather-data.md
 ```
 
-- Key: `DEVTO_API_KEY`, else `~/.config/devto/api_key` (dev.to → Settings → Extensions → API keys).
+- Key: `DEVTO_API_KEY`, else `~/.config/devto/dev-to-key-rdjarbeng.txt` (dev.to → Settings → Extensions → API keys).
   Never commit it.
 - `--dry-run` prints the payload (key redacted) and calls nothing.
 - If an article with the same canonical URL or title exists, it updates that draft instead of

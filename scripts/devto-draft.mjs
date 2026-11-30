@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Upload a blog post to dev.to as an UNPUBLISHED draft with canonical_url pointing at rdjarbeng.com.
 // Usage: node scripts/devto-draft.mjs <_posts/file.md> [--dry-run] [--force-update-published]
-// Key: DEVTO_API_KEY, else ~/.config/devto/api_key. Never printed. See scripts/devto-draft.md.
+// Key: DEVTO_API_KEY, else ~/.config/devto/dev-to-key-rdjarbeng.txt. Never printed. See scripts/devto-draft.md.
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
@@ -97,7 +97,7 @@ if (!article.title) {
 
 function readKey() {
   if (process.env.DEVTO_API_KEY) return process.env.DEVTO_API_KEY.trim();
-  const p = path.join(os.homedir(), ".config", "devto", "api_key");
+  const p = path.join(os.homedir(), ".config", "devto", "dev-to-key-rdjarbeng.txt");
   return fs.existsSync(p) ? fs.readFileSync(p, "utf8").trim() : "";
 }
 
@@ -116,7 +116,7 @@ if (dryRun) {
 
 const key = readKey();
 if (!key) {
-  console.error("No dev.to API key: set DEVTO_API_KEY or create ~/.config/devto/api_key.");
+  console.error("No dev.to API key: set DEVTO_API_KEY or create ~/.config/devto/dev-to-key-rdjarbeng.txt.");
   process.exit(1);
 }
 const headers = { "api-key": key, "Content-Type": "application/json", Accept: "application/vnd.forem.api-v1+json" };
