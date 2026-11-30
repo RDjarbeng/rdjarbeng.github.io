@@ -1,7 +1,7 @@
 ---
 title: "Can an AI model sabotage your work? Alignment, the Claude allegations and what to check"
-date: 2026-11-30T10:13:00+02:00
-published: false
+date: 2026-11-30T10:15:33+02:00
+published: true
 author: Richard
 category: Science & Technology
 tags:
