@@ -1006,3 +1006,11 @@ https://block.xyz/dessa
 - [ ] Paper: A FIX FOR SOFTMAX AND CROSS-ENTROPY, has this been implemented in pytorch and the other places it's used?
 - [ ] Paper: Training language models to follow instructions with human feedback - can we replicate this with a 2B parameter model or less?
 - [ ] News; Anthropic in a lot of heat as devs demonstrate that their models are 'mis-aligned' as the models work to sabotage ML researchers. And the crazy thing is they actually admitted to this. Is anthropic acting as a self appointed police over AI model development and what is their effect on trust? Did this affect their revenue or stock price?
+- [ ] Interesting research here, need to explain this simpler
+
+Plato’s Key · Hazy Research
+https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key
+
+Introducing Plato's Key. A single rotation lets independently trained LLMs use each other’s representations as their own. No gradients required
+
+https://x.com/viviencheng__/status/2125631050319831474?a=Y1j4mv12eKP8RbZZUmY&s=20
