@@ -1,0 +1,16 @@
+diff --git a/node_modules/chokidar/lib/nodefs-handler.js b/node_modules/chokidar/lib/nodefs-handler.js
+--- a/node_modules/chokidar/lib/nodefs-handler.js
++++ b/node_modules/chokidar/lib/nodefs-handler.js
+@@ -462,7 +462,11 @@ _handleRead(directory, initialAdd, wh, target, dir, depth, throttler) {
+     if (!throttler) return;
+   }
+ 
+-  const previous = this.fsw._getWatchedDir(wh.path);
++  // Patched for rdjarbeng.github.io (see patches/): compare with the folder being read. For a glob
++  // watcher wh.path is the glob itself, so "previous" was always empty and every change in the repo
++  // root (each new folder in _site during a full build) re-added and re-scanned every subfolder of
++  // every glob. A second build into _site pushed the dev server from about 0.9 GB to over 1.7 GB.
++  const previous = this.fsw._getWatchedDir(directory);
+   const current = new Set();
+ 
+   let stream = this.fsw._readdirp(directory, {
