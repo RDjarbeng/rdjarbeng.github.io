@@ -307,8 +307,10 @@ function checkPost(file) {
   });
 
   // 4. Humanizer & AI slop patterns
+  let inFence = false;
   bodyLines.forEach((line, idx) => {
     const lineNum = fmMatch[0].split("\n").length + idx;
+    if (/^\s*```/.test(line)) inFence = !inFence;
     const lower = line.toLowerCase();
 
     // Buzzword checks
@@ -370,8 +372,12 @@ function checkPost(file) {
     const generic = /\b(agent|model|summary|suite|tests?|passage|it|they|you)\s+(says|said|wrote|claims|reports)\b/i.test(line) ||
       /\b(I|we|you|only)\s+(say|said|tell|told|wrote)\b/.test(line) || /^#/.test(line);
     const attributes = !generic && /\b(said|says|saying|told|wrote|writes|posted|tweeted|claimed|claims|quoted|according to|stated|announced|denied|responded|replied)\b/i.test(line);
-    const quotes = /"[^"]{12,}"|“[^”]{12,}”/.test(line);
-    if (attributes && quotes && !/\]\((https?:|\/)/.test(line) && !/^\s*(<!--|\|)/.test(line)) {
+    // The quote must sit right next to the verb ('says: "...', '"..." according to'), so
+    // a stray quoted phrase elsewhere in the line doesn't count.
+    const V = "(said|says|saying|told|wrote|writes|posted|tweeted|claimed|quoted|stated|announced|denied|responded|replied)";
+    const quotes = new RegExp(`\\b${V}\\b[,:]?\\s*["“][_*]?[^"”]{12,}|["”]\\s*,?\\s*(according to|${V})\\b`, "i").test(line) &&
+      /"[^"]{12,}"|“[^”]{12,}”/.test(line);
+    if (attributes && quotes && !inFence && !/\]\((https?:|\/)|href=/.test(line) && !/^(\s*(<!--|\|)|\s{4})/.test(line)) {
       issues.push({
         line: lineNum,
         rule: "Unlinked Attribution",
@@ -392,10 +398,22 @@ function checkPost(file) {
     }
   });
 
+  // Source screenshots: a sourced post should show at least one key source (paper abstract,
+  // statement, report page). Made with scripts/screenshot-source.cjs, saved as src-*.jpg.
+  // Suggestion only, no penalty.
+  const extLinks = (body.match(/\]\(https?:\/\//g) || []).length;
+  if (extLinks >= 5 && !/\/src-[^)\s]+\.(jpg|png|webp)/.test(body)) {
+    warnings.push({
+      rule: "Source Screenshot",
+      message: `${extLinks} external sources but no source screenshot. Capture the key one(s) with 'node scripts/screenshot-source.cjs <url> assets/images/posts/<slug>/src-<name>.jpg --text "<passage>"' and caption it with the capture date.`,
+      penalty: 0,
+    });
+  }
+
   // Calculate final score
   const totalPenalties =
-    issues.reduce((acc, i) => acc + (i.penalty || 10), 0) +
-    warnings.reduce((acc, w) => acc + (w.penalty || 5), 0);
+    issues.reduce((acc, i) => acc + (i.penalty ?? 10), 0) +
+    warnings.reduce((acc, w) => acc + (w.penalty ?? 5), 0);
 
   score = Math.max(0, 100 - totalPenalties);
 
