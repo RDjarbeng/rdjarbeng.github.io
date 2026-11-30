@@ -143,6 +143,8 @@ Everything from here on assumes your terminal is sitting inside `my-blog`. This 
 
 **Step 3: Turn this folder into an npm project.**
 
+In the terminal, inside `my-blog` (the project root):
+
 ```bash
 npm init -y
 ```
@@ -150,6 +152,8 @@ npm init -y
 `npm` (Node Package Manager) is the tool that installs and manages JavaScript packages, like Eleventy itself. This command creates a file called **`package.json`** in your project folder. Think of `package.json` as your project's ID card and packing list: it records the project's name, which packages it depends on, and any shortcut commands (called "scripts") you want to be able to run. You didn't have this file a second ago, `npm init` just generated it. The `-y` flag tells npm to accept all the default answers instead of asking you a series of setup questions.
 
 **Step 4: Install Eleventy.**
+
+In the terminal, still in the project root:
 
 ```bash
 npm install --save-dev @11ty/eleventy
@@ -270,7 +274,7 @@ This section is optional and gives context. Before writing your first page, it's
 ## 4. Navigation and Layouts 
 
 1. Install the navigation plugin
-Run this in your terminal, stop the server first with Ctrl+c (Cmd+c for Mac users):
+Run this in your terminal in the project root (`my-blog`). Stop the server first with Ctrl+c (Cmd+c for Mac users):
 
 ```bash
 npm install --save-dev @11ty/eleventy-navigation
@@ -453,7 +457,7 @@ nav ul {
 }
 ```
 
-Now, Add these lines to `eleventy.config.js`:
+Now, add these lines to `eleventy.config.js`, inside the function and before the `return`:
 
 ```js
 eleventyConfig.addPassthroughCopy("src/css");
@@ -490,7 +494,7 @@ module.exports = function (eleventyConfig) {
 Also create an empty file:
 `src/js/main.js` it can stay empty for now, just wired up for later.
 
-**Optional step: Sass.** Eleventy doesn't compile Sass by default, but you can register `.scss` as a first-class template language:
+**Optional step: Sass.** Eleventy doesn't compile Sass by default, but you can register `.scss` as a first-class template language. Run this in the terminal in the project root:
 
 ```bash
 npm install sass
@@ -498,14 +502,14 @@ npm install sass
 
 Add this to your `eleventy.config.js` (this is an addition to what you already have):
 
-Put the require statements (sass and node:path) to the top of the file.
+Put the require statements (sass and node:path) at the top of `eleventy.config.js`:
 
 ```js
 const sass = require("sass");
 const path = require("node:path");
 ```
 
-Add addTemplateFormats and addExtension lines after addPassthroughCopy. Your config should look like this:
+Add addTemplateFormats and addExtension lines after addPassthroughCopy. Your `eleventy.config.js` should look like this:
 
 ```js
 const eleventyNavigationPlugin = require("@11ty/eleventy-navigation");
@@ -644,7 +648,7 @@ Docs: [Collections](https://www.11ty.dev/docs/collections/), [Content Dates](htt
 
 You already saw the custom permalink pattern in the previous section, the `permalink` field in `posts.11tydata.js`. Every post in `src/posts/` picks it up automatically.
 
-**Previous/Next links**, added inside `src\_includes\layouts\post.liquid` at the bottom of the file:
+**Previous/Next links**, added inside `src/_includes/layouts/post.liquid` at the bottom of the file, after the closing `</article>` tag:
 
 ```liquid
 {% assign nextPost = collections.posts | getNextCollectionItem: page %}
@@ -702,7 +706,7 @@ Docs: [Permalinks](https://www.11ty.dev/docs/permalinks/), [Pagination](https://
 
 ## 10. Images
 
-Run this command to install the plugin:
+Run this command in the terminal in the project root to install the plugin:
 
 ```bash
 npm install --save-dev @11ty/eleventy-img
@@ -710,7 +714,7 @@ npm install --save-dev @11ty/eleventy-img
 
 We're going to wrap this plugin in a **shortcode**, a small reusable snippet you can call by name inside a template, similar to a function, that outputs a chunk of HTML. Instead of hand-writing a large, multi-size `<picture>` element every time you place an image, you define the logic once here, then just write `{% image ... %}` wherever you need it.
 
-Add the shortcode in `eleventy.config.js`:
+Add the shortcode in `eleventy.config.js`. The `require` line goes at the top of the file; the `addAsyncShortcode` call goes inside the function, before the `return`:
 
 ```js
 const Image = require("@11ty/eleventy-img");
@@ -741,7 +745,7 @@ eleventyConfig.addAsyncShortcode(
 );
 ```
 
-Use it in Markdown or Liquid:
+Use it in any Markdown or Liquid page, for example in `src/posts/my-first-post.md`, below the front matter. The image file must exist at `src/images/hero.jpg`:
 
 ```liquid
 {% image "./src/images/hero.jpg", "A sunrise over the mountains" %}
@@ -755,7 +759,7 @@ Docs: [Image plugin](https://www.11ty.dev/docs/plugins/image/), [Shortcodes](htt
 
 ## 11. Categories & Tags
 
-Generate a de-duplicated tag list as its own collection:
+Generate a de-duplicated tag list as its own collection. In `eleventy.config.js`, inside the function and before the `return`:
 
 ```js
 eleventyConfig.addCollection("tagList", function (collectionApi) {
@@ -792,7 +796,7 @@ permalink: "/tags/{{ tag | slugify }}/"
 </ul>
 ```
 
-Update the `<title>` line in `base.liquid` so it falls back to the tag name on pages, like this one, that don't set an explicit `title`:
+Replace the `<title>` line in `src/_includes/layouts/base.liquid` so it falls back to the tag name on pages, like this one, that don't set an explicit `title`:
 
 ```liquid
 <title>{{ title | default: tag }} - {{ site.title }}</title>
@@ -1005,7 +1009,7 @@ module.exports = {
 - Setting `permalink: false` tells Eleventy: "Do not write an HTML file for this document into the `_site` directory."
 - Returning `eleventyExcludeFromCollections: true` tells Eleventy: "Do not include this document in `collections.all`, `collections.posts`, or any tag listings."
 
-Now, whenever you start a new post, just add `draft: true` to its front matter:
+Now, whenever you start a new post, just add `draft: true` to its front matter. For example, `src/posts/working-on-a-new-feature.md`:
 
 ```markdown
 ---
@@ -1029,6 +1033,8 @@ An **RSS** or **Atom** feed is an XML file that lets readers subscribe to your b
 Eleventy 3 provides an official RSS plugin with a **Virtual Template** feature. Instead of hand-coding complex XML loops, the plugin generates a compliant feed file directly from your configuration.
 
 **Step 1: Install the RSS plugin.**
+
+In the terminal, in the project root:
 
 ```bash
 npm install @11ty/eleventy-plugin-rss
@@ -1071,7 +1077,7 @@ Add an auto-discovery `<link>` tag inside the `<head>` section of `src/_includes
 <link rel="alternate" type="application/atom+xml" href="/feed.xml" title="{{ site.title }}">
 ```
 
-Feed reader apps and browser extensions check for this tag when a user enters your website URL, allowing one-click subscriptions. You can also add a visible RSS link in your page footer:
+Feed reader apps and browser extensions check for this tag when a user enters your website URL, allowing one-click subscriptions. You can also add a visible RSS link by replacing the `<footer>` block in the same file, `src/_includes/layouts/base.liquid`:
 
 ```liquid
 <footer>
@@ -1143,6 +1149,8 @@ Pagefind is a static search library built specifically for static site generator
 
 **Step 1: Install Pagefind.**
 
+In the terminal, in the project root:
+
 ```bash
 npm install --save-dev pagefind
 ```
@@ -1162,7 +1170,7 @@ Modify your `"build"` script inside `package.json` so Pagefind indexes `_site` r
 
 **Step 3: Add the search interface to your site.**
 
-You can create a dedicated search page at `src/search.liquid` or embed search directly into a sidebar or modal:
+You can create a dedicated search page or embed search directly into a sidebar or modal. For a search page, create `src/search.liquid`:
 
 ```liquid
 ---
@@ -1280,7 +1288,7 @@ We can combine **Open Graph metadata** with **JSON-LD Structured Data**.
 
 ### Part A: Social Meta Tags with `eleventy-plugin-seo`
 
-Install the plugin:
+Install the plugin from the terminal, in the project root:
 
 ```bash
 npm install eleventy-plugin-seo
@@ -1320,7 +1328,7 @@ This tag generates your page `<title>`, `<meta name="description">`, `<link rel=
 
 JSON-LD (JavaScript Object Notation for Linked Data) is a standardized format that provides search engines with explicit information about a page's type (e.g., a news article, blog post, or recipe).
 
-First, register a JSON serialization filter in `eleventy.config.js`:
+First, register a JSON serialization filter in `eleventy.config.js`, inside the function and before the `return`:
 
 ```js
 eleventyConfig.addFilter("jsonify", (value) => JSON.stringify(value));
@@ -1345,7 +1353,7 @@ Next, create `src/_includes/partials/jsonld.liquid`:
 </script>
 ```
 
-Include this partial inside `src/_includes/layouts/post.liquid`:
+Include this partial at the bottom of `src/_includes/layouts/post.liquid`:
 
 ```liquid
 {% include "partials/jsonld.liquid" %}
@@ -1365,6 +1373,8 @@ Rather than loading heavy client-side JavaScript libraries (like Highlight.js or
 
 **Step 1: Install the official syntax highlighting plugin.**
 
+In the terminal, in the project root:
+
 ```bash
 npm install --save-dev @11ty/eleventy-plugin-syntaxhighlight
 ```
@@ -1383,13 +1393,13 @@ module.exports = function (eleventyConfig) {
 
 **Step 3: Add a Prism CSS theme.**
 
-Download any standard Prism CSS theme (such as Prism Tomorrow Dark) or include a stylesheet link in `base.liquid`:
+Download any standard Prism CSS theme (such as Prism Tomorrow Dark) or include a stylesheet link inside the `<head>` of `src/_includes/layouts/base.liquid`:
 
 ```liquid
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css">
 ```
 
-Now, any fenced code block in Markdown posts formats automatically:
+Now, any fenced code block in a Markdown post (any `.md` file in `src/posts/`) formats automatically:
 
 ````markdown
 ```javascript
