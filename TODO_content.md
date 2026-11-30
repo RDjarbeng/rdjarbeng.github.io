@@ -1014,3 +1014,4 @@ https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key
 Introducing Plato's Key. A single rotation lets independently trained LLMs use each other’s representations as their own. No gradients required
 
 https://x.com/viviencheng__/status/2125631050319831474?a=Y1j4mv12eKP8RbZZUmY&s=20
+- [ ] What's .mjs, I realize some of my files use it, not sure exactly: schema.mjs
