@@ -70,7 +70,7 @@ The first attempt came back. It was a nicely rendered photorealistic room, but i
 
 ### Picture 2: Remove the TV
 
-A couple of problems with this photo. It added a TV I never mentioned and had placed the doors on the same wall, this looks more like a hotel room. Not a great start. I corrected it.
+A couple of problems with this photo. It added a TV I never mentioned and put the doors on the same wall, so it looked more like a hotel room. I corrected it.
 
 > There was no tv in the room and the doors were not on the same side of the wall
 

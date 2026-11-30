@@ -51,7 +51,7 @@ category: "Web & Software"
 
 ## The $280 Overnight Surprise
 
-A friend pinged me last week, half-laughing, half-panicking 😅 . He'd been running a couple of AI coding agents overnight, just background refactoring and test generation. He woke up to a $280 bill. One night. One developer.
+A friend pinged me last week, half-laughing, half-panicking 😅 . He'd been running a couple of AI coding agents overnight, just background refactoring and test generation. He woke up to a $280 bill for one night of one developer's agents.
 
 ## The New Math: Tokens vs Headcount
 

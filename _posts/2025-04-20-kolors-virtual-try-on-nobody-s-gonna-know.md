@@ -65,7 +65,7 @@ Let's see what else it can do. Can it change the black suit I am wearing to some
 
 ![Richard doing a suit swap with Kolors virtual try-on](/assets/images/kolors_default_suit_swap.png "Richard doing a suit swap with Kolors virtual try-on")
 
-Not bad at all. It would be a bit hard to tell that the original was a black suit if you hadn't seen it before.
+The result is good: it would be hard to tell that the original was a black suit if you hadn't seen it before.
 
 All right let's try something new I'm going to upload that image with a garment that's not in its library how do I know it's not in its library? Well, because the garment image, with the muscular guy in a vest with gold embroidery, is an AI generated image I took from [Adobe Firefly](https://www.adobe.com/products/firefly.html) so high probability the model was not trained on an image such as this. So let's see if I can change the suit to a 2-piece vest and tie.
 

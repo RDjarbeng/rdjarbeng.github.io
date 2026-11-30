@@ -201,7 +201,7 @@ While stock prices can fall, it is rare to lose _everything_ unless a company go
 You can sell your shares on the exchange through your broker during trading hours. Settlement (receiving the cash) typically takes a few days.
 
 **Is it gambling?**
-No. Investing is buying a piece of a real business. Gambling is betting on an outcome with no underlying asset.
+No: investing is buying a piece of a real business, while gambling is betting on an outcome with no underlying asset.
 
 ## Long-Term Success on the GSE
 
