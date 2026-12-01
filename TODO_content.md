@@ -1025,3 +1025,8 @@ this paragraph is of interest:
 
 
 The obvious baseline is a single inference call to a language model with the full paper given as input. While simple and not totally ineffective given today’s models, this approach is limited by the effective context window of the model to perform deep analysis of the entire paper. Verifying complex mathematical claims requires generating a large number of “thinking tokens,” which can easily exceed a single model’s context capacity.
+- [ ] Write about this, on where to find data on Mining in Ghana.
+
+https://ghana.revenuedev.org/dashboard
+
+can include some analytics and interesting insights.  Wonder which other sites like this are available
