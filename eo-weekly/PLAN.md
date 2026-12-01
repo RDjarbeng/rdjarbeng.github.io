@@ -1,25 +1,27 @@
-# EO Weekly: an open, near-continuous record of gold-mining damage on the Offin River
+# EO Weekly: a ten-year record of mining and river sediment on the Offin around Dunkwa
 
 > **Decision box**
 > - **Cost:** about 70 hours over 12 weeks (front-loaded: 6–8 h in build weeks, 2 h over the holidays). After that, about 1 h a week to keep it running.
 > - **What you get by week 12:** a versioned open dataset with a DOI, an IGARSS 2027 abstract submitted, a workshop paper submitted (if a venue opens), 6 posts, and 6 named organisations that have seen the work.
-> - **Biggest risks:** (1) clouds: the area gets about **14 clear Sentinel-2 views a year and none from July to September** (measured below), so radar has to do the regular work; (2) novelty: **resolved on 1 Dec, and it failed for pits** (see the update below).
+> - **Biggest risks:** (1) clouds: the area gets about **14 clear Sentinel-2 views a year and none from June to September** (measured below); (2) the river signal: Galamsey Tracker found river colour too noisy to show a trend, so the river work may end as a negative result.
 > - **Calendar built for:** the research path. Section 8 says in one line what changes for industry or a business.
 
 **Three assets:** (1) the dataset, (2) the paper, (3) people who know your work because you sent it to them. The posts are a by-product.
 
-> **Update 1 Dec 2026, after the week-1 lit check ([LIT.md](LIT.md)).** [Galamsey Tracker](https://galamseytracker.org) already publishes an open, weekly record of land cleared for mining, built by GitHub Actions, and it covers "Dunkwa-on-Offin and the land around it". The weekly pit series in this plan would duplicate it. What it doesn't have: a consistent history before 2024, and any river sediment measure (it tried river colour and dropped it as too noisy). **Proposed pivot, waiting on Richard:**
-> 1. **History:** the 2017–2026 backfill becomes the dataset's core (yearly now, every clear scene in week 3).
-> 2. **River:** a calibrated sediment index becomes the research question, tested against field turbidity (PMC9793277; the Water Resources Commission). A negative result is still a paper.
-> 3. **Pits:** take them from the Tracker's open `places.csv` instead of rebuilding them, and contact its maintainer first.
+> **Working plan, accepted by Richard on 1 Dec 2026.** The week-1 lit check ([LIT.md](LIT.md)) found that [Galamsey Tracker](https://galamseytracker.org) already publishes an open, weekly record of land cleared for mining that covers "Dunkwa-on-Offin and the land around it". So this plan does not rebuild it:
+> 1. **History:** the 2017–2026 backfill is the dataset's core (yearly now, every clear scene from week 3). The Tracker keeps only the last 12 months, and its trend starts in 2024.
+> 2. **River:** a calibrated sediment index is the research question, tested against field turbidity (PMC9793277; the Water Resources Commission). A negative result is still a paper. Keep method details out of public posts until the result is in.
+> 3. **Pits now:** taken from the Tracker's open `places.csv`, not rebuilt. Its maintainer is the first outreach contact.
 >
-> Sections below still describe the original plan except where marked. The Sentinel-1 pit-extent work (week 2) and the RADD comparison are on hold until the pivot is agreed.
+> Dropped: the weekly Sentinel-1 pit series and the RADD comparison. The Tracker reports that a published Sentinel-1 pond method was only about 6% precise.
+>
+> **Post status:** the part-7 Dunkwa post stays `published: false` until the Tracker overlay and a false-positive check are in.
 
 ## 1. Area, task and what the data allows
 
 **AOI `gh-offin-dunkwa`:** the Offin River corridor around Dunkwa-on-Offin, Central Region, Ghana. Bounding box `-1.84, 5.90, -1.72, 6.02` (lon/lat, about 13 x 13 km). The test window `-1.775, 5.962, -1.755, 5.975` (about 2.2 x 1.4 km) sits on a river bend with active pits on both banks ([figures/aoi-sample-2026-10-02.png](figures/aoi-sample-2026-10-02.png); full AOI: [figures/aoi-full-2026-10-02.png](figures/aoi-full-2026-10-02.png)).
 
-**Task:** track how mining changes the land and the river: hectares of pits and bare ground, hectares of open water and ponds, and a river turbidity proxy.
+**Task (revised 1 Dec):** (1) a consistent yearly-then-per-scene history of bare ground and ponds from 2017, and (2) a river sediment index that may or may not show a trend. Current pits come from Galamsey Tracker.
 
 **Clear-sky budget (measured, test window, 2023–2025 average, from [figures/s2-clear-fraction-sample-window-2022-2026.csv](figures/s2-clear-fraction-sample-window-2022-2026.csv)):**
 
@@ -29,10 +31,10 @@
 | Dec–Jan (best months) | ~4.7 a month | ~3.3 a month | ~2 a month |
 | Jul–Sep | 0 | 0 | 0 |
 
-So a weekly *optical* record is impossible. The design that fits the data:
-- **Sentinel-1 radar** sees through cloud every 6–12 days ([GFW on Sentinel-1](https://www.globalforestwatch.org/blog/data/radd-radar-alerts)). It carries the regular record: **water and pit extent, all year**.
-- **Sentinel-2** adds a sharper pit map and the **turbidity proxy**, but only on the ~14 clear days a year. Radar cannot measure turbidity, so **there is no turbidity data from June to September**. The dataset says so rather than filling the gap.
-- **The pipeline runs weekly** and appends whatever new acquisitions arrived. "Weekly" describes the run, not the observations.
+So a weekly *optical* record is impossible, and the dataset doesn't pretend otherwise:
+- **Sentinel-2** gives the land history and the **sediment index**, on the ~14 clear days a year. There is **no river data from June to September**, and the dataset says so rather than filling the gap.
+- **Sentinel-1 radar** is not part of the plan for now (see the box above). Revisit only if the river index needs rainy-season water extent.
+- **The pipeline runs weekly** and appends whatever new clear acquisitions arrived. "Weekly" describes the run, not the observations.
 
 **Turbidity proxy:** mean red reflectance over *interior* river pixels, eroded one pixel from the bank so mixed land/water pixels don't count. On 2 Oct 2026 it was **0.29**, from 1,935 interior pixels. That is uncalibrated. Before it goes in any pitch, check it against field readings (ask the Water Resources Commission, section 7) and against one clearly clean reference water body in the same scene (week 3).
 
@@ -50,7 +52,7 @@ So a weekly *optical* record is impossible. The design that fits the data:
 
 | Step | Who / what | Tool | Your time |
 |---|---|---|---|
-| 1. Input | New Sentinel-1 RTC and Sentinel-2 L2A scenes from Planetary Computer (free, no account) | STAC in the notebooks | 0 |
+| 1. Input | New Sentinel-2 L2A scenes from Planetary Computer (free, no account), plus the Tracker's weekly `places.csv` for current pits | STAC in the notebooks | 0 |
 | 2. Run | A scheduled **GitHub Actions** job runs the CPU baseline every Monday and commits the new rows. Kaggle GPU covers training and U-Net inference, via `kaggle kernels push` / `status` / `output` | GitHub Actions; `kaggle` CLI | 0 (GPU weeks: 10 min) |
 | 3. Agent draft | Only when something changed: reads the new rows and quicklooks and writes `drafts/weekNN.md` (what changed, one chart, three candidate headlines) | `agy -p` (on your subscription). For harder weeks, `opencode run -m anthropic/claude-sonnet-5-5` | 0 |
 | 4. Judge | `draft-judge` subagent; fix `must` findings | Claude Code | 5 min |
@@ -63,15 +65,15 @@ GitHub Actions runs the baseline because Kaggle notebooks can't be scheduled. A 
 
 **Home:** a new public GitHub repo, for example `eo-weekly-offin`, connected to Zenodo's GitHub integration (one concept DOI; each release gets a version DOI). Mirror releases to a Kaggle Dataset. Licence: CC BY 4.0, with "Contains modified Copernicus Sentinel data [year]".
 
-**`observations.csv`**, one row per acquisition per method version. The Sentinel-2 columns are already produced by the week-1 notebook; Sentinel-1 rows arrive in week 2.
+**`observations.csv`**, one row per acquisition per method version. The columns are already produced by the week-1 notebook (Sentinel-2 only for now).
 
 | column | meaning |
 |---|---|
 | `aoi_id` | `gh-offin-dunkwa` |
 | `acq_date`, `run_date` | image date, processing date |
-| `scene_id`, `sensor` | source scene; `sentinel-2-l2a` or `sentinel-1-rtc` |
+| `scene_id`, `sensor` | source scene; `sentinel-2-l2a` |
 | `bbox_wgs84`, `sample` | area processed; `true` for test windows |
-| `valid_frac`, `valid_ha` | clear share of the AOI (1.0 for radar); filter optical rows on `valid_frac >= 0.6` |
+| `valid_frac`, `valid_ha` | clear share of the AOI; filter optical rows on `valid_frac >= 0.6` |
 | `water_ha`, `bare_ha`, `veg_other_ha` | class areas |
 | `water_core_px`, `water_red_refl_mean` | interior water pixels and the turbidity proxy (Sentinel-2 only; empty below 20 pixels) |
 | `method_version` | e.g. `baseline-indices-v0.1`; never silently change a method |
@@ -97,9 +99,9 @@ Part 1 is [What Satellite Data Could Do for Climate and Food Security, and What 
 
 | Part | Section it builds on | What the post does | Week |
 |---|---|---|---|
-| 2 | *Raw data needs processing* + *Open platforms* | 14 clear days a year: the clear-sky chart, cloud masking, Planetary Computer in 20 lines. Week-1 notebook | 3 |
-| 3 | *Mapping where people live* (radar) | Why radar carries the record from July to September, and what it can't see (turbidity) | 6 |
-| 4 | *Forest loss alerts* | The pit series against RADD alerts on the same AOI: what each catches | 9 |
+| 2 (site part 7) | *Raw data needs processing* + *Open platforms* | Drafted 1 Dec: the 2017–2026 history around Dunkwa, the clear-sky chart, Planetary Computer in a few lines. Held until checked | when checked |
+| 3 | *Raw data needs processing* (rivers) | The river result, positive or negative, once it is in | 6 or later |
+| 4 | *Forest loss alerts* | Our history against the Tracker's weekly patches: what each catches | 9 |
 | 5 | *Free maps of Africa's farms and water* | The water class against Digital Earth Africa's water layer; a river that is "water" but brown | 11 |
 | 6 | *Maps must reach the people who decide* | What happened when the data went to the organisations in section 7 | 12 |
 | later | *Crop monitoring* | Farmland and forest replaced by pits since 2017 | after 12 |
@@ -111,13 +113,13 @@ Part 1 is [What Satellite Data Could Do for Climate and Food Security, and What 
 | Wk | Dates | Hours | Build | Ship |
 |---|---|---|---|---|
 | 1 | 30 Nov – 6 Dec | 6 | **Status 1 Dec: backfill, lit check and full-AOI run done; data repo left for Richard.** **History first:** yearly dry-season backfill 2017–2026 on the full AOI ([mvp/yearly_backfill.py](mvp/yearly_backfill.py): one median composite per Nov–Mar season, town masked with ESA WorldCover built-up; MVP run on 30 Nov, about 70 min on a laptop, unvalidated). First result: bare ground outside town stayed between about 350 and 500 ha from 2017 to 2023, then rose to 562, 789 and 964 ha in 2024–2026, while water and ponds rose from 136 to 321 ha ([mvp/output/yearly_areas.png](mvp/output/yearly_areas.png), [mvp/output/before_after.png](mvp/output/before_after.png)). **Lit check** done ([LIT.md](LIT.md)): novelty fails for pits (Galamsey Tracker), and the Tracker's 98.5 ha of new patches in the AOI agree in direction with our +175 ha. **Full-AOI run** done: best scene in the last 60 days was 22 Oct 2026, only 65% clear, so the row is flagged (water 62 ha, bare 429 ha with the town unmasked; not comparable with the composites). Create the data repo: Richard | Part 2 drafted early (unpublished) |
-| 2 | 7 – 13 Dec | 7 | *On hold pending the pivot:* Sentinel-1 notebook for water and pit extent. If the pivot is agreed: a river sediment notebook (interior pixels, fixed season, many scenes) and a GitHub Actions weekly cron | — |
+| 2 | 7 – 13 Dec | 7 | Tracker overlay and false-positive check for the Dunkwa post; river sediment notebook (interior pixels, fixed season, many scenes); GitHub Actions weekly cron | — |
 | 3 | 14 – 20 Dec | 8 | 200–300 hand labels (pits, ponds, turbid water, town); score the yearly backfill on them, then extend it to every clear scene 2017–2026; clean-water reference for turbidity | Part 2 |
 | 4 | 21 – 27 Dec | 2 | Scores on labels (F1 / IoU) | — |
 | 5 | 28 Dec – 3 Jan | 2 | **Day-30 check (30 Dec)**; Zenodo link | release **v0.1** + DOI |
 | 6 | 4 – 10 Jan | 7 | IGARSS abstract | **submit IGARSS by 10 Jan**; Part 3 |
 | 7 | 11 – 17 Jan | 8 | U-Net on Kaggle GPU against the baseline (add YOLO-seg as one comparison row) | outreach round 1 (3 orgs) |
-| 8 | 18 – 24 Jan | 7 | Method **v0.2**: full rerun over the history; RADD comparison | outreach round 2 (3 orgs) |
+| 8 | 18 – 24 Jan | 7 | Method **v0.2**: full rerun over the history; compare 2024–2026 with the Tracker's patches | outreach round 2 (3 orgs) |
 | 9 | 25 – 31 Jan | 8 | Workshop paper draft on v0.2; **day-60 outreach check (29 Jan)** | Part 4 |
 | 10 | 1 – 7 Feb | 6 | Submit ML4RS if open; otherwise hold for EarthVision | release v0.2 |
 | 11 | 8 – 14 Feb | 4 | Digital Earth Africa water comparison | Part 5 |
@@ -130,7 +132,7 @@ Total ≈ 69 h. Outreach starts in mid-January because government offices and ne
 | Test | Continue | Pivot | Kill |
 |---|---|---|---|
 | Novelty (week-1 lit check) — **result 1 Dec: kill for weekly pits, continue for history and river** | No open sub-monthly pit + water series exists | One exists but is closed or annual: position as the open, more frequent version, and contact its authors | An open series with the same cadence covers this river: drop the task, keep the pipeline for another AOI |
-| Radar carries the record | Sentinel-1 shows pit/water change in 2024 that matches the clear Sentinel-2 views | Radar can't separate pits from bare ground: go to a monthly optical composite and drop the "near-continuous" claim (still a dataset paper) | Neither radar nor monthly composites give a usable series |
+| River signal | Within-season scatter of the sediment index is smaller than the change between years | Scatter is close to the change: move to seasonal medians and field calibration only | Scatter swamps any change, as the Tracker found: write it up as a negative result and keep the land history |
 | Accuracy on labels | F1 ≥ 0.7 for pits/bare and IoU ≥ 0.7 for water | Below that: bring the U-Net forward | Labels show the classes can't be told apart at 10 m |
 | Pipeline | 3 of 4 weekly runs need no fixes | Simplify (CSV only, no GeoTIFFs) | — |
 | Your time | ≤ 25 h spent so far | Over: cut to 4 posts | — |
