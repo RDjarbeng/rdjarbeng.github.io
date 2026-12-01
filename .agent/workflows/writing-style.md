@@ -18,6 +18,8 @@ When writing or editing posts for this website, follow these rules:
 
 ## Tone
 
+0. **No "not X, it's Y" framing**, in any form. The full rule, shared by all projects, is the `richard-writing-style` skill (`~/.claude/skills/richard-writing-style/SKILL.md`).
+
 1. **Avoid asking questions to the reader** unless the post is explicitly a discussion or Q&A. Posts should make statements, not interview the reader.
    - ❌ `What do you think? Best moment in history?`
    - ❌ `Destiny?`
