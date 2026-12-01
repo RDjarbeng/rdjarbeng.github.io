@@ -243,3 +243,4 @@ https://rdjarbeng.com/what-can-you-do-testing-ai-agents-gemini-argon-and-claude/
 - [ ] A lot of my emails to this website domain email end up in spam, setup the SPF, DKIM, DMARC
 - [ ] Add a quick way for readers to report a post that's broken or not working without having to create an issue or send me an email directly.
 - [ ] SveltiaCMS Error: _posts/2026-01-15-the-hidden-cost-of-bad-air-fact-checking-the-impact-on-our-children.md could not be parsed due to YAMLParseError: Nested mappings are not allowed in compact mappings at line 15, column 14:
+- [ ] Pagespeed insights give a score of 78 for mobile for this site, need to do better, desktop looks better though
