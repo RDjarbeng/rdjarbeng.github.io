@@ -1,0 +1,7 @@
+pystac-client
+planetary-computer
+rasterio
+numpy
+pandas
+matplotlib
+scipy
