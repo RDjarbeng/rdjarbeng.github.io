@@ -1017,3 +1017,11 @@ https://x.com/viviencheng__/status/2125631050319831474?a=Y1j4mv12eKP8RbZZUmY&s=2
 - [ ] What's .mjs, I realize some of my files use it, not sure exactly: schema.mjs
 - [ ] About files that are cloud-optimised GeoTIFFs and rasterio
 - [ ] I wonder if something like this exists for the major conferences that's combined https://papercopilot.com/statistics/cvpr-statistics/
+- [ ] Need a post on this: https://arxiv.org/html/2606.28277v1
+
+This post can also be referenced in the how models proces pdfs posts and the context window posts oin why AI agents forget.
+
+this paragraph is of interest:
+
+
+The obvious baseline is a single inference call to a language model with the full paper given as input. While simple and not totally ineffective given today’s models, this approach is limited by the effective context window of the model to perform deep analysis of the entire paper. Verifying complex mathematical claims requires generating a large number of “thinking tokens,” which can easily exceed a single model’s context capacity.
