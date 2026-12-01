@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <clipPath id="map-clip">
+      <rect x="9" y="9" width="192" height="272" rx="8"/>
+    </clipPath>
+  </defs>
+
+  <!-- Cream matte background -->
+  <rect width="1280" height="720" fill="#f4f1e6"/>
+
+  <!-- Left half: three-line headline in solid black -->
+  <g fill="#141414" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="74" font-weight="900">
+    <text x="72" y="275">Who</text>
+    <text x="72" y="365">already maps</text>
+    <text x="72" y="455">galamsey?</text>
+  </g>
+
+  <!-- Right half: four fanned map cards -->
+  <!-- Card 1 (back-left) -->
+  <g transform="rotate(-24 930 680) translate(825 195)">
+    <rect x="0" y="0" width="210" height="290" rx="14" fill="#ffffff" stroke="#141414" stroke-width="3"/>
+    <g clip-path="url(#map-clip)">
+      <rect x="9" y="9" width="192" height="272" fill="#3d634e"/>
+      <path d="M 0 0 L 145 0 C 120 55 85 75 95 125 C 70 140 25 130 0 110 Z" fill="#1b3b2b"/>
+      <path d="M 0 185 C 45 170 95 195 110 245 L 125 290 L 0 290 Z" fill="#1b3b2b"/>
+      <path d="M 140 120 C 175 110 210 135 210 175 L 210 290 L 145 290 C 130 230 120 165 140 120 Z" fill="#1b3b2b"/>
+      <path d="M 78 -10 C 42 55 92 105 58 165 C 32 212 76 250 62 300" fill="none" stroke="#cbb87b" stroke-width="18" stroke-linecap="round"/>
+      <path d="M 28 56 C 42 48 56 58 52 74 C 48 88 26 88 22 72 C 19 62 22 59 28 56 Z" fill="#cbb87b" stroke="#141414" stroke-width="2"/>
+      <path d="M 78 192 C 92 186 102 198 96 212 C 90 224 72 220 70 206 C 69 198 72 194 78 192 Z" fill="#cbb87b" stroke="#141414" stroke-width="2"/>
+    </g>
+  </g>
+
+  <!-- Card 2 (mid-left) -->
+  <g transform="rotate(-8 930 680) translate(825 195)">
+    <rect x="0" y="0" width="210" height="290" rx="14" fill="#ffffff" stroke="#141414" stroke-width="3"/>
+    <g clip-path="url(#map-clip)">
+      <rect x="9" y="9" width="192" height="272" fill="#1b3b2b"/>
+      <path d="M 0 40 C 60 25 115 65 155 45 L 210 30 L 210 170 C 165 185 110 140 65 165 C 35 180 15 165 0 150 Z" fill="#3d634e"/>
+      <path d="M 35 235 C 85 215 135 230 175 290 L 15 290 Z" fill="#3d634e"/>
+      <path d="M 42 -10 C 88 45 36 108 80 164 C 110 202 48 248 72 300" fill="none" stroke="#cbb87b" stroke-width="18" stroke-linecap="round"/>
+      <path d="M 26 112 C 40 104 52 118 46 134 C 40 148 20 144 18 128 C 17 120 20 115 26 112 Z" fill="#cbb87b" stroke="#141414" stroke-width="2"/>
+      <path d="M 94 34 C 108 28 120 40 114 54 C 108 66 88 64 86 50 C 85 42 88 37 94 34 Z" fill="#cbb87b" stroke="#141414" stroke-width="2"/>
+    </g>
+  </g>
+
+  <!-- Card 3 (mid-right) -->
+  <g transform="rotate(8 930 680) translate(825 195)">
+    <rect x="0" y="0" width="210" height="290" rx="14" fill="#ffffff" stroke="#141414" stroke-width="3"/>
+    <g clip-path="url(#map-clip)">
+      <rect x="9" y="9" width="192" height="272" fill="#3d634e"/>
+      <path d="M 0 0 L 130 0 C 115 45 95 95 55 105 C 25 112 10 95 0 80 Z" fill="#1b3b2b"/>
+      <path d="M 65 145 C 115 125 165 150 210 130 L 210 290 L 40 290 C 30 240 35 160 65 145 Z" fill="#1b3b2b"/>
+      <path d="M 92 -10 C 62 48 32 95 64 155 C 94 210 40 250 58 300" fill="none" stroke="#cbb87b" stroke-width="18" stroke-linecap="round"/>
+      <path d="M 24 62 C 38 56 48 68 44 82 C 39 94 22 92 18 78 C 16 70 18 65 24 62 Z" fill="#cbb87b" stroke="#141414" stroke-width="2"/>
+      <path d="M 78 214 C 92 208 102 222 95 236 C 88 248 70 244 68 230 C 67 222 71 217 78 214 Z" fill="#cbb87b" stroke="#141414" stroke-width="2"/>
+    </g>
+  </g>
+
+  <!-- Card 4 (front) -->
+  <g transform="rotate(24 930 680) translate(825 195)">
+    <rect x="0" y="0" width="210" height="290" rx="14" fill="#ffffff" stroke="#141414" stroke-width="3"/>
+    <g clip-path="url(#map-clip)">
+      <rect x="9" y="9" width="192" height="272" fill="#3d634e"/>
+      <path d="M 0 0 L 140 0 C 125 48 95 72 72 108 C 45 122 18 110 0 92 Z" fill="#1b3b2b"/>
+      <path d="M 122 88 C 155 72 188 85 210 70 L 210 218 C 175 205 145 215 128 188 C 110 160 105 102 122 88 Z" fill="#1b3b2b"/>
+      <path d="M 0 185 C 42 172 78 195 92 238 C 102 268 95 282 95 290 L 0 290 Z" fill="#1b3b2b"/>
+      <path d="M 148 -10 C 132 45 72 72 84 132 C 96 190 146 218 122 300" fill="none" stroke="#cbb87b" stroke-width="20" stroke-linecap="round"/>
+      <path d="M 44 68 C 60 58 78 70 72 90 C 66 106 42 104 36 86 C 33 77 36 72 44 68 Z" fill="#cbb87b" stroke="#141414" stroke-width="2.2"/>
+      <path d="M 52 152 C 74 140 96 154 90 176 C 84 196 52 196 44 174 C 41 164 44 156 52 152 Z" fill="#cbb87b" stroke="#141414" stroke-width="2.2"/>
+    </g>
+  </g>
+
+  <!-- Small black magnifying glass resting over the front card (white outline for contrast) -->
+  <g>
+    <circle cx="1032" cy="372" r="44" fill="none" stroke="#ffffff" stroke-width="15"/>
+    <line x1="1064" y1="401" x2="1122" y2="453" stroke="#ffffff" stroke-width="20" stroke-linecap="round"/>
+    <circle cx="1032" cy="372" r="44" fill="none" stroke="#141414" stroke-width="10"/>
+    <line x1="1064" y1="401" x2="1122" y2="453" stroke="#141414" stroke-width="14" stroke-linecap="round"/>
+  </g>
+
+  <!-- Watermark -->
+  <text x="1224" y="690" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#141414">rdjarbeng.com</text>
+</svg>
