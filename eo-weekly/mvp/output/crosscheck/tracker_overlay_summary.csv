@@ -1,0 +1,11 @@
+,value
+tracker_patches_in_aoi,48.0
+patches_first_seen_by_31_Mar_2026,46.0
+caught_bare26_ge_25pct (window),23.0
+caught_any_bare26 (window),40.0
+caught_new_bare_ge_10pct (window),29.0
+new_bare_ha_total,509.4
+new_bare_ha_inside_tracker_circles,40.0
+new_bare_ha_outside,469.4
+new_bare_share_outside,0.921
+bare_lost_ha,334.3

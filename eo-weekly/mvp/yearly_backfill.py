@@ -109,6 +109,11 @@ for y in YEARS:
                  "bare_ha": round(float(((cls == 2) & ~town).sum() * px_ha), 1),
                  "bare_ha_raw": round(float((cls == 2).sum() * px_ha), 1)})
     maps[y] = (m, cls)
+    if os.environ.get("EO_SAVE_RASTERS"):   # composites and classes for cross-checks (eo-weekly/mvp/crosscheck.py)
+        t = GRID["transform"]
+        np.savez_compressed(OUT / f"composite_{y}.npz", cls=cls, town=town,
+                            **{k: m[k].astype("float32") for k in ["blue", "green", "red", "nir", "swir1"]},
+                            transform=np.array([t.a, t.b, t.c, t.d, t.e, t.f]), crs=str(GRID["crs"]))
     print(rows[-1], flush=True)
 
 df = pd.DataFrame(rows)
