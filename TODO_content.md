@@ -1048,3 +1048,4 @@ It was not till I was in college that the idea of work finally broke free from t
 - [ ] Paul Graham Quote: After a while you get tired of lying on the beach. If you want to stay happy, you have to do something.
 
 https://www.paulgraham.com/love.html
+- [ ] Thinking of using figkit or the video animator to try and make text content that animates. This quote from Paul Graham might be a good start: That's what leads people to try to write novels, for example. They like reading novels. They notice that people who write them win Nobel prizes. What could be more wonderful, they think, than to be a novelist? But liking the idea of being a novelist is not enough; you have to like the actual work of novel-writing if you're going to be good at it; you have to like making up elaborate lies.
