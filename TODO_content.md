@@ -1038,3 +1038,10 @@ I opened an issue 3 years ago on React charts that got closed today. Why even bo
 "...the mere consciousness of an engagement will sometimes worry a whole day."
 
 – Charles Dickens
+- [ ] Profiles on people: Sam Altman, Trevor Blackwell, Paul Buchheit, Jessica Livingston, and Robert Morris
+
+These people are credited by Paul Graham in his essay Maker's Schedule, Manager's Schedule https://www.paulgraham.com/makersschedule.html
+
+Side note: what does Paul Graham mean in this, with the Einstein stuff:
+https://www.paulgraham.com/love.html
+It was not till I was in college that the idea of work finally broke free from the idea of making a living. Then the important question became not how to make money, but what to work on. Ideally these coincided, but some spectacular boundary cases (like Einstein in the patent office) proved they weren't identical.
