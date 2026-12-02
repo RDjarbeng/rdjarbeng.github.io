@@ -1045,3 +1045,6 @@ These people are credited by Paul Graham in his essay Maker's Schedule, Manager'
 Side note: what does Paul Graham mean in this, with the Einstein stuff:
 https://www.paulgraham.com/love.html
 It was not till I was in college that the idea of work finally broke free from the idea of making a living. Then the important question became not how to make money, but what to work on. Ideally these coincided, but some spectacular boundary cases (like Einstein in the patent office) proved they weren't identical.
+- [ ] Paul Graham Quote: After a while you get tired of lying on the beach. If you want to stay happy, you have to do something.
+
+https://www.paulgraham.com/love.html
