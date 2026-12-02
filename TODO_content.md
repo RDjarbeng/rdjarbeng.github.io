@@ -1030,3 +1030,5 @@ The obvious baseline is a single inference call to a language model with the ful
 https://ghana.revenuedev.org/dashboard
 
 can include some analytics and interesting insights.  Wonder which other sites like this are available
+- [ ] This might make a good post on dev.to or this website, should consider how to structure it so it's not seen as complaining but something the reader can take away from:
+I opened an issue 3 years ago on React charts that got closed today. Why even bother?https://github.com/reactchartjs/react-chartjs-2/issues/1192#event-37753836296
