@@ -1033,3 +1033,8 @@ can include some analytics and interesting insights.  Wonder which other sites l
 - [ ] This might make a good post on dev.to or this website, should consider how to structure it so it's not seen as complaining but something the reader can take away from:
 I opened an issue 3 years ago on React charts that got closed today. Why even bother?https://github.com/reactchartjs/react-chartjs-2/issues/1192#event-37753836296
 - [ ] Paper for google's deep review tool, not sure how to frame it as a post though: https://arxiv.org/html/2606.28277v1
+- [ ] Nice quote:
+
+"...the mere consciousness of an engagement will sometimes worry a whole day."
+
+– Charles Dickens
