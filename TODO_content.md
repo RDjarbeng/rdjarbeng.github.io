@@ -1051,3 +1051,7 @@ https://www.paulgraham.com/love.html
 - [ ] Thinking of using figkit or the video animator to try and make text content that animates. This quote from Paul Graham might be a good start: That's what leads people to try to write novels, for example. They like reading novels. They notice that people who write them win Nobel prizes. What could be more wonderful, they think, than to be a novelist? But liking the idea of being a novelist is not enough; you have to like the actual work of novel-writing if you're going to be good at it; you have to like making up elaborate lies.
 - [ ] Write a post on the neural basis of cognition I see CMU has a Center for the Neural Basis of Cognition where does that fall, let's see how to structure this
 - [ ] What do you know about smartAfrica, the AI Africa Academy and Google. I saw them have a session at CMU-Africa and I am interested in how this works. Is it with funding from Google? This funding can anyone apply, organization, lab, individual? Who would be a good fit, Would it be AI related? What are some possible projects they've worked on in the past or funded? And what are the expected outcomes?
+- [ ] Scalable AI | Fall 2026 | UC Berkeley
+https://scalable-ai.eecs.berkeley.edu/F2026/#syllabus
+
+Consider this UC Berkeley course, especially the recommended reading section
