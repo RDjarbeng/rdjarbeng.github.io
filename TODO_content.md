@@ -1060,3 +1060,4 @@ Consider this UC Berkeley course, especially the recommended reading section
 - [ ] The problem with long horizon tasks >10minutes, how are we doing  in tech & robotics so far
 - [ ] Some startup programmes in Tech worth knowing: Nvidia Inception, Google for Startups Cloud, AWS Activate and Microsoft for Startups
 - [ ] How to get faster internet, run jobs in the cloud for instance? on this connection the same 8 GB stack took over an hour that Kaggle did in 3 minutes.
+- [ ] Consider building on top of this for agents, so that when it comes to experimentation when it comes to obtaining the right image model for a particular task it will be easy for an agent to select: https://dronelab.dev/posts/which-image-models-are-best-updated/
