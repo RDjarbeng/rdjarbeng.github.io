@@ -1055,3 +1055,4 @@ https://www.paulgraham.com/love.html
 https://scalable-ai.eecs.berkeley.edu/F2026/#syllabus
 
 Consider this UC Berkeley course, especially the recommended reading section
+- [ ] One problem I would like solved: how to open word in a way that other apps can edit while looking at a document
