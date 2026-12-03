@@ -1059,3 +1059,4 @@ Consider this UC Berkeley course, especially the recommended reading section
 - [ ] Desktop Word places a temporary lock file ~$) on local files while open, which can block other programs or scripts from writing to the file. Close Word (and end any leftover WINWORD.EXE processes in Task Manager if a lock lingers) when another app needs to modify the file directly.
 - [ ] The problem with long horizon tasks >10minutes, how are we doing  in tech & robotics so far
 - [ ] Some startup programmes in Tech worth knowing: Nvidia Inception, Google for Startups Cloud, AWS Activate and Microsoft for Startups
+- [ ] How to get faster internet, run jobs in the cloud for instance? on this connection the same 8 GB stack took over an hour that Kaggle did in 3 minutes.
