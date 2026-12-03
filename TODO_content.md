@@ -1057,3 +1057,4 @@ https://scalable-ai.eecs.berkeley.edu/F2026/#syllabus
 Consider this UC Berkeley course, especially the recommended reading section
 - [ ] One problem I would like solved: how to open word in a way that other apps can edit while looking at a document
 - [ ] Desktop Word places a temporary lock file ~$) on local files while open, which can block other programs or scripts from writing to the file. Close Word (and end any leftover WINWORD.EXE processes in Task Manager if a lock lingers) when another app needs to modify the file directly.
+- [ ] The problem with long horizon tasks >10minutes, how are we doing  in tech & robotics so far
