@@ -245,3 +245,7 @@ https://rdjarbeng.com/what-can-you-do-testing-ai-agents-gemini-argon-and-claude/
 - [ ] SveltiaCMS Error: _posts/2026-01-15-the-hidden-cost-of-bad-air-fact-checking-the-impact-on-our-children.md could not be parsed due to YAMLParseError: Nested mappings are not allowed in compact mappings at line 15, column 14:
 - [ ] Pagespeed insights give a score of 78 for mobile for this site, need to do better, desktop looks better though
 - [ ] ^Added 1st December 2026
+- [ ] Internal Media Storage - Sveltia CMS
+https://sveltiacms.app/docs/media/internal#asset-metadata
+
+SveltiaCMS media has new features, time to implement
