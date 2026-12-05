@@ -1075,3 +1075,15 @@ The project shouldn't use API's in my opinion because that introduces an externa
 - [ ] Decoding distance information from latitude and longitude GPS coordinates:
 
 Metres. The code stores each latitude and longitude as a whole number in millionths of a degree. One degree of latitude is about 111,320 m, so one unit is about 0.111 m (M_PER_UNIT = 0.111 in the code). Kigali is almost on the equator, so a unit of longitude is the same size. An error of 300 units is 300 × 0.111 ≈ 33 m.
+- [ ] Add this to the post on the AQI scale: 
+
+https://x.com/yashv_r/status/2129107054975676488?a=cGfSe1PhklW4N_meYMg&s=20
+
+Embedded post on twitter:
+
+<blockquote class="twitter-tweet"><p lang="en" dir="ltr">Google was using US AQI with the VPN on, and Indian AQI with it off.
+
+Came across this really good read while trying to understand the difference - -
+
+https://t.co/DzNyl5YiNB https://t.co/PIXNaN6ovx</p>&mdash; Yashveer (@yashv_r) <a href="https://x.com/yashv_r/status/2129107054975676488?ref_src=twsrc%5Etfw">December 5, 2026</a></blockquote>
+<script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
