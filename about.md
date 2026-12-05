@@ -136,6 +136,7 @@ description: Richard Djarbeng is a software and machine learning engineer and re
         <h3 class="cv-entry__title">MSc Electrical and Computer Engineering</h3>
         <p class="cv-entry__org">Carnegie Mellon University, Kigali, Rwanda and Pittsburgh, USA</p>
         <p>Focused on machine learning and software engineering. I was president of the Internet of Things club.</p>
+        <p>During my time at CMU, I took graduate courses in Internet of Things, applied machine learning, deep learning, and wireless networks. I also had the opportunity to work in robotics, taking the cognitive robotics course, and understanding how robots work and how cognition works within the human cognitive system. Other courses include tracks in entrepreneurship and research. I also have experience in computer vision and autonomous driving. Air quality modeling research was conducted during my final semester at Carnegie Mellon University with Prof. Albert Presto at the <a href="https://www.cmu.edu/caps/" rel="noreferrer">Center for Atmospheric Particle Studies (CAPS)</a>.</p>
         <details class="cv-more">
           <summary>Selected coursework</summary>
           <ul>
