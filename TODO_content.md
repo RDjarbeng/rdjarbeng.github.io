@@ -1061,3 +1061,13 @@ Consider this UC Berkeley course, especially the recommended reading section
 - [ ] Some startup programmes in Tech worth knowing: Nvidia Inception, Google for Startups Cloud, AWS Activate and Microsoft for Startups
 - [ ] How to get faster internet, run jobs in the cloud for instance? on this connection the same 8 GB stack took over an hour that Kaggle did in 3 minutes.
 - [ ] Consider building on top of this for agents, so that when it comes to experimentation when it comes to obtaining the right image model for a particular task it will be easy for an agent to select: https://dronelab.dev/posts/which-image-models-are-best-updated/
+- [ ] Let's try running two agents (multi-agent system) where two agents are aware of the other, hmm would it make a difference if they are working on the same project but they are not aware of each other's presence, will they eventually catch on that there's another one editing or contributing to the project.
+
+Proposed implementation
+
+Give a task to both agents and tell them to work on this. But there is one thing they should know their other agent is also working on this. Would ve interesting to know if they will willingly collaborate or not. Does it make a difference when they are just aware of each others presence vs when they are told to collaborate (be nice to each other). How will they collaborate? Will there be a power struggle to see who coordinates vs who implements. Will one of them assign themselves as the boss/manager over the project or will it be equal basis. I'm thinking one of them will be lazy and leave the work to the other one. Or both might try to outdo each other.
+
+Wondering which type of project would be suitable for this. It has to be something the agents can do but a little non-trivial, a website landing page is something agents have mastered so thats out, although it might be a good base experiment. 
+The outcome also needs to be measurable, one metric, later we can scale to other metrics if we figure out how to evaluate them easily 
+
+The project shouldn't use API's in my opinion because that introduces an external factor. Let's think more about this
