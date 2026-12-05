@@ -1016,3 +1016,62 @@ Introducing Plato's Key. A single rotation lets independently trained LLMs use e
 https://x.com/viviencheng__/status/2125631050319831474?a=Y1j4mv12eKP8RbZZUmY&s=20
 - [ ] What's .mjs, I realize some of my files use it, not sure exactly: schema.mjs
 - [ ] About files that are cloud-optimised GeoTIFFs and rasterio
+- [ ] I wonder if something like this exists for the major conferences that's combined https://papercopilot.com/statistics/cvpr-statistics/
+- [ ] Need a post on this: https://arxiv.org/html/2606.28277v1
+
+This post can also be referenced in the how models proces pdfs posts and the context window posts oin why AI agents forget.
+
+this paragraph is of interest:
+
+
+The obvious baseline is a single inference call to a language model with the full paper given as input. While simple and not totally ineffective given today’s models, this approach is limited by the effective context window of the model to perform deep analysis of the entire paper. Verifying complex mathematical claims requires generating a large number of “thinking tokens,” which can easily exceed a single model’s context capacity.
+- [ ] Write about this, on where to find data on Mining in Ghana.
+
+https://ghana.revenuedev.org/dashboard
+
+can include some analytics and interesting insights.  Wonder which other sites like this are available
+- [ ] This might make a good post on dev.to or this website, should consider how to structure it so it's not seen as complaining but something the reader can take away from:
+I opened an issue 3 years ago on React charts that got closed today. Why even bother?https://github.com/reactchartjs/react-chartjs-2/issues/1192#event-37753836296
+- [ ] Paper for google's deep review tool, not sure how to frame it as a post though: https://arxiv.org/html/2606.28277v1
+- [ ] Nice quote:
+
+"...the mere consciousness of an engagement will sometimes worry a whole day."
+
+– Charles Dickens
+- [ ] Profiles on people: Sam Altman, Trevor Blackwell, Paul Buchheit, Jessica Livingston, and Robert Morris
+
+These people are credited by Paul Graham in his essay Maker's Schedule, Manager's Schedule https://www.paulgraham.com/makersschedule.html
+
+Side note: what does Paul Graham mean in this, with the Einstein stuff:
+https://www.paulgraham.com/love.html
+It was not till I was in college that the idea of work finally broke free from the idea of making a living. Then the important question became not how to make money, but what to work on. Ideally these coincided, but some spectacular boundary cases (like Einstein in the patent office) proved they weren't identical.
+- [ ] Paul Graham Quote: After a while you get tired of lying on the beach. If you want to stay happy, you have to do something.
+
+https://www.paulgraham.com/love.html
+- [ ] Thinking of using figkit or the video animator to try and make text content that animates. This quote from Paul Graham might be a good start: That's what leads people to try to write novels, for example. They like reading novels. They notice that people who write them win Nobel prizes. What could be more wonderful, they think, than to be a novelist? But liking the idea of being a novelist is not enough; you have to like the actual work of novel-writing if you're going to be good at it; you have to like making up elaborate lies.
+- [ ] Write a post on the neural basis of cognition I see CMU has a Center for the Neural Basis of Cognition where does that fall, let's see how to structure this
+- [ ] What do you know about smartAfrica, the AI Africa Academy and Google. I saw them have a session at CMU-Africa and I am interested in how this works. Is it with funding from Google? This funding can anyone apply, organization, lab, individual? Who would be a good fit, Would it be AI related? What are some possible projects they've worked on in the past or funded? And what are the expected outcomes?
+- [ ] Scalable AI | Fall 2026 | UC Berkeley
+https://scalable-ai.eecs.berkeley.edu/F2026/#syllabus
+
+Consider this UC Berkeley course, especially the recommended reading section
+- [ ] One problem I would like solved: how to open word in a way that other apps can edit while looking at a document
+- [ ] Desktop Word places a temporary lock file ~$) on local files while open, which can block other programs or scripts from writing to the file. Close Word (and end any leftover WINWORD.EXE processes in Task Manager if a lock lingers) when another app needs to modify the file directly.
+- [ ] The problem with long horizon tasks >10minutes, how are we doing  in tech & robotics so far
+- [ ] Some startup programmes in Tech worth knowing: Nvidia Inception, Google for Startups Cloud, AWS Activate and Microsoft for Startups
+- [ ] How to get faster internet, run jobs in the cloud for instance? on this connection the same 8 GB stack took over an hour that Kaggle did in 3 minutes.
+- [ ] Consider building on top of this for agents, so that when it comes to experimentation when it comes to obtaining the right image model for a particular task it will be easy for an agent to select: https://dronelab.dev/posts/which-image-models-are-best-updated/
+- [ ] Let's try running two agents (multi-agent system) where two agents are aware of the other, hmm would it make a difference if they are working on the same project but they are not aware of each other's presence, will they eventually catch on that there's another one editing or contributing to the project.
+
+Proposed implementation
+
+Give a task to both agents and tell them to work on this. But there is one thing they should know their other agent is also working on this. Would ve interesting to know if they will willingly collaborate or not. Does it make a difference when they are just aware of each others presence vs when they are told to collaborate (be nice to each other). How will they collaborate? Will there be a power struggle to see who coordinates vs who implements. Will one of them assign themselves as the boss/manager over the project or will it be equal basis. I'm thinking one of them will be lazy and leave the work to the other one. Or both might try to outdo each other.
+
+Wondering which type of project would be suitable for this. It has to be something the agents can do but a little non-trivial, a website landing page is something agents have mastered so thats out, although it might be a good base experiment. 
+The outcome also needs to be measurable, one metric, later we can scale to other metrics if we figure out how to evaluate them easily 
+
+The project shouldn't use API's in my opinion because that introduces an external factor. Let's think more about this
+- [ ] Continuation: Maybe we can make a benchmark that measures how our agents can collaborate with each other I wonder you do use English or find some other ways to talk to each other
+- [ ] Decoding distance information from latitude and longitude GPS coordinates:
+
+Metres. The code stores each latitude and longitude as a whole number in millionths of a degree. One degree of latitude is about 111,320 m, so one unit is about 0.111 m (M_PER_UNIT = 0.111 in the code). Kigali is almost on the equator, so a unit of longitude is the same size. An error of 300 units is 300 × 0.111 ≈ 33 m.
