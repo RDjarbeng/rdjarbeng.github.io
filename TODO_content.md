@@ -1072,3 +1072,6 @@ The outcome also needs to be measurable, one metric, later we can scale to other
 
 The project shouldn't use API's in my opinion because that introduces an external factor. Let's think more about this
 - [ ] Continuation: Maybe we can make a benchmark that measures how our agents can collaborate with each other I wonder you do use English or find some other ways to talk to each other
+- [ ] Decoding distance information from latitude and longitude GPS coordinates:
+
+Metres. The code stores each latitude and longitude as a whole number in millionths of a degree. One degree of latitude is about 111,320 m, so one unit is about 0.111 m (M_PER_UNIT = 0.111 in the code). Kigali is almost on the equator, so a unit of longitude is the same size. An error of 300 units is 300 × 0.111 ≈ 33 m.
