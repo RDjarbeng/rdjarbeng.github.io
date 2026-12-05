@@ -1071,3 +1071,4 @@ Wondering which type of project would be suitable for this. It has to be somethi
 The outcome also needs to be measurable, one metric, later we can scale to other metrics if we figure out how to evaluate them easily 
 
 The project shouldn't use API's in my opinion because that introduces an external factor. Let's think more about this
+- [ ] Continuation: Maybe we can make a benchmark that measures how our agents can collaborate with each other I wonder you do use English or find some other ways to talk to each other
