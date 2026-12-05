@@ -249,3 +249,4 @@ https://rdjarbeng.com/what-can-you-do-testing-ai-agents-gemini-argon-and-claude/
 https://sveltiacms.app/docs/media/internal#asset-metadata
 
 SveltiaCMS media has new features, time to implement
+- [ ] Implement a see more on the cards layout so that where a paragraphs text is replaced by ellipsis the reader can finish the paragraph
