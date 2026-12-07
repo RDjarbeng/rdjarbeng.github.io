@@ -1087,3 +1087,4 @@ Came across this really good read while trying to understand the difference - -
 
 https://t.co/DzNyl5YiNB https://t.co/PIXNaN6ovx</p>&mdash; Yashveer (@yashv_r) <a href="https://x.com/yashv_r/status/2129107054975676488?ref_src=twsrc%5Etfw">December 5, 2026</a></blockquote>
 <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+- [ ] Are we all just skeletons In a fleshy cage??
