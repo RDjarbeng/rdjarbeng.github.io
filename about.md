@@ -35,10 +35,12 @@ description: Richard Djarbeng is a software and machine learning engineer and re
 
 <section class="cv-section cv-section--bio" aria-label="Biography">
   <div class="cv-section__body">
-    <p>I'm a software and machine learning engineer, and I do research on computer vision and environmental sensing. I have an MSc in Electrical and Computer Engineering from Carnegie Mellon University, and I'm an AWS Certified Solutions Architect.</p>
+    <p>I'm a software and machine learning engineer, and I am exploring research across varied fields. I have listed a couple of my interests below.</p>
     <p>I joined the Kigali Collaborative Research Center (KCRC) as a Research Associate in October 2026. My work there is on edge AI and compression methods for computer vision.</p>
     <p>Before KCRC, I was a Research Associate at Carnegie Mellon University Africa in Kigali, working with Prof. Edwin Mugume. We built low-cost weather sensors for deployment across East Africa, and most of my work was on their design. Before that I worked in Prof. Albert Presto's group at Carnegie Mellon University in Pittsburgh, on a way to measure black carbon from smartphone photos of filter samples.</p>
     <p>My focus right now is computer vision and machine learning. I'm preparing PhD applications in machine learning for computer vision, ML applications and IoT sensing. I chose this area partly because I like to see tangible evidence of work done.</p>
+
+\<p> I have an MSc in Electrical and Computer Engineering from Carnegie Mellon University, and I'm a certified AWS Solutions Architect. \</p>
   </div>
 </section>
 
