@@ -1091,3 +1091,48 @@ https://t.co/DzNyl5YiNB https://t.co/PIXNaN6ovx</p>&mdash; Yashveer (@yashv_r) <
 - [ ] Semantic Binary Segmentation using Convolutional Networks without Decoders
 Interesting paper to look at, and why we need encoders and decoders vs when we don;t
 https://arxiv.org/abs/1805.00138
+- [ ] Trying to understand this method: 
+checking if a number is even or odd without using modulo or string last-digit checks
+
+The method is a floating-point precision hack that checks parity (even/odd) without using the modulo operator (%) or converting the number to a string.
+
+Here is the code again for reference:
+
+def is_even(n):
+    return n + 1e16 - 1e16 == n
+
+How it works
+
+Python’s float type uses IEEE 754 double-precision binary floating-point numbers. These have a 53-bit significand (52 explicit bits + 1 implicit leading bit). This means:
+
+All integers with absolute value up to \(2^{53}\) (≈ 9.007 × 10¹⁵) can be represented exactly.
+Around \(10^{16}\) (1e16), the unit in the last place (ulp) — the gap between consecutive representable numbers — becomes 2. Only even integers are exactly representable in that range.
+
+When the expression evaluates:
+
+1e16 is a float.
+n + 1e16 converts the integer n to float and adds it. The result lives near magnitude \(10^{16}\), so the addition is rounded to the nearest representable float (Python uses round-to-nearest-even).
+Subtracting 1e16 again yields a float version of the rounded value.
+This is compared to the original n.
+
+If n is even (and not too large), the low bit is zero, so the value survives the round-trip and the equality holds → returns True.
+If n is odd, the least-significant bit cannot be represented. The number is rounded to a nearby even value (e.g., 1 becomes 0.0, 3 becomes 4.0). After subtracting 1e16 the result differs from the original odd integer → returns False.
+
+Quick verification examples
+
+1 + 1e16 - 1e16 → 0.0 ≠ 1  
+2 + 1e16 - 1e16 → 2.0 == 2  
+3 + 1e16 - 1e16 → 4.0 ≠ 3  
+
+It correctly handles small negatives and many moderately large integers as well.
+
+Limitations (why some people call it unreliable)
+
+It depends on the specific precision and rounding mode of IEEE 754 doubles.
+Very large integers lose more low-order bits (or the addition may not even affect the relevant range).
+Non-integers, special values (NaN, infinity), or platforms with different float behavior can break it.
+It is a clever interview-style trick, not production-grade code.
+
+In short, the technique deliberately pushes the number into a floating-point “dead zone” where the least-significant bit (the parity bit) is lost, then checks whether the original value survived intact. It’s a neat demonstration of how floating-point representation works under the hood.
+
+My question: Why does the ulp 2 overlap thing happen or it's an intentional rule
