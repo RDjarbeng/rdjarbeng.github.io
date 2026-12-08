@@ -38,18 +38,19 @@ description: Richard Djarbeng is a software and machine learning engineer and re
     <p>I'm a software and machine learning engineer, and I do research on computer vision and environmental sensing. I have an MSc in Electrical and Computer Engineering from Carnegie Mellon University, and I'm an AWS Certified Solutions Architect.</p>
     <p>I joined the Kigali Collaborative Research Center (KCRC) as a Research Associate in October 2026. My work there is on edge AI and compression methods for computer vision.</p>
     <p>Before KCRC, I was a Research Associate at Carnegie Mellon University Africa in Kigali, working with Prof. Edwin Mugume. We built low-cost weather sensors for deployment across East Africa, and most of my work was on their design. Before that I worked in Prof. Albert Presto's group at Carnegie Mellon University in Pittsburgh, on a way to measure black carbon from smartphone photos of filter samples.</p>
-    <p>My focus right now is computer vision and machine learning. I'm preparing PhD applications in machine learning for computer vision and environmental sensing. I chose this area partly because I like to see tangible evidence of work done.</p>
+    <p>My focus right now is computer vision and machine learning. I'm preparing PhD applications in machine learning for computer vision, ML applications and IoT sensing. I chose this area partly because I like to see tangible evidence of work done.</p>
   </div>
 </section>
 
 <section class="cv-section" id="research">
   <h2 class="cv-section__label">Research interests</h2>
   <div class="cv-section__body">
+
+\<p> Building adaptive systems so that the next attempt at a problem is better than the first. From the top of my head this sounds like Reinforcement learning, but could lean toward more supervised ML systems\</p>
     <p>Deep learning and computer vision for sensing the physical world. I'm also interested in multimodal learning, vision models and robotics. Questions I keep returning to:</p>
     <ul class="cv-list">
-      <li>Ground stations measure air quality accurately at a single point, while satellites give area averages. How do we bridge the two, especially in Africa, where ground stations are sparse?</li>
-      <li>Low-cost sensor networks are noisy. Can they be calibrated in real time against reference-grade instruments?</li>
-      <li>Where can recent computer vision models improve environmental and satellite sensing?</li>
+      <li> How do we bridge the two air quality sensing modalities, ground and satellite data, especially where ground stations are sparse?</li>
+      <li>Where can recent computer vision advances and models improve areas where they previously have not been applied?</li>
       <li>How small can a vision model get, through compression, and still be useful on low-power IoT hardware?</li>
     </ul>
     <p>Outside my main work I'm drawn to aerospace engineering. Part of it is a long-standing love of physics, and part of it is that I see aerospace as the frontier of human innovation, the place where engineering gets pushed furthest. {% assign aero = site.posts | where: "slug", "i-wanna-fly-an-introduction-to-the-aerospace-industry" | first %}I've written about it in {% if aero %}<a href="{{ aero.url }}">an introduction to the aerospace industry</a> and in {% endif %}<a href="/how-carnegie-mellon-sent-missions-to-the-moon-without-an-aerospace-department/">how Carnegie Mellon sent missions to the Moon without an aerospace department</a>.</p>
@@ -301,4 +302,3 @@ description: Richard Djarbeng is a software and machine learning engineer and re
     <p>If you want to work together on research, or have a question about something I wrote, email <a href="mailto:rdjarbeng@rdjarbeng.com">rdjarbeng@rdjarbeng.com</a> or use the form below. And if a post helped you, you can <a href="https://buymeacoffee.com/rdjarbeng" rel="noreferrer">buy me a coffee</a>.</p>
   </div>
 </section>
-
