@@ -2,31 +2,37 @@
 date: 2026-09-02T10:10:00+02:00
 published: true
 author: Richard
+category: Space & Satellites
 tags:
   - Space
   - Robotics
   - Carnegie Mellon
   - Autonomous Systems
+series: ''
+series_part: null
 key_points:
-  - "Carnegie Mellon University's planetary robotics space houses flight-ready moon rovers being prepared for lunar deployment, demonstrating a unique approach to space technology development."
-  - "The university's focus on autonomy, field robotics, and cross-disciplinary engineering has made it a major source of space technology, moving away from traditional aerospace engineering disciplines."
-  - "Carnegie Mellon organizes its space technology development across its existing strengths, including the School of Computer Science, Robotics Institute, Mechanical Engineering, Electrical and Computer Engineering, and Materials Science."
-  - "Two rovers developed on campus, Iris and MoonRanger, showcase the university's approach to lunar exploration, with Iris being a tiny, carbon-fiber rover and MoonRanger being a suitcase-sized autonomous rover designed for the Moon's south pole."
+  - Carnegie Mellon University's planetary robotics space houses flight-ready moon rovers being prepared for lunar deployment, demonstrating a unique approach to space technology development.
+  - The university's focus on autonomy, field robotics, and cross-disciplinary engineering has made it a major source of space technology, moving away from traditional aerospace engineering disciplines.
+  - Carnegie Mellon organizes its space technology development across its existing strengths, including the School of Computer Science, Robotics Institute, Mechanical Engineering, Electrical and Computer Engineering, and Materials Science.
+  - Two rovers developed on campus, Iris and MoonRanger, showcase the university's approach to lunar exploration, with Iris being a tiny, carbon-fiber rover and MoonRanger being a suitcase-sized autonomous rover designed for the Moon's south pole.
 title: How Carnegie Mellon Sent Missions to the Moon Without an Aerospace Department
 image: /assets/images/posts/covers/cmu_moon_missions_cover.jpg
 image_alt: Richard standing beside the Iris and MoonRanger lunar rovers at Carnegie Mellon University
 layout: post
+content_type: ''
+ai_assistance: []
 card_items: []
-category: "Space & Satellites"
 ---
 
-Visitors to Carnegie Mellon's labs expect artificial intelligence, big software systems, and robotics. In the university's planetary robotics space they also find flight-ready moon rovers being prepared for lunar deployment.
+In 2024 I was selected for the Carnegie Mellon University CMU-Africa exchange program in Pittsburgh. It was at this time where I found out that CMU actually has some version of an aerospace program running in the basement of the computer science building. I found out that CMU has the Field Robotics Center's space robotics group that works on very interesting work on the IRIS and MoonRanger rovers related to space. They had moon rovers and testing areas for them and aerospace focused items that piqued my interest. Unfortunately this was a few weeks before leaving Pittsburgh and so I couldn’t volunteer on this project. I have thought about it ever since. Parts of my attempt to get into aerospace includes trying to run the NASA core flight system (CFS) on Github and speaking to PhD Students at aerospace engineering programs or a related field such as the field and space robotics center at CMU.
 
-![Richard standing beside the Iris and MoonRanger lunar rovers at Carnegie Mellon University](/assets/images/posts/richard_cmu_lunar_rovers.jpg)
+Visitors to Carnegie Mellon's labs expect artificial intelligence, big software systems, and robotics. Here in the university's planetary robotics space they also find flight-ready moon rovers being prepared for lunar deployment.
 
-Standing next to them, I kept coming back to a contradiction. Carnegie Mellon has repeatedly landed hardware on the lunar frontier and built NASA-contracted planetary rovers, yet it has never offered a formal Aerospace Engineering degree.
+![Richard standing beside the Iris and MoonRanger lunar rovers at Carnegie Mellon University](/assets/images/posts/richard_cmu_lunar_rovers.jpg "Moonrover at CMU featuring Richard Djarbeng")
 
-The explanation is in how CMU frames the problem. It doesn't treat space as a traditional aerospace hardware challenge. It treats the Moon as a place to test autonomous systems, field robotics, and cross-disciplinary engineering.
+Standing next to them, I kept coming back to a contradiction that puzzles me to date. Carnegie Mellon has repeatedly landed hardware on the moon and built NASA-contracted planetary rovers, yet it has never offered a formal aerospace Engineering degree.
+
+The explanation seems to be in how CMU frames the problem. It doesn't treat space as a traditional aerospace hardware challenge. It treats the Moon as a place to test autonomous systems, field robotics, and cross-disciplinary engineering.
 
 ## From aerospace engineering to autonomy
 
