@@ -1137,3 +1137,4 @@ In short, the technique deliberately pushes the number into a floating-point “
 
 My question: Why does the ulp 2 overlap thing happen or it's an intentional rule
 - [ ] How the google ai studio apps are deployed. Seems it's setup as a cloud run in google cloud that isn't billed directly to your account. Need to understand how it's setup. https://aistudio.google.com/ The nice thing however is that they give you a '.ai.studio' url on deploy
+- [ ] What's the most amount of compute you can get with $20 vs $100, what about $1000 vs $10000 how many flops are we talking? Is it gonna be from one platform, or shared across AWS, Google cloud, Azure. Is it even gonna come from a top lab, maybe hugging face, of molab, paperspace. Would make an interesting video
