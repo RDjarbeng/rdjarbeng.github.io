@@ -1136,3 +1136,4 @@ It is a clever interview-style trick, not production-grade code.
 In short, the technique deliberately pushes the number into a floating-point “dead zone” where the least-significant bit (the parity bit) is lost, then checks whether the original value survived intact. It’s a neat demonstration of how floating-point representation works under the hood.
 
 My question: Why does the ulp 2 overlap thing happen or it's an intentional rule
+- [ ] How the google ai studio apps are deployed. Seems it's setup as a cloud run in google cloud that isn't billed directly to your account. Need to understand how it's setup. https://aistudio.google.com/ The nice thing however is that they give you a '.ai.studio' url on deploy
