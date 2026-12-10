@@ -16,6 +16,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { checkCmsSchema } from "./lib/cms-schema.mjs";
+import { checkProse } from "./lib/style-rules.mjs";
 
 const args = process.argv.slice(2);
 const doFetch = args.includes("--fetch");
@@ -465,6 +466,15 @@ function checkPost(file) {
       });
     }
   });
+
+  // Contrast framing of any length ("It doesn't treat X. It treats Y.", "Rather than treating
+  // X, it treats Y"), shared with the Claude Code style-gate hook. Skip lines already flagged.
+  const flagged = new Set(warnings.filter((w) => /Parallelism|Punchline/.test(w.rule)).map((w) => w.line));
+  for (const h of checkProse(body, fmMatch[0].split("\n").length)) {
+    if (h.rule === "Contrast framing" && !flagged.has(h.line)) {
+      warnings.push({ line: h.line, rule: "Contrast Framing", message: h.message, penalty: 6 });
+    }
+  }
 
   // Source screenshots: a sourced post should show at least one key source (paper abstract,
   // statement, report page). Made with scripts/screenshot-source.cjs, saved as src-*.jpg.
