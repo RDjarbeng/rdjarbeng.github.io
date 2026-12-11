@@ -3219,6 +3219,13 @@ h1, h2, h3, h4, h5, h6,
   max-width: 100%;
 }
 
+/* Phones: display math a step smaller (KaTeX default is 1.21em) so most equations fit without a sideways swipe */
+@media (max-width: 480px) {
+  .post-content .katex-display > .katex {
+    font-size: 1.05em;
+  }
+}
+
 /* ── Editorial callouts: Series box, series continue, author card, tag view ── */
 .series-box,
 .series-continue,
