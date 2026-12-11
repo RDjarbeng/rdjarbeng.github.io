@@ -254,3 +254,4 @@ SveltiaCMS media has new features, time to implement
 
 
 Last crawledhttps://rdjarbeng.com/the-fall-of-stackoverflow-why-i-haven-t-logged-in-for-months/Dec 7, 2026https://rdjarbeng.com/google-ai-pro-users-locked-out-of-antigravity/Dec 5, 2026https://rdjarbeng.com/gallery/videos/google-anti-gravity-2-0-agentic-ide-for-full-stack-development/Dec 3, 2026https://rdjarbeng.com/gallery/congrats-on-passing-10-000-pageviews-from-cloudflare/Nov 30, 2026
+- [ ] Gallery items in the horizontal row need a description
