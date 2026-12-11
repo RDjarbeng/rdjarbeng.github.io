@@ -232,8 +232,8 @@ Which books have interconnected chapters, maybe one book has a theory section on
 Or a chapter collection for people who want to learn Laplace or codecs, so it's quick to learn what you need
 - [ ] Increase font size across the site so most text uses the same size as email font large by default
 - [x] Bug (fixed 2026-11-28: collection now uses `match_by: playlist`; the sync tags each video with its playlist id): Something is wrong on the youtube page the playlist: Neural Networks for Machine Learning —Geoffrey Hinton includes some other videos from somewhere else
-- [ ] The mermaid diagrams don't look interesting to look at, some colour,some bigger font, more contrast in night mode instead of grey on black would help
-- [ ] Remove the Mermaid loader from `_includes/head.html` (the `language-mermaid` block, ~line 128). Checked 2026-11-28: no published post renders Mermaid. The only mentions are a kroki.io image URL (rendered by kroki, doesn't need the plugin) in the 2026-02-01 AI stories post and an escaped code sample in the 2026-11-17 agents-standards post. Flowcharts now come from the diagram designer. Before removing, re-run `grep -rlE '```mermaid|class="mermaid"|^mermaid:' _posts _personal _gallery _projects` to confirm it's still unused; this also closes the "mermaid diagrams don't look interesting" item above.
+- [x] (Closed 2026-12-11: Mermaid loader removed, commit f180efc6.) The mermaid diagrams don't look interesting to look at, some colour,some bigger font, more contrast in night mode instead of grey on black would help
+- [x] Remove the Mermaid loader from `_includes/head.html` (done 2026-12-11, commit f180efc6). Checked 2026-11-28: no published post renders Mermaid. Flowcharts now come from the diagram designer.
 - [ ] CMS Status context: Let's see if we can add this to the cms:  preview_context: Cloudflare Pages
 
 https://sveltiacms.app/en/docs/deployments/previews#specifying-a-status-context
@@ -242,7 +242,7 @@ https://sveltiacms.app/en/docs/deployments/previews#specifying-a-status-context
 https://rdjarbeng.com/what-can-you-do-testing-ai-agents-gemini-argon-and-claude/
 - [ ] A lot of my emails to this website domain email end up in spam, setup the SPF, DKIM, DMARC
 - [ ] Add a quick way for readers to report a post that's broken or not working without having to create an issue or send me an email directly.
-- [ ] SveltiaCMS Error: _posts/2026-01-15-the-hidden-cost-of-bad-air-fact-checking-the-impact-on-our-children.md could not be parsed due to YAMLParseError: Nested mappings are not allowed in compact mappings at line 15, column 14:
+- [x] (Fixed in commit 94372655; checked 2026-12-11 with a YAML parser: all 1,598 content files parse.) SveltiaCMS Error: _posts/2026-01-15-the-hidden-cost-of-bad-air-fact-checking-the-impact-on-our-children.md could not be parsed due to YAMLParseError: Nested mappings are not allowed in compact mappings at line 15, column 14:
 - [ ] Pagespeed insights give a score of 78 for mobile for this site, need to do better, desktop looks better though
 - [ ] ^Added 1st December 2026
 - [ ] Internal Media Storage - Sveltia CMS
@@ -255,3 +255,4 @@ SveltiaCMS media has new features, time to implement
 
 Last crawledhttps://rdjarbeng.com/the-fall-of-stackoverflow-why-i-haven-t-logged-in-for-months/Dec 7, 2026https://rdjarbeng.com/google-ai-pro-users-locked-out-of-antigravity/Dec 5, 2026https://rdjarbeng.com/gallery/videos/google-anti-gravity-2-0-agentic-ide-for-full-stack-development/Dec 3, 2026https://rdjarbeng.com/gallery/congrats-on-passing-10-000-pageviews-from-cloudflare/Nov 30, 2026
 - [ ] Gallery items in the horizontal row need a description
+- [ ] PyTorch post (`/understanding-gradients-with-loss-backward-in-pytorch/`): on phones the series box numbers (1., 2., 3.) sit on the last line of each wrapped title instead of the first. Also the long "final gradient" display equation in section "Breaking down gradient calculation" still needs a sideways swipe inside its box at 375px; split it over two lines. Checked 2026-12-11 (Quick fixes: display maths shrunk on phones, commit f769b3dd).
