@@ -256,3 +256,7 @@ SveltiaCMS media has new features, time to implement
 Last crawledhttps://rdjarbeng.com/the-fall-of-stackoverflow-why-i-haven-t-logged-in-for-months/Dec 7, 2026https://rdjarbeng.com/google-ai-pro-users-locked-out-of-antigravity/Dec 5, 2026https://rdjarbeng.com/gallery/videos/google-anti-gravity-2-0-agentic-ide-for-full-stack-development/Dec 3, 2026https://rdjarbeng.com/gallery/congrats-on-passing-10-000-pageviews-from-cloudflare/Nov 30, 2026
 - [ ] Gallery items in the horizontal row need a description
 - [ ] PyTorch post (`/understanding-gradients-with-loss-backward-in-pytorch/`): on phones the series box numbers (1., 2., 3.) sit on the last line of each wrapped title instead of the first. Also the long "final gradient" display equation in section "Breaking down gradient calculation" still needs a sideways swipe inside its box at 375px; split it over two lines. Checked 2026-12-11 (Quick fixes: display maths shrunk on phones, commit f769b3dd).
+- [ ] Satellite Image Time Series Analysis on Earth Observation Data Cubes
+https://e-sensing.github.io/sitsbook/
+
+Book to add to the enlighten project
