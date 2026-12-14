@@ -16,7 +16,8 @@ let cfgCache = null;
 // The CMS keeps unknown keys when it saves (checked in git history, Nov 2026), so these are safe.
 //   description: meta description; written by an agent, otherwise generated from the post (head.html)
 //   noindex: rare, set by hand on thin pages (head.html)
-const SITE_FIELDS = new Set(["description", "noindex"]);
+//   publish_at: date a draft goes live (scripts/publish-scheduled.mjs); removed when it publishes
+const SITE_FIELDS = new Set(["description", "noindex", "publish_at"]);
 
 function loadConfig() {
   if (!cfgCache) cfgCache = yaml.load(fs.readFileSync(path.join(ROOT, "admin", "config.yml"), "utf8"));
