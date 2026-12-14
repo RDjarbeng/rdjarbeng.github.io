@@ -295,6 +295,7 @@ https://www.anthropic.com/glasswing
 - [ ] How do we automate forex, hoe about an account that automatically forwards based on the amount received? I'm able to query the current exchange rate. I send say 200 USD to a certain account say for USD/EUR or USD/GHS, then include info on how to receive the second pair currency. For example bank account or mobile money.
 The automated account verifies the amount received and sends the second currency pair based on info the user provided. No human needed
 - [x] (draft 2026-11-28) What is galamsey, overview of illegal mining in Ghana
+- [ ] Publish the code and yearly numbers behind the Dunkwa-on-Offin satellite post, labelled as a first pass, with the next post in the series (the river itself). The [published post](https://rdjarbeng.com/mining-around-dunkwa-on-offin-from-space-2017-2026/) promises readers both.
 - [ ] How Galamsey affects energy production according to ASEC
 
 Asec+April+2026+Newsletter.pdf
