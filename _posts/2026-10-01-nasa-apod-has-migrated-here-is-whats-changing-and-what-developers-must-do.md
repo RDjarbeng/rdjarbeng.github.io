@@ -10,10 +10,10 @@ tags:
   - Web Development
 key_points:
   - "NASA's Astronomy Picture of the Day (APOD) has migrated from its legacy HTML layout at 'apod.nasa.gov' to a WordPress-based content management platform at 'science.nasa.gov/apod/'."
-  - "The new architecture includes a headless WordPress backend, a direct REST API endpoint, and a transition period for legacy API usage until December 1, 2026."
+  - "The new architecture includes a headless WordPress backend, a direct REST API endpoint, and an old api.nasa.gov endpoint that returned errors when tested on 14 December 2026."
   - "Developers must update their code to handle the new JSON response format, which includes a list of post objects, updated URL semantics, and HTML-embedded explanations, as well as address the image path redirect issue."
   - "The migration affects the APOD gallery collection, requiring updates to the GitHub Actions workflow and the use of the new WordPress endpoint for fetching daily imagery."
-title: NASA APOD Has Migrated. Here Is What Is Changing and What Developers Must Do
+title: NASA APOD Has Moved. What Changed and What Developers Need to Fix
 image: /assets/images/posts/covers/nasa-apod-api-migration-wordpress.jpg
 image_alt: NASA APOD API migration illustration showing telescope data moving into a WordPress cloud architecture
 layout: post
@@ -29,7 +29,7 @@ card_items:
     alt: NASA Open APIs Portal
     badge_1: Developer Docs
     badge_2: API Reference
-    description: Central hub for NASA open data catalogs, API keys, and endpoint retirement advisories.
+    description: Central hub for NASA open data catalogs and API keys.
     url: https://api.nasa.gov/
     link_text: NASA API Documentation
   - name: New APOD REST Endpoint
@@ -46,9 +46,9 @@ NASA's Astronomy Picture of the Day (APOD) is one of the oldest living instituti
 
 ![NASA APOD API migration illustration showing telescope data moving into a WordPress cloud architecture](/assets/images/posts/covers/nasa-apod-api-migration-wordpress.jpg)
 
-The infrastructure powering APOD has now undergone its biggest architectural overhaul in history. NASA has moved the platform from its classic, raw HTML layout at `apod.nasa.gov` to an integrated content management platform at `science.nasa.gov/apod/`. 
+In 2026 NASA has moved the platform from its classic, raw HTML layout at `apod.nasa.gov` to an integrated content management platform at `science.nasa.gov/apod/`. 
 
-Along with the public web frontend, the backend data delivery pipelines and developer APIs have changed. If you maintain an application, script, Discord bot, smart display, or digital photo frame that pulls from NASA APOD, you need to understand what changed, why it changed, and how to update your software before the legacy systems go dark.
+The developer API changed with it. If you maintain a script, bot, smart display or photo frame that pulls from APOD, this post covers what changed and how to fix it. I updated it on 14 December 2026 after testing both endpoints again.
 
 ## About NASA APOD
 
@@ -58,7 +58,7 @@ When APOD launched in 1995, the web was tiny. APOD ran on basic static HTML file
 
 Because of that simplicity, APOD remained lightweight, indestructible, and universally readable on any device capable of rendering basic HTML, from ancient text browsers like Lynx to modern smartphones. Over 30 years, it cataloged thousands of celestial events, from the Shoemaker-Levy 9 comet impacts on Jupiter to high-resolution JWST deep fields.
 
-## How to get it via API
+## How the old API worked
 
 In the early days of programming with APOD, there was no official API. Developers who wanted to show the daily photo on their own websites or desktop widgets wrote simple screen scrapers with tools like `curl`, `BeautifulSoup`, or regular expressions. The predictable HTML markup made it easy to locate the image URL and the text between the bold explanation tags.
 
@@ -86,32 +86,30 @@ The payload included everything a developer needed: both standard and high-resol
 
 ## Who uses it
 
-The reach of the APOD dataset is larger than most developers realize:
+APOD feeds many kinds of projects:
 
 1. **Classrooms and Planetariums**: Science teachers and educators use the feed for morning warm-ups, science trivia, and planetarium display screens.
 2. **Mobile and Desktop Wallpaper Apps**: Popular open-source utilities on macOS, Windows, Linux, Android, and iOS fetch the APOD daily image to refresh desktop backgrounds automatically.
 3. **Smart Home Displays and Digital Frames**: Raspberry Pi home dashboards (MagicMirror), e-ink calendar boards, and digital picture frames rely on the lightweight payload.
-4. **Community Bots**: Tens of thousands of Discord, Telegram, Mastodon, Bluesky, and Reddit bots post the picture of the day into general interest channels.
+4. **Community Bots**: Discord, Telegram, Mastodon, Bluesky and Reddit bots post the picture of the day into general interest channels.
 5. **Personal Portfolios and Blogs**: Sites like this one curate space imagery alongside personal technical writing.
 
 Because the old API was stable for over a decade, hundreds of libraries, tutorial projects, and unattended scripts were written with the assumption that the `api.nasa.gov/planetary/apod` contract would never change.
 
-## What is changing
+## What changed
 
-NASA has been modernizing its public-facing digital properties, consolidating isolated project pages into a unified, responsive web platform hosted under `science.nasa.gov`. 
+NASA moved APOD to `science.nasa.gov`, its unified web platform. These are the changes that matter to developers.
 
-Here are the specific changes:
+### 1. New website
+The daily picture now lives at [science.nasa.gov/apod](https://science.nasa.gov/apod/), on a WordPress backend.
 
-### 1. New Website Architecture
-The legacy site hosted at `apod.nasa.gov/apod/` is being phased out in favor of `science.nasa.gov/apod/`. The new site runs on a headless WordPress infrastructure with modern layouts, accessibility compliance, and integrated NASA navigation.
+### 2. The old API now passes requests through
+NASA's [`apod-api` README](https://github.com/nasa/apod-api#readme), last updated on 10 September 2026, says the old API was rewired to pass calls to the new WordPress endpoint. It also says the repository will be archived on 1 December 2026, and that "you should not need to update your code or projects at this time."
 
-### 2. The Legacy API Retirement Deadline
-NASA has announced that the legacy APOD API framework is officially being retired. **The old endpoint will be permanently taken offline on December 1, 2026.** 
+### 3. The old endpoint was failing when I tested it
+On 14 December 2026, every request I sent to `api.nasa.gov/planetary/apod` returned a 503 error. NASA's README does not mention a shutdown, so this may be temporary. The new endpoint answered normally, so I recommend calling it directly.
 
-### 3. Current Compatibility Rewiring
-To prevent immediate service disruption across the ecosystem, NASA currently proxies traffic hitting `api.nasa.gov/planetary/apod` through to their new WordPress API backend. While this keeps simple calls functioning temporarily, subtle differences in payload formats, key naming, and HTML tag sanitization are already surfacing. Once December 1 arrives, the old endpoint will stop answering entirely.
-
-### 4. The New REST Endpoint
+### 4. The new REST endpoint
 The direct, primary endpoint for accessing APOD data is now NASA's WordPress REST API endpoint:
 
 ```http
@@ -122,41 +120,36 @@ This endpoint returns structured JSON directly from the new CMS backend.
 
 ## What you need to do (for developers)
 
-If you maintain software that consumes APOD data, you must update your requests and response parsers before December 1, 2026.
+Point your script at the new endpoint and update your response parser.
 
-### Understanding the New JSON Response
-The new endpoint returns an array containing the latest post objects (or queryable by date and pagination parameters). A typical response item looks like this:
+### The new JSON response
+A request with no parameters returns a list of recent posts, newest first (25 when I tested it). This is the first item on 14 December 2026, shortened:
 
 ```json
 [
   {
-    "id": 128942,
-    "date": "2026-10-01",
-    "title": "Harvest Moon with Erupting Mount Etna",
-    "explanation": "<p><strong>Explanation: </strong>What is happening behind that volcano? Nothing really unusual...</p>",
+    "date": "2026-12-14",
+    "post_id": 1533185,
+    "title": "Wings of the Seagull Nebula",
+    "permalink": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
     "media_type": "image",
-    "url": "https://science.nasa.gov/apod/harvest-moon-mount-etna/",
-    "hdurl": "https://science.nasa.gov/wp-content/uploads/2026/10/etna_moon.jpg",
-    "copyright": "Marcella Giulia Pace",
-    "permalink": "https://science.nasa.gov/apod/harvest-moon-mount-etna/"
+    "explanation": "<strong>Explanation:</strong> This celestial seagull seems to have two sets of wings...",
+    "copyright": "<a href=\"https://app.astrobin.com/u/silengrand\">Yaguang Wan</a>",
+    "url": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
+    "hdurl": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/Seagull_Wan_4718.jpg"
   }
 ]
 ```
 
-### Key Differences to Account For
+### Key differences to account for
 
-When refactoring your code, watch out for these changes:
-
-1. **List vs Object**: The new `apod-basic` endpoint returns a JSON list `[...]` instead of a standalone dictionary `{...}`. You will need to take `response[0]` if fetching the latest item.
-2. **Field Semantics for URLs**:
-   - In the old API, `url` contained the standard image file URL (JPEG/PNG) and `hdurl` contained the high-resolution file.
-   - In the new API, `url` often points to the canonical web article URL on `science.nasa.gov`, while `hdurl` contains the actual direct image asset URL. If your script downloads `data["url"]` expecting an image, it will now download an HTML webpage instead of an image file. Always prefer `data.get("hdurl")` or check file extensions when pulling images.
-3. **Embedded HTML in Explanations**: The `explanation` string in the new API contains raw HTML tags, such as `<p>`, `<strong>Explanation: </strong>`, and anchor links. If you display this text in terminal applications, native UI labels, or markdown documents, you must strip or sanitize the HTML tags first.
-4. **Header Requirements**: Ensure your client sends a standard descriptive `User-Agent` header. Requests without a valid user agent may receive HTTP 403 Forbidden responses from cloud edge caches.
+1. **List instead of object:** take `response[0]` for the latest picture.
+2. **`url` is now a web page:** in the old API `url` was the image file. It now points to the article, and `hdurl` holds the image. A script that downloads `data["url"]` will save HTML.
+3. **HTML inside text fields:** `explanation`, `copyright` and `credit` can contain tags and links. Strip them before showing them in a terminal, a native label or plain Markdown.
 
 ### The image path redirect gotcha
 
-A critical breaking change that caught many developers off guard involves legacy image asset paths. Historically, APOD images were hosted directly under URLs like `https://apod.nasa.gov/apod/image/YYMM/filename.jpg`.
+Old image links also broke. Historically, APOD images were hosted directly under URLs like `https://apod.nasa.gov/apod/image/YYMM/filename.jpg`.
 
 With the migration, requests to `apod.nasa.gov/apod/image/...` no longer return image binaries. Instead, the legacy web server returns an HTTP `301 Moved Permanently` redirecting to the HTML landing page `https://science.nasa.gov/apod/`.
 
@@ -173,7 +166,7 @@ If you maintain existing databases or archives referencing `apod.nasa.gov/apod/i
 
 ## How the changes affected this site
 
-This site features a dedicated [NASA APOD gallery collection](/gallery/) that archives daily imagery. A GitHub Actions workflow runs every night at midnight UTC to query NASA, generate a structured markdown post with frontmatter metadata, and commit it to the repository.
+This site has a [NASA APOD gallery](/gallery/nasa-apod/) that archives daily imagery. A GitHub Actions workflow runs every night at midnight UTC to query NASA, generate a structured markdown post with frontmatter metadata, and commit it to the repository.
 
 ### What Broke
 On the day NASA transitioned traffic to the new WordPress infrastructure, our nightly GitHub Action failed, and several gallery cards broke. 
@@ -228,7 +221,7 @@ We also added a fallback web crawler that parses the new modern layout if the JS
 If you are planning your own migration, keep these additional operational details in mind:
 
 ### Caching and Polling Frequency
-APOD only updates once every 24 hours (generally between midnight and 04:00 UTC). Do not poll the endpoint every five minutes. Set up a daily cron job or timer, cache the response in local storage or a database, and serve that cached payload to your clients. NASA periodically throttles aggressive scrapers that hammer their endpoints.
+APOD only updates once every 24 hours (generally between midnight and 04:00 UTC). Do not poll the endpoint every five minutes. Set up a daily cron job or timer, cache the response in local storage or a database, and serve that cached payload to your clients. The old API also had [rate limits](https://api.nasa.gov/) per key.
 
 ### Video Entries
 APOD is not always a photograph. Several times a month, NASA features a YouTube video, a Vimeo animation, or a high-framerate simulation. The `media_type` field in the response will indicate `"video"`. Always verify that `media_type == "image"` before attempting to download image bytes or set a system desktop wallpaper. For videos, extract the embed URL or direct video link instead.
@@ -238,7 +231,7 @@ NASA images created by government employees (such as Hubble, Webb, Curiosity, an
 
 Always inspect and credit the `copyright` field when republishing or redistributing APOD content. Respecting photographer attribution keeps services like APOD sustainable for the astronomical community.
 
-### Timeline Summary
-- **Current Status**: New WordPress site and `apod-basic` endpoint are live. Legacy `api.nasa.gov` proxies traffic.
-- **Action Required**: Migrate client code to the new REST structure.
-- **December 1, 2026**: Hard cutoff. Legacy APOD endpoints will be turned off.
+### Status on 14 December 2026
+- The new site and the `apod-basic` endpoint are live.
+- The old `api.nasa.gov` endpoint returned 503 errors in my tests.
+- [NASA's README](https://github.com/nasa/apod-api#readme) announces the archiving of the `apod-api` repository on 1 December 2026. GitHub did not yet show it as archived.
