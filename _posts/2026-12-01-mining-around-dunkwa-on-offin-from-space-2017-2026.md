@@ -1,5 +1,5 @@
 ---
-date: 2026-12-14T08:00:00+01:00
+date: 2026-12-14T15:37:00+02:00
 published: true
 author: Richard
 category: Space & Satellites
