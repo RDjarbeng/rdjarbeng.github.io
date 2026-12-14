@@ -1,25 +1,33 @@
 ---
-title: "Ten years of free satellite images: bare ground around Dunkwa-on-Offin more than doubled after 2023"
 date: 2026-12-14T08:00:00+01:00
 published: true
 author: Richard
-category: "Space & Satellites"
-tags: [Ghana, Galamsey, Mining, Sentinel, Earth Observation, Satellites, Water]
-description: "Free Sentinel-2 images of a 13 km square around Dunkwa-on-Offin show bare ground roughly flat from 2017 to 2023, then more than double that level by 2026. How I measured it, why clouds make it hard, and a first check of how much of it is mining."
-key_points:
-  - "Outside the town, bare ground in a 13 by 13 km area around Dunkwa-on-Offin averaged about 430 hectares from 2017 to 2023, then rose every year to about 960 hectares in 2026."
-  - "Open water and ponds in the same area went from 136 to 321 hectares, which fits mining pits filling with water."
-  - "The area gets only about 14 clear Sentinel-2 images a year, and none from June to September."
-  - "In a by-eye check of 15 random bare pixels a year, about half looked like mining; the rest were mostly villages, roads and fields. That puts the mining part of the rise at very roughly 150 to 300 hectares."
-image: /assets/images/posts/covers/offin_mining_from_space_cover.jpg
-image_alt: "Flat illustration of a muddy river winding through dark forest with sand-coloured pits and ponds on both banks, seen from above inside a satellite image frame, with the headline 'Bare ground on the Offin, seen from space' and '2017 to 2026'"
-series: "Free Satellite and Climate Data"
+category: Space & Satellites
+tags:
+  - Ghana
+  - Galamsey
+  - Mining
+  - Sentinel
+  - Earth Observation
+  - Satellites
+  - Water
+series: Free Satellite and Climate Data
 series_part: 7
+key_points:
+  - Outside the town, bare ground in a 13 by 13 km area around Dunkwa-on-Offin averaged about 430 hectares from 2017 to 2023, then rose every year to about 960 hectares in 2026.
+  - Open water and ponds in the same area went from 136 to 321 hectares, which fits mining pits filling with water.
+  - The area gets only about 14 clear Sentinel-2 images a year, and none from June to September.
+  - In a by-eye check of 15 random bare pixels a year, about half looked like mining; the rest were mostly villages, roads and fields. That puts the mining part of the rise at very roughly 150 to 300 hectares.
+title: Mining in the area around Dunkwa-on-Offin more than doubled after 2023 from satellite analysis
+image: /assets/images/posts/covers/offin_mining_from_space_cover.jpg
+image_alt: Flat illustration of a muddy river winding through dark forest with sand-coloured pits and ponds on both banks, seen from above inside a satellite image frame, with the headline 'Bare ground on the Offin, seen from space' and '2017 to 2026'
+layout: post
 content_type: analysis
 ai_assistance:
   - drafting
   - code
-layout: post
+card_items: []
+description: Free Sentinel-2 images of a 13 km square around Dunkwa-on-Offin show bare ground roughly flat from 2017 to 2023, then more than double that level by 2026. How I measured it, why clouds make it hard, and a first check of how much of it is mining.
 ---
 
 Free satellite images of the land around Dunkwa-on-Offin, a gold-mining town on the Offin River in Ghana's Central Region, show bare ground averaging about 430 hectares a year from 2017 to 2023, then rising every year to about 960 hectares by 2026. Open water and ponds, which is what new mining pits look like from above, more than doubled over the decade. I checked the result against Galamsey Tracker's weekly mining map and by eye. The rise in bare ground holds up, but only about half of the bare ground looks like mining, so the mining part of the rise is probably smaller: very roughly 150 to 300 hectares.
