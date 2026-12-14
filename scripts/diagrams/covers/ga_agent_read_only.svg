@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <!-- Cover for "Give Your AI Agent Read-Only Access to Google Analytics"
+       Palette: Google M3 Tonal (Royal Blue #1a73e8, Brick Red #b3261e, Warm Amber #f59e0b) + black/white/cream.
+       Text: headline + watermark + scene badge only, solid #141414 / #ffffff.
+       Scene: a robot agent outside peering through a glass window marked VIEWER ONLY at a Google Analytics chart with 80% bot bars greyed out and human traffic in vibrant Royal Blue.
+       Render: node scripts/diagrams/svg_to_jpg.js scripts/diagrams/covers/ga_agent_read_only.svg assets/images/posts/covers/ga_agent_read_only_cover.jpg -->
+
+  <!-- Canvas background -->
+  <rect width="1280" height="720" fill="#f4f1e6"/>
+
+  <!-- Headline: solid black, bold, >= 64px -->
+  <g fill="#141414" font-family="'Arial Black', 'Helvetica Neue', Impact, sans-serif" text-anchor="middle">
+    <text x="640" y="86" font-size="64" font-weight="900" letter-spacing="-0.5">READ-ONLY ANALYTICS</text>
+    <text x="640" y="156" font-size="64" font-weight="900" letter-spacing="-0.5">FOR YOUR AI AGENT</text>
+  </g>
+
+  <!-- Ground baseline -->
+  <line x1="80" y1="620" x2="1200" y2="620" stroke="#141414" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- ========================================== -->
+  <!-- 1. The Analytics Dashboard (Inside the Room) -->
+  <!-- ========================================== -->
+  <!-- Dashboard Monitor Base -->
+  <rect x="475" y="315" width="655" height="280" rx="16" fill="#ffffff" stroke="#141414" stroke-width="4"/>
+
+  <!-- Dashboard Top Header Bar (Royal Blue) -->
+  <rect x="475" y="315" width="655" height="46" rx="16" fill="#1a73e8" stroke="#141414" stroke-width="4"/>
+  <rect x="475" y="345" width="655" height="16" fill="#1a73e8"/>
+  <line x1="475" y1="361" x2="1130" y2="361" stroke="#141414" stroke-width="4"/>
+
+  <!-- Header Window Dots -->
+  <circle cx="502" cy="338" r="6" fill="#ffffff"/>
+  <circle cx="520" cy="338" r="6" fill="#ffffff"/>
+  <circle cx="538" cy="338" r="6" fill="#ffffff"/>
+
+  <!-- Analytics Mini Logo Bars in Header -->
+  <rect x="1070" y="334" width="8" height="14" rx="2" fill="#f59e0b"/>
+  <rect x="1082" y="326" width="8" height="22" rx="2" fill="#ffffff"/>
+  <rect x="1094" y="338" width="8" height="10" rx="2" fill="#b3261e"/>
+
+  <!-- Traffic Chart Gridlines & Baseline -->
+  <line x1="505" y1="425" x2="1100" y2="425" stroke="#141414" stroke-width="2" stroke-dasharray="6 8" stroke-opacity="0.2"/>
+  <line x1="505" y1="485" x2="1100" y2="485" stroke="#141414" stroke-width="2" stroke-dasharray="6 8" stroke-opacity="0.2"/>
+  <line x1="505" y1="545" x2="1100" y2="545" stroke="#141414" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- 6 Traffic Chart Bars (5 bots greyed out, 1 real user in vibrant Royal Blue) -->
+  <!-- Bar 1: Bot (greyed out) -->
+  <rect x="530" y="445" width="62" height="100" rx="8" fill="#141414" fill-opacity="0.14" stroke="#141414" stroke-width="3" stroke-dasharray="6 4"/>
+  <g transform="translate(547 417)" stroke="#141414" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45">
+    <rect x="0" y="6" width="28" height="18" rx="4" fill="#141414" fill-opacity="0.1"/>
+    <line x1="14" y1="0" x2="14" y2="6"/>
+    <circle cx="8" cy="15" r="2" fill="#141414"/>
+    <circle cx="20" cy="15" r="2" fill="#141414"/>
+  </g>
+
+  <!-- Bar 2: Bot (greyed out) -->
+  <rect x="626" y="405" width="62" height="140" rx="8" fill="#141414" fill-opacity="0.14" stroke="#141414" stroke-width="3" stroke-dasharray="6 4"/>
+  <g transform="translate(643 377)" stroke="#141414" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45">
+    <rect x="0" y="6" width="28" height="18" rx="4" fill="#141414" fill-opacity="0.1"/>
+    <line x1="14" y1="0" x2="14" y2="6"/>
+    <circle cx="8" cy="15" r="2" fill="#141414"/>
+    <circle cx="20" cy="15" r="2" fill="#141414"/>
+  </g>
+
+  <!-- Bar 3: Bot (greyed out, tall spike) -->
+  <rect x="722" y="392" width="62" height="153" rx="8" fill="#141414" fill-opacity="0.14" stroke="#141414" stroke-width="3" stroke-dasharray="6 4"/>
+  <g transform="translate(739 365)" stroke="#141414" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45">
+    <rect x="0" y="6" width="28" height="17" rx="4" fill="#141414" fill-opacity="0.1"/>
+    <line x1="14" y1="1" x2="14" y2="6"/>
+    <circle cx="8" cy="14" r="2" fill="#141414"/>
+    <circle cx="20" cy="14" r="2" fill="#141414"/>
+  </g>
+
+  <!-- Bar 4: Bot (greyed out) -->
+  <rect x="818" y="450" width="62" height="95" rx="8" fill="#141414" fill-opacity="0.14" stroke="#141414" stroke-width="3" stroke-dasharray="6 4"/>
+  <g transform="translate(835 422)" stroke="#141414" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45">
+    <rect x="0" y="6" width="28" height="18" rx="4" fill="#141414" fill-opacity="0.1"/>
+    <line x1="14" y1="0" x2="14" y2="6"/>
+    <circle cx="8" cy="15" r="2" fill="#141414"/>
+    <circle cx="20" cy="15" r="2" fill="#141414"/>
+  </g>
+
+  <!-- Bar 5: REAL HUMAN VISITOR TRAFFIC (Vibrant Royal Blue) -->
+  <rect x="914" y="415" width="62" height="130" rx="8" fill="#1a73e8" stroke="#141414" stroke-width="4"/>
+  <!-- User Icon in Warm Amber above Bar 5 -->
+  <g transform="translate(930 372)">
+    <circle cx="15" cy="10" r="9" fill="#f59e0b" stroke="#141414" stroke-width="3"/>
+    <path d="M 2 34 Q 15 20 28 34 Z" fill="#f59e0b" stroke="#141414" stroke-width="3"/>
+  </g>
+
+  <!-- Bar 6: Bot (greyed out) -->
+  <rect x="1010" y="465" width="62" height="80" rx="8" fill="#141414" fill-opacity="0.14" stroke="#141414" stroke-width="3" stroke-dasharray="6 4"/>
+  <g transform="translate(1027 437)" stroke="#141414" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45">
+    <rect x="0" y="6" width="28" height="18" rx="4" fill="#141414" fill-opacity="0.1"/>
+    <line x1="14" y1="0" x2="14" y2="6"/>
+    <circle cx="8" cy="15" r="2" fill="#141414"/>
+    <circle cx="20" cy="15" r="2" fill="#141414"/>
+  </g>
+
+  <!-- ========================================== -->
+  <!-- 2. The Glass Window Barrier & Frame       -->
+  <!-- ========================================== -->
+  <!-- Outer Window Frame -->
+  <rect x="440" y="205" width="715" height="415" rx="14" fill="none" stroke="#141414" stroke-width="6"/>
+
+  <!-- Window Glass Pane with subtle translucent sheen -->
+  <rect x="444" y="209" width="707" height="407" rx="10" fill="#ffffff" fill-opacity="0.18"/>
+  <path d="M 680 209 L 444 438 L 444 355 L 600 209 Z" fill="#ffffff" fill-opacity="0.32"/>
+  <path d="M 960 209 L 600 568 L 600 518 L 910 209 Z" fill="#ffffff" fill-opacity="0.18"/>
+
+  <!-- "VIEWER ONLY" Security Plaque mounted on the Glass -->
+  <g id="viewer-only-badge">
+    <rect x="475" y="226" width="316" height="66" rx="12" fill="#b3261e" stroke="#141414" stroke-width="5"/>
+    <!-- Padlock icon -->
+    <g transform="translate(496 238)">
+      <rect x="0" y="16" width="28" height="23" rx="5" fill="#ffffff" stroke="#141414" stroke-width="3"/>
+      <path d="M 6 16 V 9 A 8 8 0 0 1 22 9 V 16" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="14" cy="25" r="3" fill="#b3261e"/>
+      <line x1="14" y1="26" x2="14" y2="32" stroke="#b3261e" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+    <!-- Plaque Text -->
+    <text x="544" y="270" font-family="'Arial Black', 'Helvetica Neue', Impact, sans-serif" font-size="28" font-weight="900" fill="#ffffff" letter-spacing="2">VIEWER ONLY</text>
+  </g>
+
+  <!-- ========================================== -->
+  <!-- 3. The AI Agent / Robot (Outside Looking In) -->
+  <!-- ========================================== -->
+  <!-- Treads / Base -->
+  <rect x="175" y="580" width="160" height="40" rx="10" fill="#141414"/>
+  <circle cx="205" cy="600" r="14" fill="#ffffff"/>
+  <circle cx="205" cy="600" r="6" fill="#141414"/>
+  <circle cx="255" cy="600" r="14" fill="#ffffff"/>
+  <circle cx="255" cy="600" r="6" fill="#141414"/>
+  <circle cx="305" cy="600" r="14" fill="#ffffff"/>
+  <circle cx="305" cy="600" r="6" fill="#141414"/>
+
+  <!-- Robot Torso -->
+  <rect x="180" y="370" width="150" height="200" rx="20" fill="#ffffff" stroke="#141414" stroke-width="5"/>
+  <!-- Blue Chassis Accent Band -->
+  <rect x="180" y="430" width="150" height="40" fill="#1a73e8" stroke="#141414" stroke-width="4"/>
+  <!-- Indicators on chest -->
+  <circle cx="225" cy="450" r="7" fill="#f59e0b" stroke="#141414" stroke-width="2.5"/>
+  <circle cx="255" cy="450" r="7" fill="#ffffff" stroke="#141414" stroke-width="2.5"/>
+  <circle cx="285" cy="450" r="7" fill="#f59e0b" stroke="#141414" stroke-width="2.5"/>
+
+  <!-- Neck Connector -->
+  <rect x="235" y="342" width="40" height="30" rx="4" fill="#141414"/>
+
+  <!-- Robot Head -->
+  <rect x="165" y="222" width="180" height="120" rx="24" fill="#ffffff" stroke="#141414" stroke-width="5"/>
+
+  <!-- Antenna -->
+  <line x1="255" y1="222" x2="255" y2="182" stroke="#141414" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="255" cy="182" r="14" fill="#f59e0b" stroke="#141414" stroke-width="4"/>
+
+  <!-- Ear Bolts -->
+  <rect x="153" y="262" width="12" height="40" rx="4" fill="#141414"/>
+  <rect x="345" y="262" width="12" height="40" rx="4" fill="#141414"/>
+
+  <!-- Visor Screen -->
+  <rect x="190" y="247" width="135" height="70" rx="16" fill="#141414"/>
+
+  <!-- Amber Glowing Eyes Looking Right Through the Glass -->
+  <ellipse cx="236" cy="282" rx="18" ry="18" fill="#f59e0b"/>
+  <circle cx="243" cy="282" r="8" fill="#141414"/>
+  <circle cx="246" cy="279" r="3" fill="#ffffff"/>
+
+  <ellipse cx="286" cy="282" rx="18" ry="18" fill="#f59e0b"/>
+  <circle cx="293" cy="282" r="8" fill="#141414"/>
+  <circle cx="296" cy="279" r="3" fill="#ffffff"/>
+
+  <!-- Robot Arms Reaching & Hands Pressed Flat Against the Glass -->
+  <!-- Top Arm -->
+  <path d="M 320 405 Q 380 412 434 425" fill="none" stroke="#141414" stroke-width="14" stroke-linecap="round"/>
+  <path d="M 320 405 Q 380 412 434 425" fill="none" stroke="#1a73e8" stroke-width="6" stroke-linecap="round"/>
+  <!-- Top Hand Gripper pressed flat against glass at x=434 -->
+  <rect x="432" y="408" width="10" height="36" rx="4" fill="#f59e0b" stroke="#141414" stroke-width="4"/>
+
+  <!-- Bottom Arm -->
+  <path d="M 310 445 Q 375 460 434 480" fill="none" stroke="#141414" stroke-width="14" stroke-linecap="round"/>
+  <path d="M 310 445 Q 375 460 434 480" fill="none" stroke="#1a73e8" stroke-width="6" stroke-linecap="round"/>
+  <!-- Bottom Hand Gripper pressed flat against glass at x=434 -->
+  <rect x="432" y="464" width="10" height="36" rx="4" fill="#f59e0b" stroke="#141414" stroke-width="4"/>
+
+  <!-- ========================================== -->
+  <!-- 4. Site Watermark (rdjarbeng.com)          -->
+  <!-- ========================================== -->
+  <text x="1230" y="696" fill="#141414" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="end">rdjarbeng.com</text>
+</svg>
