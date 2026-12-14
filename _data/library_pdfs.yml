@@ -220,12 +220,12 @@
     - AI
   is_generated: true
 - id: post-nasa-apod-has-migrated-here-is-whats-changing-and-what-developers-must-do
-  title: NASA APOD Has Migrated. Here Is What Is Changing and What Developers Must Do
+  title: NASA APOD Has Moved. What Changed and What Developers Need to Fix
   url: /documents/nasa-apod-has-migrated-here-is-whats-changing-and-what-developers-must-do.pdf
   file: /documents/nasa-apod-has-migrated-here-is-whats-changing-and-what-developers-must-do.pdf
   file_name: nasa-apod-has-migrated-here-is-whats-changing-and-what-developers-must-do.pdf
-  file_size: 879 KB
-  read_time: 11
+  file_size: 880 KB
+  read_time: 10
   image: /assets/images/posts/covers/nasa-apod-api-migration-wordpress.jpg
   image_alt: NASA APOD API migration illustration showing telescope data moving into a WordPress cloud architecture
   author: Richard Djarbeng
