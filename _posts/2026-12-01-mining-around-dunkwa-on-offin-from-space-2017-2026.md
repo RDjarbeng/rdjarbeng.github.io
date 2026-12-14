@@ -1,7 +1,7 @@
 ---
 title: "Ten years of free satellite images: bare ground around Dunkwa-on-Offin more than doubled after 2023"
-date: 2026-12-01T12:00:00+01:00
-published: false
+date: 2026-12-14T08:00:00+01:00
+published: true
 author: Richard
 category: "Space & Satellites"
 tags: [Ghana, Galamsey, Mining, Sentinel, Earth Observation, Satellites, Water]
@@ -26,7 +26,7 @@ Free satellite images of the land around Dunkwa-on-Offin, a gold-mining town on 
 
 ![Flat illustration of a muddy river winding through dark forest with sand-coloured pits and ponds on both banks, seen from above inside a satellite image frame, with the headline 'Bare ground on the Offin, seen from space' and '2017 to 2026'](/assets/images/posts/covers/offin_mining_from_space_cover.jpg "Bare ground on the Offin, seen from space")
 
-The mining here is mostly galamsey, illegal small-scale gold mining. [Galamsey Tracker](https://galamseytracker.org/), an independent site run by a citizen that maps mining clearance in Ghana every week, lists 46 clearings in this area first seen between late November 2025 and March 2026, and 44 of them are on land with no licence to mine. If you are new to galamsey, [What is galamsey?](/what-is-galamsey-illegal-gold-mining-in-ghana/) explains what it is and what it does to rivers.
+The mining here is mostly galamsey, illegal small-scale gold mining. [Galamsey Tracker](https://galamseytracker.org/), an independent site run by a citizen that maps mining clearance in Ghana every week, lists 46 clearings in this area first seen between late November 2025 and March 2026, and 44 of them are on land with no licence to mine. If you are new to galamsey, [this Al Jazeera report from January 2025](https://www.aljazeera.com/features/2025/1/22/as-gold-prices-surge-ghana-faces-looming-crisis-over-illegal-mining) explains what it is and what it does to rivers.
 
 ## Bare ground more than doubled after 2023
 
@@ -80,7 +80,7 @@ Three later changes reported in the news fit the rise. The first two came one to
 - Legislative Instrument 2462, passed in November 2022, [allowed mining concessions in protected forests](https://www.aljazeera.com/features/2025/1/22/as-gold-prices-surge-ghana-faces-looming-crisis-over-illegal-mining). It was [revoked in December 2025](https://www.citinewsroom.com/2025/12/govt-revokes-l-i-2462-bans-mining-in-forest-reserves/).
 - Gold prices hit record highs, and [Al Jazeera reported in January 2025](https://www.aljazeera.com/features/2025/1/22/as-gold-prices-surge-ghana-faces-looming-crisis-over-illegal-mining) that small-scale miners said they earn about $70 to $100 a day. Ghana's national minimum wage for 2026 is [GH¢21.77 a day](https://allafrica.com/stories/202511110159.html), about US$1.90 at November 2026 rates, so the miners' figure is roughly 35 to 50 times as much.
 
-What this does to the water is covered in [What is galamsey?](/what-is-galamsey-illegal-gold-mining-in-ghana/), including treatment plants that had to shut because the river water was too muddy to treat. All of the numbers above depend on getting clear pictures of the ground, which is the hard part here.
+All of the numbers above depend on getting clear pictures of the ground, which is the hard part here.
 
 ## Clouds leave about 14 usable images a year
 
@@ -96,7 +96,7 @@ So instead of relying on one image per year, I stacked the eight least cloudy im
 
 ## How the method works
 
-Everything here is free and needs no account. Microsoft's [Planetary Computer](https://planetarycomputer.microsoft.com/) hosts the whole Sentinel-2 archive in a format that lets you read only the corner of an image you need. Finding the images for one dry season takes a few lines of Python. The cloud filter here is on the whole image tile, about 100 km across,, which is a looser test than the 60% clear patch above:
+Everything here is free and needs no account. Microsoft's [Planetary Computer](https://planetarycomputer.microsoft.com/) hosts the whole Sentinel-2 archive in a format that lets you read only the corner of an image you need. Finding the images for one dry season takes a few lines of Python. The cloud filter here is on the whole image tile, about 100 km across, which is a looser test than the 60% clear patch above:
 
 ```python
 import pystac_client, planetary_computer
