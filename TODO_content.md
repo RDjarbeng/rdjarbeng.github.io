@@ -1144,3 +1144,7 @@ My question: Why does the ulp 2 overlap thing happen or it's an intentional rule
 https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026
 
 Lots of interesting perspectives shared in this blog post
+- [ ] Forecasting weather with 🤗 Transformers
+https://huggingface.co/blog/huggingface/forecasting-weather-with-transformers
+
+Another good one for content
