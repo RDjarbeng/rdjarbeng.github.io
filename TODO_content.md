@@ -1140,3 +1140,7 @@ My question: Why does the ulp 2 overlap thing happen or it's an intentional rule
 - [ ] How the google ai studio apps are deployed. Seems it's setup as a cloud run in google cloud that isn't billed directly to your account. Need to understand how it's setup. https://aistudio.google.com/ The nice thing however is that they give you a '.ai.studio' url on deploy
 - [ ] What's the most amount of compute you can get with $20 vs $100, what about $1000 vs $10000 how many flops are we talking? Is it gonna be from one platform, or shared across AWS, Google cloud, Azure. Is it even gonna come from a top lab, maybe hugging face, of molab, paperspace. Would make an interesting video
 - [ ] Since floating point numbers cost more to store I wonder if anyone has tried converting model weights to integers either during training or post-training to reduce the model sizes. Might need to check if model keeps it's speed/accuracy though. Maybe this is related to quantization
+- [ ] State of Open Source on Hugging Face: Fall 2026
+https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026
+
+Lots of interesting perspectives shared in this blog post
