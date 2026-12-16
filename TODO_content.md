@@ -1157,3 +1157,4 @@ https://rdjarbeng.com/how-to-fix-vscode-merge-editor-not-showing-inline-ui-inste
 - [ ] Interesting paper from CMU: spatially varying autofocus
 
 https://openaccess.thecvf.com/content/ICCV2025/papers/Qin_Spatially-Varying_Autofocus_ICCV_2025_paper.pdf on
+- [ ] One weird paper but seems cool: https://imaging.cs.cmu.edu/shape_from_heat/
