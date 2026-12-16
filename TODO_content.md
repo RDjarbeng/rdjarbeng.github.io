@@ -1150,3 +1150,6 @@ https://huggingface.co/blog/huggingface/forecasting-weather-with-transformers
 Another good one for content
 - [ ] About the US Naval Research Laboratory- they publish some nice papers such as https://arxiv.org/html/1803.09820v2
 - [ ] How humidity readings work, themal comfort and the Urban Heat Index
+- [ ] This post needs better writing:
+
+https://rdjarbeng.com/how-to-fix-vscode-merge-editor-not-showing-inline-ui-instead-appears/
