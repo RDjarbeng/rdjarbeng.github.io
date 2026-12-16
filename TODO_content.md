@@ -1154,3 +1154,6 @@ Another good one for content
 
 https://rdjarbeng.com/how-to-fix-vscode-merge-editor-not-showing-inline-ui-instead-appears/
 - [ ] Nice paper from CMU: https://vt-intrinsic.github.io/
+- [ ] Interesting paper from CMU: spatially varying autofocus
+
+https://openaccess.thecvf.com/content/ICCV2025/papers/Qin_Spatially-Varying_Autofocus_ICCV_2025_paper.pdf on
