@@ -1,7 +1,6 @@
 ---
-date: 2026-11-30T18:00:00+01:00
-published: false
-publish_at: 2026-12-15
+date: 2026-12-16T04:20:49+02:00
+published: true
 author: Richard
 category: "AI"
 tags:
