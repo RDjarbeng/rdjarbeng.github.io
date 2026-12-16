@@ -1153,3 +1153,4 @@ Another good one for content
 - [ ] This post needs better writing:
 
 https://rdjarbeng.com/how-to-fix-vscode-merge-editor-not-showing-inline-ui-instead-appears/
+- [ ] Nice paper from CMU: https://vt-intrinsic.github.io/
