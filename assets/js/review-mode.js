@@ -62,58 +62,109 @@
   if (isReviewPage) { renderReviewPage(); return; }
   if (!scope) return;
 
-  // Accept: saved as a comment reading "ACCEPTED", so Claude picks it up with the other comments.
-  var ok = el("button", "rv-badge rv-cmp", "Accept post");
-  ok.type = "button";
-  ok.style.bottom = "62px";
-  ok.style.cursor = "pointer";
-  document.body.appendChild(ok);
-  function markAccepted() { ok.textContent = "Accepted"; ok.disabled = true; showNext(); }
+  // Verdict and navigation. A verdict is saved as a comment reading "ACCEPTED" or "REJECTED" (with an
+  // optional ": reason"), so Claude picks it up with the other comments. Neither one publishes or reverts
+  // anything. Clicking the active verdict again withdraws it.
+  function row(bottom) {
+    var r = el("div");
+    r.style.cssText = "position:fixed;right:0;z-index:99999;display:flex;bottom:" + bottom + "px";
+    document.body.appendChild(r);
+    return r;
+  }
+  function control(parent, tag, text) {
+    var c = el(tag, "rv-badge rv-cmp", text);
+    c.style.position = "static";
+    c.style.cursor = "pointer";
+    if (tag === "button") c.type = "button";
+    parent.appendChild(c);
+    return c;
+  }
+  var verdicts = row(62);
+  var ok = control(verdicts, "button", "Accept post");
+  var no = control(verdicts, "button", "Reject post");
+  var current = null; // the open verdict comment for this page
 
-  // "Next post": the next card not yet accepted in the review set that holds this post. The sets are read
-  // from the /review/ page itself, in the order shown there (newest set first).
-  var nextShown = false;
-  function showNext() {
-    if (nextShown) return;
-    nextShown = true;
-    Promise.all([
-      fetch("/review/").then(function (r) { return r.text(); }),
-      call("GET", "/comments?status=open")
-    ]).then(function (res) {
-      var doc = new DOMParser().parseFromString(res[0], "text/html");
-      var accepted = res[1].filter(function (c) { return c.comment === "ACCEPTED"; })
-        .map(function (c) { return c.url; }).concat(path);
-      var sets = Array.prototype.slice.call(doc.querySelectorAll(".review-set")).map(function (s) {
-        return Array.prototype.map.call(s.querySelectorAll("a.post-card-title-link"), function (a) {
-          return new URL(a.getAttribute("href"), location.origin).pathname;
-        });
+  function isVerdict(c) { return /^(ACCEPTED|REJECTED)(:|$)/.test(c.comment); }
+  function paint() {
+    var state = current ? current.comment.split(":")[0] : "";
+    ok.textContent = state === "ACCEPTED" ? "Accepted (undo)" : "Accept post";
+    no.textContent = state === "REJECTED" ? "Rejected (undo)" : "Reject post";
+    [[ok, "ACCEPTED"], [no, "REJECTED"]].forEach(function (p) {
+      p[0].style.background = state === p[1] ? "#222" : "";
+      p[0].style.color = state === p[1] ? "#fff" : "";
+    });
+  }
+  function fail(err) { window.console.error(err); badge.textContent = "Verdict not saved: " + err.message; }
+  function withdraw() {
+    if (!current) return Promise.resolve();
+    return call("POST", "/comments/" + current.id + "/resolve").then(function () { current = null; });
+  }
+  function setVerdict(text) {
+    var heading = document.querySelector("h1");
+    return withdraw().then(function () {
+      if (!text) return;
+      return call("POST", "/comments", {
+        url: path, title: document.title, comment: text,
+        quote: (heading ? heading.textContent : document.title).replace(/\s+/g, " ").trim(),
+        prefix: "", suffix: ""
+      }).then(function (c) {
+        if (c.error) throw new Error(c.error);
+        current = c;
       });
-      var urls = sets.filter(function (u) { return u.indexOf(path) >= 0; })[0];
-      if (!urls) return;
-      var at = urls.indexOf(path);
-      var left = urls.slice(at + 1).concat(urls.slice(0, at))
-        .filter(function (u) { return accepted.indexOf(u) < 0; });
-      var next = el("a", "rv-badge rv-cmp", left.length ? "Next post (" + left.length + " left)" : "All accepted, back to Review");
-      next.href = left.length ? left[0] : "/review/";
-      next.style.bottom = "93px";
-      document.body.appendChild(next);
-    }).catch(function () { nextShown = false; });
+    }).then(function () { paint(); refreshBadge(); });
+  }
+  function isNow(state) { return current && current.comment.split(":")[0] === state; }
+  ok.addEventListener("click", function () {
+    closeUi();
+    setVerdict(isNow("ACCEPTED") ? null : "ACCEPTED").catch(fail);
+  });
+  no.addEventListener("click", function (e) {
+    e.stopPropagation();
+    closeUi();
+    if (isNow("REJECTED")) { setVerdict(null).catch(fail); return; }
+    setVerdict("REJECTED").then(askReason).catch(fail);
+  });
+  // The rejection is already saved; the reason is optional.
+  function askReason() {
+    box = el("div", "rv-box");
+    box.style.cssText = "position:fixed;right:0;bottom:124px";
+    box.appendChild(el("p", "rv-time", "Rejected. Why? (optional, Enter to save)"));
+    var ta = el("textarea");
+    box.appendChild(ta);
+    var save = el("button", null, "Save reason"); save.type = "button";
+    box.appendChild(save);
+    function doSave() {
+      var text = ta.value.trim();
+      closeUi();
+      if (text) setVerdict("REJECTED: " + text).catch(fail);
+    }
+    save.addEventListener("click", doSave);
+    wireBox(ta, doSave);
+    document.body.appendChild(box);
+    ta.focus();
   }
   call("GET", "/comments?status=open&url=" + encodeURIComponent(path)).then(function (list) {
-    if (list.some(function (c) { return c.comment === "ACCEPTED"; })) markAccepted();
+    current = list.filter(isVerdict).pop() || null;
+    paint();
   }).catch(function () {});
-  ok.addEventListener("click", function () {
-    var heading = document.querySelector("h1");
-    call("POST", "/comments", {
-      url: path, title: document.title, comment: "ACCEPTED",
-      quote: (heading ? heading.textContent : document.title).replace(/\s+/g, " ").trim(),
-      prefix: "", suffix: ""
-    }).then(function (c) {
-      if (c.error) throw new Error(c.error);
-      markAccepted();
-      refreshBadge();
-    }).catch(function (err) { ok.textContent = "Not saved: " + err.message; });
-  });
+
+  // Previous / Next within the review set that holds this post. The sets are read from the /review/ page
+  // itself, in the order shown there (newest set first).
+  fetch("/review/").then(function (r) { return r.text(); }).then(function (html) {
+    var doc = new DOMParser().parseFromString(html, "text/html");
+    var sets = Array.prototype.slice.call(doc.querySelectorAll(".review-set")).map(function (s) {
+      return Array.prototype.map.call(s.querySelectorAll("a.post-card-title-link"), function (a) {
+        return new URL(a.getAttribute("href"), location.origin).pathname;
+      });
+    });
+    var urls = sets.filter(function (u) { return u.indexOf(path) >= 0; })[0];
+    if (!urls) return;
+    var at = urls.indexOf(path), n = urls.length, nav = row(93);
+    control(nav, "a", "Previous").href = urls[(at - 1 + n) % n];
+    var all = control(nav, "a", (at + 1) + " of " + n);
+    all.href = "/review/";
+    control(nav, "a", "Next").href = urls[(at + 1) % n];
+  }).catch(function () {});
 
   // Flattened text of the post, used for both selection and highlighting.
   function textNodes() {
