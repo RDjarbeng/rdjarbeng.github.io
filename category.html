@@ -30,8 +30,9 @@ description: "Browse all blog post categories on Richard Djarbeng's website. Fin
     {% assign cat_info = site.category_info | where: "slug", cat.slug | first %}
     <li>
       <a href="{{ cat.url }}" class="category-card">
+        {% assign anim = cat.slug | animation_for %}
         <div class="category-card-header">
-          <span class="category-name">{{ cat.displayName }}</span>
+          <span class="category-name">{{ cat.displayName }}{% if anim != "" %}{% animation anim, "inline", "" %}{% endif %}</span>
           <span class="category-count">{{ cat_size }} post{% if cat_size != 1 %}s{% endif %}</span>
         </div>
         {% if cat_info.description %}

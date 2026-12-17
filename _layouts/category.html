@@ -8,13 +8,16 @@ layout: default
 </div>
 {% assign cat_posts = posts | default: page.posts %}
 {% assign cat_title = title | default: category | default: page.title %}
-<h1>Posts in Category: {{ cat_title }} ({{ cat_posts | size }})</h1>
-
 {% assign cat_slug = cat_title | slugify %}
 {% assign current_category = site.category_info | where: "slug", cat_slug | first %}
+{% assign anim = cat_slug | animation_for %}
+{% capture icon %}{% if anim != "" %}{% animation anim, "inline", "" %}{% endif %}{% endcapture %}
+<h1>Posts in Category: {{ cat_title }} ({{ cat_posts | size }}){% unless current_category.description %}{{ icon }}{% endunless %}</h1>
+
 {% if current_category.description %}
+{% assign tail = icon | strip | append: "</p>" %}
 <div class="category-description">
-  {{ current_category.description | markdownify }}
+  {{ current_category.description | markdownify | strip | replace_last: "</p>", tail }}
   {%- if current_category.intro %}{{ current_category.intro | markdownify }}{% endif %}
 </div>
 {% endif %}

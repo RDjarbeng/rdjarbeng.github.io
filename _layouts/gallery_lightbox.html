@@ -205,7 +205,11 @@ layout: default
         {% if cat_items.size > 0 %}
         <div class="dashboard-category" data-category-slug="{{ cat_slug }}">
           <div class="dashboard-category-header">
-            <h3 class="dashboard-category-title">{{ cat_title }}</h3>
+            <div class="anim-title">
+              {% assign anim = cat_slug | animation_for: "gallery" %}
+              {% if anim != "" %}{% animation anim, "" %}{% endif %}
+              <h3 class="dashboard-category-title">{{ cat_title }}</h3>
+            </div>
             <a class="view-all-link" href="{{ cat_href }}">View All</a>
           </div>
 

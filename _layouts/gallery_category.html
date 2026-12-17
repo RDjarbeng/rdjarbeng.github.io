@@ -5,6 +5,11 @@ layout: default
 {% assign cat_pager = custom_pager | default: page.custom_pager %}
 
 <div class="home-section" style="max-width: 900px; margin: 0 auto; text-align: center;">
+    {% assign url_parts = page.url | split: "/" %}
+    {% assign anim = url_parts[2] | animation_for: "gallery" %}
+    {% if anim != "" %}<div class="anim-head">
+    {% animation anim, "" %}
+    </div>{% endif %}
     <h1 class="page-heading" style="text-transform: capitalize;">{{ cat_title | replace: "-", " " }}</h1>
     
     {% assign cat_meta = site.gallery_categories | where: "title", cat_title | first %}

@@ -15,6 +15,9 @@ body_class: youtube-page
   {% include yt_sidebar.html %}
 
   <div class="yt-content-area">
+  <div class="anim-head">
+  {% animation "videos", "" %}
+  </div>
     {% assign yt_pager = custom_pager | default: page.custom_pager %}
     {% if yt_pager %}
       {% assign remaining_vids = yt_pager.posts %}

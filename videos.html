@@ -45,6 +45,9 @@ description: "Curated videos from YouTube, TikTok, Instagram, and Twitter. Explo
     </aside>
 
     <div class="videos-grid-area">
+    <div class="anim-head">
+    {% animation "videos", "" %}
+    </div>
         <div class="sticky-filter-stack">
             <div class="genre-filter-row" id="genre-filter-scroll">
                 <a href="/gallery/videos/" class="genre-chip {% if page.url == '/gallery/videos/' %}active{% endif %}">All</a>

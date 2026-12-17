@@ -15,6 +15,10 @@ eleventyComputed:
   <a href="/series/">All Series</a>|
   <a href="/posts/">All Posts</a>
 </div>
+{% assign anim = seriesItem.slug | animation_for: "series" %}
+{% if anim != "" %}<div class="anim-head">
+{% animation anim, "" %}
+</div>{% endif %}
 <h1>Series: {{ seriesItem.name }} ({{ seriesItem.published.size }} parts)</h1>
 
 {% if seriesItem.description %}
