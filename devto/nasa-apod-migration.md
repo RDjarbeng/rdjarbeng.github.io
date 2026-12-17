@@ -17,6 +17,23 @@ Since 1995, NASA has published one space picture a day on a site called Astronom
 
 In 2026 NASA moved APOD from `apod.nasa.gov` to `science.nasa.gov/apod/`, and apps built for the old site can now save a web page where they expect a picture, show broken images or get server errors. It happened to the gallery on my site, which a nightly job fills with the picture.
 
+## Where you might see it
+
+The footer of [my site](https://rdjarbeng.com) uses the latest APOD picture as its background:
+
+![The footer of rdjarbeng.com with a photo of meteors over two bare trees behind the contact details](/assets/images/posts/nasa-apod/use-footer.jpg)
+*The footer on rdjarbeng.com, captured 17 December 2026. Photo: Eder Galway, via APOD.*
+
+My [countdown app](https://rcountdown.netlify.app/html/today.html) loads it when you haven't set a background of your own:
+
+![A day counter app showing 351 of 365 over a faded photo of meteors and bare trees](/assets/images/posts/nasa-apod/use-countdown.jpg)
+*The countdown app, captured 17 December 2026. Photo: Eder Galway, via APOD.*
+
+People also put it on smart mirrors. [MMM-APOD](https://github.com/grenagit/MMM-APOD) is a module for MagicMirror, a screen behind a two-way mirror, and it already calls the new address:
+
+![Project screenshots showing space pictures with their titles on a smart mirror display](/assets/images/posts/nasa-apod/use-magicmirror.jpg)
+*MMM-APOD's own examples, captured from its GitHub page on 17 December 2026.*
+
 ## What the old API returned
 
 You sent a request with a free key (or `DEMO_KEY`) to this address:
@@ -45,6 +62,9 @@ NASA's [`apod-api` README](https://github.com/nasa/apod-api#readme) (last update
 ```http
 GET https://science.nasa.gov/wp-json/wp/v2/apod-basic
 ```
+
+![The NASA apod-api README note saying the old API passes calls to the new endpoint](/assets/images/posts/nasa-apod/src-apod-readme.jpg)
+*NASA's apod-api README, captured 17 December 2026.*
 
 ## What is different in the new response
 
