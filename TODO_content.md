@@ -1162,3 +1162,4 @@ https://openaccess.thecvf.com/content/ICCV2025/papers/Qin_Spatially-Varying_Auto
 - Research & academia: Figures such as Dr. Joy Buolamwini (Ghana), Dr. Abeba Birhane (Ethiopia), Dr. Adji Bousso Dieng (Senegal), Dr. David Ifeoluwa Adelani (Nigeria), and Dr. Shamsuddeen Hassan Muhammad (Nigeria). [1]
 - Industry & startups: Leaders building African AI infrastructure and language models, including Jade Abbott and Pelonomi Moiloa (Lelapa AI, South Africa), Kate Kallot (Kenya), and Darlington Akogo (Ghana). [1, 2]
 - Policy & ecosystem: Government and continental figures like Rwanda's ICT Minister Paula Ingabire, Nigeria's Dr. Bosun Tijani, and Smart Africa CEO Lacina Koné. [1, 2]
+- [ ] . One of the biggest bottlenecks in African environmental AI is scarce, uncalibrated ground-truth data. Publishing an open-source, calibrated multi-city dataset or a lightweight ML calibration model for low-cost sensors would help
