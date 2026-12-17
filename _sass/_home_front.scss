@@ -483,13 +483,13 @@ $front-serif: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, seri
 // card (thumbnail left, text right), the same pattern as "Also new" and the topic lists.
 // Triggers at the same width where the front section stacks.
 @container home-main (max-width: 860px) {
-  // One column of horizontal cards, for lists of post cards only (series cards keep their own design)
-  .post-list:has(> .post-card:not(.series-card)) {
+  // One column of horizontal cards, for lists of post cards only (card rows keep their own layout)
+  .post-list:not(.featured-topic__list):has(> .post-card) {
     grid-template-columns: minmax(0, 1fr) !important;
     gap: 12px;
   }
 
-  .post-list .post-card:not(.series-card) {
+  .post-list:not(.featured-topic__list) .post-card {
     flex-direction: row;
     height: auto;
 
@@ -537,6 +537,14 @@ $front-serif: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, seri
       line-clamp: 2;
       margin-bottom: 4px;
     }
+  }
+}
+
+// On a phone the thumbnail of a sideways card is only about 66px tall. Leaving out the excerpt
+// keeps the text about that tall, so there is no empty column under the picture.
+@container home-main (max-width: 520px) {
+  .post-list:not(.featured-topic__list) .post-card .post-card-excerpt {
+    display: none;
   }
 }
 
@@ -592,7 +600,7 @@ $front-serif: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, seri
   }
 }
 
-.home-main .post-list .post-card:not(.series-card) {
+.home-main :is(.post-list, .card-row) .post-card {
   background: transparent;
   border: 0;
   border-radius: 0;
@@ -619,7 +627,7 @@ $front-serif: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, seri
 }
 
 @container home-main (max-width: 860px) {
-  .home-main .post-list .post-card:not(.series-card) {
+  .home-main .post-list .post-card {
     border-bottom: 1px solid var(--border-color);
 
     .post-link {
@@ -627,8 +635,22 @@ $front-serif: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, seri
     }
   }
 
-  .post-list:has(> .post-card:not(.series-card)) {
+  .post-list:not(.featured-topic__list):has(> .post-card) {
     gap: 0;
+  }
+}
+
+// Featured topics: one upright card per column on mid-size screens, so each keeps a readable
+// width. On a phone the topics stack and two cards share the row, without the excerpt.
+@container home-main (min-width: 521px) and (max-width: 860px) {
+  .featured-topics .featured-topic__list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@container home-main (max-width: 520px) {
+  .featured-topics .post-card .post-card-excerpt {
+    display: none;
   }
 }
 
@@ -668,22 +690,6 @@ $front-serif: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, seri
   min-width: 0;
   display: flex;
   flex-direction: column;
-}
-
-// ---------- Series cards: smaller covers without changing the card ----------
-// Narrower columns (about 240px) so the stacked covers render smaller; two per row on
-// phones instead of one full-width card. The card design itself is unchanged.
-.home-main .post-list.home-series {
-  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)) !important;
-  justify-content: start;
-  gap: 20px;
-}
-
-@container home-main (max-width: 520px) {
-  .home-main .post-list.home-series {
-    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-    gap: 12px;
-  }
 }
 
 // Topic entries use the same title and meta style as "Also new"
