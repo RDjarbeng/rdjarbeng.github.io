@@ -219,28 +219,6 @@
   categories:
     - AI
   is_generated: true
-- id: post-nasa-apod-has-migrated-here-is-whats-changing-and-what-developers-must-do
-  title: NASA APOD Has Moved. What Changed and What Developers Need to Fix
-  url: /documents/nasa-apod-has-migrated-here-is-whats-changing-and-what-developers-must-do.pdf
-  file: /documents/nasa-apod-has-migrated-here-is-whats-changing-and-what-developers-must-do.pdf
-  file_name: nasa-apod-has-migrated-here-is-whats-changing-and-what-developers-must-do.pdf
-  file_size: 880 KB
-  read_time: 10
-  image: /assets/images/posts/covers/nasa-apod-api-migration-wordpress.jpg
-  image_alt: NASA APOD API migration illustration showing telescope data moving into a WordPress cloud architecture
-  author: Richard Djarbeng
-  date: October 1
-  formatted_date: October 1
-  clean_excerpt: NASA's Astronomy Picture of the Day (APOD) is one of the oldest living institutions on the World Wide Web. For over three decades, millions of space enthusiasts, students, research...
-  tags:
-    - Technology
-    - APIs
-    - Python
-    - NASA
-    - Web Development
-  categories:
-    - Web & Software
-  is_generated: true
 - id: post-geographic-concentration-machine-learning-models
   title: 'Geographic Concentration of Machine Learning Models: How Compute Economics Re-Engineered the AI Map'
   url: /documents/geographic-concentration-machine-learning-models.pdf
