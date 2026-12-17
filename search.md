@@ -25,17 +25,14 @@ keywords: search, AI, web development, IoT, technology, security, education, Ric
       <h2 class="search-section-title">Browse by Topic</h2>
       <div class="search-category-chips">
         <a href="/categories/ai/" class="search-chip">AI</a>
-        <a href="/categories/technology/" class="search-chip">Technology</a>
-        <a href="/categories/web/" class="search-chip">Web</a>
-        <a href="/categories/software-development/" class="search-chip">Software Dev</a>
+        <a href="/categories/web-software/" class="search-chip">Web &amp; Software</a>
+        <a href="/categories/science-technology/" class="search-chip">Science &amp; Tech</a>
         <a href="/categories/security/" class="search-chip">Security</a>
-        <a href="/categories/iot/" class="search-chip">IoT</a>
-        <a href="/categories/education/" class="search-chip">Education</a>
-        <a href="/categories/research/" class="search-chip">Research</a>
-        <a href="/categories/finance/" class="search-chip">Finance</a>
-        <a href="/categories/news/" class="search-chip">News</a>
-        <a href="/categories/satellite/" class="search-chip">Satellite</a>
-        <a href="/categories/environment/" class="search-chip">Environment</a>
+        <a href="/categories/iot-hardware/" class="search-chip">IoT &amp; Hardware</a>
+        <a href="/categories/research-learning/" class="search-chip">Research &amp; Learning</a>
+        <a href="/categories/money-fintech/" class="search-chip">Money &amp; Fintech</a>
+        <a href="/categories/space-satellites/" class="search-chip">Space &amp; Satellites</a>
+        <a href="/categories/climate-environment/" class="search-chip">Environment</a>
       </div>
     </section>
 
