@@ -17,6 +17,7 @@ video: ''
 layout: post
 image_alt: "Cover image for StackBlitz: A Full-IDE in Your Browser"
 category: "Web & Software"
+noindex: true
 ---
 ## Why I Use StackBlitz
 
