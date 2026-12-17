@@ -62,6 +62,59 @@
   if (isReviewPage) { renderReviewPage(); return; }
   if (!scope) return;
 
+  // Accept: saved as a comment reading "ACCEPTED", so Claude picks it up with the other comments.
+  var ok = el("button", "rv-badge rv-cmp", "Accept post");
+  ok.type = "button";
+  ok.style.bottom = "62px";
+  ok.style.cursor = "pointer";
+  document.body.appendChild(ok);
+  function markAccepted() { ok.textContent = "Accepted"; ok.disabled = true; showNext(); }
+
+  // "Next post": the next card not yet accepted in the review set that holds this post. The sets are read
+  // from the /review/ page itself, in the order shown there (newest set first).
+  var nextShown = false;
+  function showNext() {
+    if (nextShown) return;
+    nextShown = true;
+    Promise.all([
+      fetch("/review/").then(function (r) { return r.text(); }),
+      call("GET", "/comments?status=open")
+    ]).then(function (res) {
+      var doc = new DOMParser().parseFromString(res[0], "text/html");
+      var accepted = res[1].filter(function (c) { return c.comment === "ACCEPTED"; })
+        .map(function (c) { return c.url; }).concat(path);
+      var sets = Array.prototype.slice.call(doc.querySelectorAll(".review-set")).map(function (s) {
+        return Array.prototype.map.call(s.querySelectorAll("a.post-card-title-link"), function (a) {
+          return new URL(a.getAttribute("href"), location.origin).pathname;
+        });
+      });
+      var urls = sets.filter(function (u) { return u.indexOf(path) >= 0; })[0];
+      if (!urls) return;
+      var at = urls.indexOf(path);
+      var left = urls.slice(at + 1).concat(urls.slice(0, at))
+        .filter(function (u) { return accepted.indexOf(u) < 0; });
+      var next = el("a", "rv-badge rv-cmp", left.length ? "Next post (" + left.length + " left)" : "All accepted, back to Review");
+      next.href = left.length ? left[0] : "/review/";
+      next.style.bottom = "93px";
+      document.body.appendChild(next);
+    }).catch(function () { nextShown = false; });
+  }
+  call("GET", "/comments?status=open&url=" + encodeURIComponent(path)).then(function (list) {
+    if (list.some(function (c) { return c.comment === "ACCEPTED"; })) markAccepted();
+  }).catch(function () {});
+  ok.addEventListener("click", function () {
+    var heading = document.querySelector("h1");
+    call("POST", "/comments", {
+      url: path, title: document.title, comment: "ACCEPTED",
+      quote: (heading ? heading.textContent : document.title).replace(/\s+/g, " ").trim(),
+      prefix: "", suffix: ""
+    }).then(function (c) {
+      if (c.error) throw new Error(c.error);
+      markAccepted();
+      refreshBadge();
+    }).catch(function (err) { ok.textContent = "Not saved: " + err.message; });
+  });
+
   // Flattened text of the post, used for both selection and highlighting.
   function textNodes() {
     var out = [];
