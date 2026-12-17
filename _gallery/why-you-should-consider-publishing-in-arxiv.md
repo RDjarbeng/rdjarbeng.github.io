@@ -3,7 +3,7 @@ title: Cover image for post - Why You Should Consider Publishing in arXiv
 date: 2025-10-14 12:00:00
 image: /assets/images/academic_paper.jpeg
 type: cover
-link: /why-you-should-consider-publishing-in-arxiv
+link: /what-is-arxiv/
 image_alt: A desk with an open book and pencils in front of a digital projection of a scholar working on a laptop surrounded by glowing icons of innovation.
 enhanced_by_bot: true
 ---
