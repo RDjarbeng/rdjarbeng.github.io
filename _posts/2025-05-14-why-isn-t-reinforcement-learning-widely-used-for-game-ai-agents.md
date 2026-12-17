@@ -53,7 +53,7 @@ Implementing RL in games faces several hurdles:
 
 - **Training time**: Training RL models during gameplay is impractical. Game sessions are too short, and players interact with individual enemies briefly, as Theraot points out. Pre-trained models are more feasible but still require significant upfront work.
 - **Performance costs**: Training or running complex RL models takes CPU resources, which games need for smooth rendering and physics.
-- **Debugging difficulty**: RL models are hard to interpret or fix when they behave oddly, unlike traditional AI systems. _Side note: Found out the hard way about this when I tried to use&#32;[reinforcement learning for my 3D game](https://rdjarbeng.github.io/three.js-and-reinforcement-learning-in-3-dimensions/)._
+- **Debugging difficulty**: RL models are hard to interpret or fix when they behave oddly, unlike traditional AI systems. _Side note: Found out the hard way about this when I tried to use&#32;[reinforcement learning for my 3D game](/three.js-and-reinforcement-learning-in-3-dimensions/)._
 
 An exception is _Black & White_ by Lionhead Studios, which used a small neural network trained during gameplay for pet creature behavior. Players could reward or punish actions, shaping the creature’s behavior. However, such examples are rare due to the complexity of scaling this approach.
 
