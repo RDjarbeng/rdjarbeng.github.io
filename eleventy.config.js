@@ -1094,8 +1094,9 @@ ${jsonLd}
     // `npm start` and `npm run start:journey` skip the tag archive pages for faster rebuilds;
     // `npm run start:full`, `npm run build` and deploys build them all.
     if (["serve:11ty", "serve:11ty:journey"].includes(process.env.npm_lifecycle_event)) {
-      console.log(`[dev] Skipping ${tags.length} tag pages for faster rebuilds. Use "npm run start:full" to include them.`);
-      return [];
+      const top = tags.filter((t) => t.count >= 5); // the ones /tags/ shows as rows
+      console.log(`[dev] Skipping ${tags.length - top.length} tag pages for faster rebuilds. Use "npm run start:full" to include them.`);
+      return top;
     }
     return tags;
   });

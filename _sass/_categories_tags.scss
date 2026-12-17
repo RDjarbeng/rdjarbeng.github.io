@@ -124,6 +124,124 @@
     }
 }
 
+.tags-page.tags-page--rows {
+    max-width: 1200px;
+}
+
+// One horizontal row of cards per series or tag (_includes/card-row.html)
+.card-row {
+    margin: 0 0 48px;
+    text-align: left;
+}
+
+.card-row__head {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 14px;
+
+    .anim {
+        flex: none;
+        width: 56px;
+        margin: 0;
+    }
+
+    .card-row__title {
+        margin: 0;
+        font-size: 1.35rem;
+    }
+
+    .card-row__title a {
+        color: var(--text-color);
+    }
+
+    p {
+        margin: 2px 0 0;
+        font-size: 0.9rem;
+        color: var(--grey-text);
+    }
+
+    @media (max-width: 700px) {
+        p {
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+    }
+}
+
+.card-row__items {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: max(200px, calc((100% - 48px) / 4));
+    gap: 16px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    list-style: none;
+    margin: 0;
+    padding: 0 0 10px;
+
+    li {
+        display: flex;
+        margin: 0;
+        scroll-snap-align: start;
+    }
+}
+
+// The cards are the site's post cards. Keep them visible inside the sideways scroller: their
+// scroll-in animation would measure against the row instead of the page.
+.card-row .post-card {
+    animation: none;
+    opacity: 1;
+    width: 100%;
+}
+
+.card-row__more {
+    display: block;
+    width: 100%;
+    color: var(--text-color);
+}
+
+.card-row__more-label {
+    display: block;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+// The items that don't fit, drawn as a pile of cards with the number left
+.card-stack {
+    display: block;
+    position: relative;
+    aspect-ratio: 16 / 9;
+    margin: 0 12px 12px 0;
+    border-radius: 8px;
+    background: var(--card-bg);
+    box-shadow: 6px 6px 0 -1px var(--card-bg), 6px 6px 0 0 var(--grey-text),
+        12px 12px 0 -1px var(--card-bg), 12px 12px 0 0 var(--grey-text);
+
+    img {
+        width: 100%;
+        height: 100%;
+        filter: brightness(0.4);
+    }
+}
+
+.card-stack__count {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #fff;
+}
+
+.card-stack:not(:has(img)) .card-stack__count {
+    color: var(--text-color);
+}
+
 // Home page top categories
 .top-categories {
     margin: 60px 0;

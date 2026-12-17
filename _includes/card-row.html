@@ -1,0 +1,40 @@
+{%- comment -%}
+  A heading with its drawing, then a horizontal row of cards. Up to 4 items are all shown;
+  longer lists show 3 and stack the rest behind a "+N" card that links to the full list.
+  include: items, url, title, blurb, anim (drawing name or ""), noun ("part" or "post"),
+  level (heading tag). The cards are post-card.html: a series part carries its post in item.card, a tag's item is the post.
+{%- endcomment -%}
+{%- assign count = include.items.size -%}
+{%- if count > 4 -%}{%- assign shown = 3 -%}{%- else -%}{%- assign shown = count -%}{%- endif -%}
+{%- assign level = include.level | default: "h2" -%}
+<section class="card-row">
+  <div class="card-row__head">
+    {% if include.anim != "" %}{% animation include.anim, "" %}{% endif %}
+    <div>
+      <{{ level }} class="card-row__title"><a href="{{ include.url }}">{{ include.title | escape }}</a></{{ level }}>
+      <p>{{ count }} {{ include.noun }}{% if count != 1 %}s{% endif %}{% if include.blurb and include.blurb != "" %} · {{ include.blurb | escape }}{% endif %}</p>
+    </div>
+  </div>
+  <ol class="card-row__items">
+    {% for item in include.items limit: shown %}
+    {% assign card = item.card | default: item %}
+    <li>
+      {% if item.number %}{% capture part_label %}Part {{ item.number }}{% endcapture %}{% else %}{% assign part_label = "" %}{% endif %}
+      {% include post-card.html post=card label=part_label show_excerpt=false %}
+    </li>
+    {% endfor %}
+    {% if count > shown %}
+    {% assign next = include.items[shown] %}
+    {% assign card = next.card | default: next %}
+    <li>
+      <a href="{{ include.url }}" class="card-row__more">
+        <span class="card-stack">
+          {% if card.image and card.image != "" %}<img src="{{ card.image | thumb: 600 }}" alt="" width="600" height="338" loading="lazy">{% endif %}
+          <span class="card-stack__count">+{{ count | minus: shown }}</span>
+        </span>
+        <span class="card-row__more-label">See all {{ count }} {{ include.noun }}s</span>
+      </a>
+    </li>
+    {% endif %}
+  </ol>
+</section>

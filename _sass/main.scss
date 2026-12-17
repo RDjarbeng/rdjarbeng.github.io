@@ -3393,25 +3393,6 @@ h1, h2, h3, h4, h5, h6,
   }
 }
 
-/* A series is a post card with two cards stacked behind it, so it reads as a collection.
-   Back layers are tinted slightly toward the text colour so they show in both themes. */
-.series-card {
-  --stack-near: color-mix(in srgb, var(--card-bg) 86%, var(--text-color) 14%);
-  --stack-far: color-mix(in srgb, var(--card-bg) 93%, var(--text-color) 7%);
-  box-shadow:
-    8px 8px 0 -1px var(--stack-near), 8px 8px 0 0 var(--card-border),
-    16px 16px 0 -2px var(--stack-far), 16px 16px 0 -1px var(--card-border);
-  margin: 0 16px 16px 0;
-  transition: box-shadow 0.25s ease, transform 0.2s ease;
-
-  &:hover {
-    box-shadow:
-      10px 10px 0 -1px var(--stack-near), 10px 10px 0 0 var(--card-border),
-      20px 20px 0 -2px var(--stack-far), 20px 20px 0 -1px var(--card-border),
-      0 5px 15px var(--shadow-color);
-  }
-}
-
 .series-upcoming-note {
   color: var(--grey-text);
   font-style: italic;
@@ -4002,4 +3983,8 @@ details.collapsible-details {
     -webkit-box-orient: vertical;
     overflow: hidden;
   }
+}
+
+.tag-view[hidden] {
+  display: none;
 }

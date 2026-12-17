@@ -20,7 +20,7 @@ redirect_from:
   }
 </style>
 
-<div class="tags-page">
+<div class="tags-page tags-page--rows">
   <!-- Tag view for small tags: /tags/?tag=<key>. Filled in by the script below. -->
   <section id="tag-view" class="tag-view" hidden>
     <p class="tag-view__back"><a href="/tags/">&larr; All tags</a></p>
@@ -41,23 +41,13 @@ redirect_from:
 
   <p style="text-align: center; margin-bottom: 20px;">Total Tags: {{ all_tags.size }}</p>
 
-  <h2 class="section-title" style="text-align: center;">Top 4 Tags</h2>
-  <div class="top-tags-container" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; text-align: left; margin-bottom: 40px;">
-    {% for tag in by_count limit:4 %}
-    <div class="top-tag-card" style="background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 12px; padding: 20px; box-shadow: 0 2px 5px var(--shadow-color);">
-      <div style="margin-bottom: 15px;">
-        <a href="{{ tag.url }}" class="tag-pill">
-          {{ tag.displayName }} <span class="tag-count">{{ tag.count }}</span>
-        </a>
-      </div>
-      <div class="top-tag-posts" style="display: grid; gap: 15px;">
-        {% for post in tag.posts limit:3 %}
-          {% include post-card.html post=post %}
-        {% endfor %}
-      </div>
-    </div>
-    {% endfor %}
-  </div>
+  <h2 class="section-title" style="text-align: center;">Top Tags</h2>
+  {% for tag in by_count %}
+    {% if tag.count >= 5 %}
+      {% assign anim = tag.slug | animation_for: "tag" %}
+      {% include card-row.html items=tag.posts url=tag.url title=tag.displayName anim=anim noun="post" level="h3" %}
+    {% endif %}
+  {% endfor %}
 
   <h2 class="section-title" style="text-align: center; margin-top: 40px;">Browse Tags</h2>
   <ul class="tags-cloud">
@@ -111,7 +101,16 @@ redirect_from:
     var key = data.tags[query] ? query : (data.aliases[query] || byFlat[flat(query)]);
     var tag = key && data.tags[key];
 
-    if (tag && tag.page) { window.location.replace(tag.page); return; }
+    // The dev server skips most tag pages. Forwarding to a missing one would loop (404 -> here).
+    if (tag && tag.page) {
+      fetch(tag.page, { method: "HEAD" }).then(function (r) {
+        if (r.ok) { window.location.replace(tag.page); return; }
+        document.getElementById("tag-view").hidden = false;
+        document.getElementById("tag-view-title").textContent = "Tagged “" + tag.name + "”";
+        document.getElementById("tag-view-note").textContent = "This tag’s page isn’t built here. Run npm run start:full to build every tag page.";
+      });
+      return;
+    }
 
     var view = document.getElementById("tag-view");
     var title = document.getElementById("tag-view-title");

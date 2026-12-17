@@ -167,21 +167,17 @@ body_class: home-page has-side-toc
       <!-- Front page: lead story, "Also new" list and topic columns (_includes/home-front.html) -->
       {% include home-front.html topics=home_topics %}
 
-      <!-- Series: the most recently updated multi-part posts, as cards in the same grid as Latest Posts -->
+      <!-- Series: the three most recently updated, one row each (_includes/card-row.html) -->
       {% assign shown_series = 0 %}
-      {% capture series_cards %}
-        {% for s in collections.seriesList %}
-          {% if s.published.size >= 2 and shown_series < 3 %}
-            {% include series-card.html series=s %}
-            {% assign shown_series = shown_series | plus: 1 %}
-          {% endif %}
-        {% endfor %}
-      {% endcapture %}
+      {% for s in collections.seriesList %}
+        {% if s.published.size >= 2 and shown_series < 3 %}
+          {% if shown_series == 0 %}<h2 class="section-title" id="series" style="scroll-margin-top: 80px;">Series</h2>{% endif %}
+          {% assign anim = s.slug | animation_for: "series" %}
+          {% include card-row.html items=s.published url=s.url title=s.name blurb=s.description anim=anim noun="part" level="h3" %}
+          {% assign shown_series = shown_series | plus: 1 %}
+        {% endif %}
+      {% endfor %}
       {% if shown_series > 0 %}
-      <h2 class="section-title" id="series" style="scroll-margin-top: 80px;">Series</h2>
-      <div class="post-list home-series">
-        {{ series_cards }}
-      </div>
       <a href="{{ '/series/' | relative_url }}" class="about-link btn">View all series <svg width="16" height="16"
           viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
           stroke-linejoin="round" style="vertical-align: middle; margin-bottom: 2px; margin-left: 2px;">
