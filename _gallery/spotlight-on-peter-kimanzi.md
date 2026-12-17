@@ -3,7 +3,7 @@ title: Cover image for post - Cover image for Spotlight on Peter Kimanzi- Develo
 image: /assets/images/peterKimanziPortfolio.png
 image_alt: A sleek portfolio website screenshot for Peter Kimanzi featuring a dark mode UI with project thumbnails for Sokowatch and Twiga.
 type: cover
-link: /Spotlight on Peter Kimanzi
+link: /spotlight-on-peter-kimanzi/
 date: 2025-05-18 12:00:00
 enhanced_by_bot: true
 ---

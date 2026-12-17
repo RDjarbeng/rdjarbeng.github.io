@@ -12,7 +12,7 @@ enhanced_by_bot: true
 
 Red sunset in Kigali
 
-The sun did set upon Kigali, and the heavens were cloaked in red, as it is written that the light shall fade in the evening. Captured by the hand of RDjarbeng upon a Google Pixel 📸, this photo comes from [rdjarbeng.com](http://rdjarbeng.com/).
+The sun did set upon Kigali, and the heavens were cloaked in red, as it is written that the light shall fade in the evening. Captured by the hand of RDjarbeng upon a Google Pixel 📸, this photo comes from [rdjarbeng.com](https://rdjarbeng.com/).
 
 **Additional comments:**
 
