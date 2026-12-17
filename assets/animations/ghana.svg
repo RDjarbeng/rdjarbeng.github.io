@@ -1,0 +1,6 @@
+<svg viewBox="0 0 120 120" width="220" height="220" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <path class="anim-fill" d="M34 42h52c0 18-10 26-16 32v14l12 20H38l12-20V74c-6-6-16-14-16-32z"/>
+  <ellipse cx="60" cy="42" rx="26" ry="8"/>
+  <path d="M36 48l14 26 10-24 10 24 14-26"/>
+  <path class="m-blink" d="M22 30l10 6M98 30l-10 6M60 14v10"/>
+</svg>

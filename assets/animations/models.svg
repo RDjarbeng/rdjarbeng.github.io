@@ -1,0 +1,7 @@
+<svg viewBox="0 0 120 120" width="220" height="220" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <g class="m-bob"><path class="anim-fill" d="M60 16l22 11-22 11-22-11z"/><path d="M38 27v20l22 11 22-11V27M60 38v20"/></g>
+  <path class="anim-fill" d="M36 60l22 11v24L36 84z"/>
+  <path d="M36 60l-22 11 22 11 22-11M14 71v24l22 11 22-11"/>
+  <path class="anim-fill" d="M84 60l22 11-22 11-22-11z"/>
+  <path d="M62 71v24l22 11 22-11V71M84 82v24"/>
+</svg>

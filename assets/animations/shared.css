@@ -1,0 +1,99 @@
+/* Shared by every animation in this folder: colours, speeds, sizes and the
+   "when does it move" rules. Each drawing's own shapes and keyframes live in its .svg file. */
+:root {
+  --anim-rain-speed: 1.1s;
+  --anim-sun-speed: 4s;
+  --anim-wind-speed: 2.7s;
+  --anim-road-speed: 0.9s;
+  --anim-smoke-speed: 2.4s;
+  --anim-slow: 6s;
+  --anim-medium: 2.4s;
+  --anim-quick: 1.2s;
+}
+
+/* Colours come from the site's theme variables, so the drawings follow the light/dark switch.
+   The fill stays solid (mixed with the page colour) so shapes can hide the lines behind them. */
+.anim {
+  --anim-line: var(--text-color);
+  --anim-fill: color-mix(in srgb, var(--text-color) 16%, var(--bg-color));
+}
+
+/* Drawings are inline-block, so two animations written one after the other sit side by side. */
+.anim {
+  display: inline-block;
+  vertical-align: top;
+  box-sizing: border-box;
+  width: clamp(140px, 45%, 220px);
+  margin: 0.5rem 0.5rem 1rem 0;
+}
+
+.anim svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  color: var(--anim-line);
+}
+
+.anim .anim-fill {
+  fill: var(--anim-fill);
+}
+
+.anim .anim-dot {
+  fill: currentColor;
+}
+
+/* Sizes for drawings placed on listing pages: above a page title, in a card, beside a section title. */
+.anim-head { text-align: center; }
+.anim-head .anim { width: 120px; margin: 0.5rem 0 0; }
+.anim-title { display: flex; align-items: center; gap: 12px; }
+.anim-title .anim { width: 48px; margin: 0; flex: none; }
+
+/* Text-sized, inside a sentence or after a heading. Lines are thicker so they still read when tiny. */
+.anim.anim--inline { width: 1.5em; margin: 0 0 0 0.3em; vertical-align: -0.35em; }
+.anim.anim--inline svg { stroke-width: 6; }
+
+/* Ready-made movements. Put the class on a shape in a .svg file; m-d1 and m-d2 stagger it. */
+.anim .m-pulse, .anim .m-spin, .anim .m-spin-back, .anim .m-wiggle { transform-box: fill-box; transform-origin: center; }
+.anim .m-sway { transform-box: fill-box; transform-origin: 50% 100%; }
+.anim .m-sway-top { transform-box: fill-box; transform-origin: 50% 0; }
+.anim .m-orbit { transform-origin: 60px 60px; }
+.anim .m-gauge { transform-origin: 60px 80px; }
+.anim .m-clap { transform-origin: 18px 50px; }
+.anim .m-march { stroke-dasharray: 6 8; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .anim.is-playing .m-bob { animation: m-bob var(--anim-medium) ease-in-out infinite; }
+  .anim.is-playing .m-hop { animation: m-hop var(--anim-quick) ease-in-out infinite; }
+  .anim.is-playing .m-pulse { animation: m-pulse var(--anim-medium) ease-in-out infinite; }
+  .anim.is-playing .m-blink { animation: m-blink var(--anim-quick) ease-in-out infinite; }
+  .anim.is-playing .m-flicker { animation: m-blink 0.3s linear infinite; }
+  .anim.is-playing .m-sway { animation: m-sway var(--anim-medium) ease-in-out infinite; }
+  .anim.is-playing .m-sway-top { animation: m-sway var(--anim-medium) ease-in-out infinite; }
+  .anim.is-playing .m-wiggle { animation: m-sway var(--anim-quick) ease-in-out infinite; }
+  .anim.is-playing .m-gauge { animation: m-gauge var(--anim-slow) ease-in-out infinite; }
+  .anim.is-playing .m-spin { animation: m-spin var(--anim-slow) linear infinite; }
+  .anim.is-playing .m-spin-back { animation: m-spin var(--anim-slow) linear infinite reverse; }
+  .anim.is-playing .m-orbit { animation: m-spin var(--anim-slow) linear infinite; }
+  .anim.is-playing .m-drift { animation: m-drift var(--anim-medium) ease-in-out infinite; }
+  .anim.is-playing .m-rise { animation: m-rise var(--anim-medium) ease-out infinite; }
+  .anim.is-playing .m-fall { animation: m-fall var(--anim-quick) linear infinite; }
+  .anim.is-playing .m-draw { animation: m-draw var(--anim-medium) ease-in-out infinite; }
+  .anim.is-playing .m-march { animation: m-march var(--anim-quick) linear infinite; }
+  .anim.is-playing .m-clap { animation: m-clap var(--anim-medium) ease-in-out infinite; }
+  .anim.is-playing .m-d1 { animation-delay: -0.8s; }
+  .anim.is-playing .m-d2 { animation-delay: -1.6s; }
+}
+
+@keyframes m-bob { 50% { transform: translateY(-5px); } }
+@keyframes m-hop { 50% { transform: translateY(-20px); } }
+@keyframes m-pulse { 50% { transform: scale(1.1); } }
+@keyframes m-blink { 50% { opacity: 0.2; } }
+@keyframes m-sway { 25% { transform: rotate(-6deg); } 75% { transform: rotate(6deg); } }
+@keyframes m-gauge { 0%, 100% { transform: rotate(-60deg); } 50% { transform: rotate(55deg); } }
+@keyframes m-spin { to { transform: rotate(360deg); } }
+@keyframes m-drift { 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
+@keyframes m-rise { from { transform: translateY(6px); opacity: 1; } to { transform: translateY(-16px); opacity: 0; } }
+@keyframes m-fall { from { transform: translateY(-6px); opacity: 1; } to { transform: translateY(14px); opacity: 0; } }
+@keyframes m-draw { 0% { stroke-dasharray: 100 100; stroke-dashoffset: 100; } 60%, 100% { stroke-dasharray: 100 100; stroke-dashoffset: 0; } }
+@keyframes m-march { to { stroke-dashoffset: -28; } }
+@keyframes m-clap { 0%, 50%, 100% { transform: rotate(0); } 25% { transform: rotate(-18deg); } }

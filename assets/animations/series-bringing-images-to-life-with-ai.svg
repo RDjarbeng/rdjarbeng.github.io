@@ -1,0 +1,7 @@
+<svg viewBox="0 0 120 120" width="220" height="220" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <rect class="anim-fill" x="16" y="30" width="76" height="62" rx="8"/>
+  <path d="M16 82l22-24 18 18 10-10 26 24"/>
+  <g class="m-wiggle"><circle cx="70" cy="50" r="8"/></g>
+  <g class="m-blink"><path d="M100 10Q100 24 114 24Q100 24 100 38Q100 24 86 24Q100 24 100 10Z"/></g>
+  <g class="m-blink m-d1"><path d="M104 87Q104 96 113 96Q104 96 104 105Q104 96 95 96Q104 96 104 87Z"/></g>
+</svg>

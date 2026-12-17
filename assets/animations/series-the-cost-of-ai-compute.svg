@@ -1,0 +1,10 @@
+<svg viewBox="0 0 120 120" width="220" height="220" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <rect class="anim-fill" x="16" y="24" width="46" height="24" rx="4"/>
+  <rect class="anim-fill" x="16" y="50" width="46" height="24" rx="4"/>
+  <rect class="anim-fill" x="16" y="76" width="46" height="24" rx="4"/>
+  <path d="M36 36h18M36 62h18M36 88h18"/>
+  <circle class="anim-dot m-blink" cx="27" cy="36" r="3"/>
+  <circle class="anim-dot m-blink m-d1" cx="27" cy="62" r="3"/>
+  <circle class="anim-dot m-blink m-d2" cx="27" cy="88" r="3"/>
+  <path class="m-draw" pathLength="100" d="M74 90l12-16 10 8 14-30M98 52h12v12"/>
+</svg>

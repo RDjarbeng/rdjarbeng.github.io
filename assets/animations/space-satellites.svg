@@ -1,0 +1,8 @@
+<svg viewBox="0 0 120 120" width="220" height="220" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <circle class="anim-fill" cx="60" cy="60" r="24"/>
+  <path d="M38 52c14 6 30 6 44 0M40 72c12 4 28 4 40 0"/>
+  <ellipse cx="60" cy="60" rx="48" ry="18" transform="rotate(-20 60 60)"/>
+  <g class="m-orbit"><circle class="anim-fill" cx="60" cy="12" r="5"/></g>
+  <path class="m-blink" d="M98 18Q98 24 104 24Q98 24 98 30Q98 24 92 24Q98 24 98 18Z"/>
+  <path class="m-blink m-d1" d="M20 91Q20 96 25 96Q20 96 20 101Q20 96 15 96Q20 96 20 91Z"/>
+</svg>

@@ -1,0 +1,32 @@
+---
+layout: default
+title: Animations
+sitemap: false
+noindex: true
+---
+<style>
+  .anim-grid { display: flex; flex-wrap: wrap; gap: 12px; }
+  .anim-demo { width: 140px; font-size: 0.85rem; line-height: 1.3; }
+  .anim-demo .anim { width: 100%; margin: 0 0 4px; }
+</style>
+<div style="max-width: 940px; margin: 0 auto; padding: 1rem;">
+<h1>Animations</h1>
+<h2>Sizes</h2>
+<div>
+{% animation "sun", "small" %}
+{% animation "sun", "medium" %}
+{% animation "sun", "large" %}
+</div>
+<p><code>{% raw %}{% animation "sun", "small" %}{% endraw %}</code>, <code>medium</code>, <code>large</code>, or an exact width such as <code>240px</code> or <code>50%</code>. <code>inline</code> fits inside a sentence, like this. {% animation "sun", "inline" %}</p>
+{% for group in animationGroups %}
+<h2>{{ group.title }}</h2>
+<div class="anim-grid">
+{% for item in group.items %}
+<div class="anim-demo">
+{% animation item.name, item.label %}
+<div>{{ item.label | escape }}<br><code>{{ item.name }}</code></div>
+</div>
+{% endfor %}
+</div>
+{% endfor %}
+</div>

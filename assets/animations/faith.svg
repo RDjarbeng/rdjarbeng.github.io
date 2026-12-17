@@ -1,0 +1,5 @@
+<svg viewBox="0 0 120 120" width="220" height="220" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <g class="m-blink"><path d="M60 14v12M36 24l7 9M84 24l-7 9"/></g>
+  <path class="anim-fill" d="M60 52C46 42 30 42 16 48v46c14-6 30-6 44 4 14-10 30-10 44-4V48c-14-6-30-6-44 4z"/>
+  <path d="M60 52v46"/>
+</svg>

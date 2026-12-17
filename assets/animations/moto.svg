@@ -1,0 +1,25 @@
+<svg viewBox="0 0 120 120" width="220" height="220" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .anim--moto.is-playing .road { animation: moto-road var(--anim-road-speed) linear infinite; }
+      .anim--moto.is-playing .wheel-spin { animation: moto-spin var(--anim-road-speed) linear infinite; }
+      .anim--moto.is-playing .rider { animation: moto-bob 0.4s ease-in-out infinite alternate; }
+    }
+    @keyframes moto-road { to { stroke-dashoffset: 24; } }
+    @keyframes moto-spin { to { transform: rotate(360deg); } }
+    @keyframes moto-bob { to { transform: translateY(-1.5px); } }
+  </style>
+  <circle class="anim-fill" cx="28" cy="88" r="14"/>
+  <path class="wheel-spin" style="transform-origin: 28px 88px" d="M21 88h14M28 81v14"/>
+  <circle class="anim-fill" cx="92" cy="88" r="14"/>
+  <path class="wheel-spin" style="transform-origin: 92px 88px" d="M85 88h14M92 81v14"/>
+  <g class="rider">
+    <path d="M92 88L78 54M73 54h11"/>
+    <path class="anim-fill" d="M28 88l10-20h24c4-7 16-6 19 2l-11 15H49z"/>
+    <path class="anim-fill" d="M45 68c-2-13 3-24 13-26 6 0 10 4 9 9l-8 9-2 8z"/>
+    <path d="M62 50l16 5M54 66l16 3v14h6"/>
+    <circle class="anim-fill" cx="62" cy="29" r="11"/>
+    <path d="M64 29h9"/>
+  </g>
+  <path class="road" stroke-dasharray="12 12" d="M6 104h108"/>
+</svg>

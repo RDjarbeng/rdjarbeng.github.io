@@ -1,0 +1,9 @@
+<svg viewBox="0 0 120 120" width="220" height="220" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <rect class="anim-fill" x="14" y="30" width="92" height="62" rx="8"/>
+  <rect x="42" y="50" width="28" height="26" rx="3"/>
+  <path d="M24 40h.1M34 40h.1M44 40h.1M54 40h.1M64 40h.1M74 40h.1M84 40h.1"/>
+  <rect x="86" y="52" width="20" height="14" rx="2"/>
+  <rect x="86" y="72" width="20" height="12" rx="2"/>
+  <circle class="anim-dot m-blink" cx="26" cy="78" r="4"/>
+  <circle class="anim-dot m-blink m-d1" cx="28" cy="62" r="3"/>
+</svg>

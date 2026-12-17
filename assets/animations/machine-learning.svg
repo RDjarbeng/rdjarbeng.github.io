@@ -1,0 +1,9 @@
+<svg viewBox="0 0 120 120" width="220" height="220" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <path d="M28 36l32-14M28 36l32 24M28 36l32 62M28 84l32-62M28 84l32-24M28 84l32 14M60 22l32 38M60 60h32M60 98l32-38"/>
+  <circle class="anim-fill" cx="28" cy="36" r="8"/>
+  <circle class="anim-fill" cx="28" cy="84" r="8"/>
+  <circle class="anim-fill m-pulse" cx="60" cy="22" r="8"/>
+  <circle class="anim-fill m-pulse m-d1" cx="60" cy="60" r="8"/>
+  <circle class="anim-fill m-pulse m-d2" cx="60" cy="98" r="8"/>
+  <circle class="anim-fill" cx="92" cy="60" r="9"/>
+</svg>

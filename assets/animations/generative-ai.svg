@@ -1,0 +1,6 @@
+<svg viewBox="0 0 120 120" width="220" height="220" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <g class="m-pulse"><path class="anim-fill" d="M52 28Q52 62 86 62Q52 62 52 96Q52 62 18 62Q52 62 52 28Z"/></g>
+  <g class="m-blink"><path d="M90 12Q90 28 106 28Q90 28 90 44Q90 28 74 28Q90 28 90 12Z"/></g>
+  <g class="m-blink m-d1"><path d="M92 81Q92 92 103 92Q92 92 92 103Q92 92 81 92Q92 92 92 81Z"/></g>
+  <g class="m-blink m-d2"><path d="M22 14Q22 24 32 24Q22 24 22 34Q22 24 12 24Q22 24 22 14Z"/></g>
+</svg>

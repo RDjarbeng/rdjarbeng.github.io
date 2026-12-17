@@ -1,0 +1,20 @@
+<svg viewBox="0 0 120 120" width="220" height="220" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .anim--rain.is-playing .rain-drop { animation: rain-fall var(--anim-rain-speed) linear infinite; }
+      .anim--rain .rain-drop:nth-of-type(2) { animation-delay: -0.7s !important; }
+      .anim--rain .rain-drop:nth-of-type(3) { animation-delay: -0.35s !important; }
+    }
+    @keyframes rain-fall {
+      0% { transform: translateY(-3px); opacity: 0; }
+      20%, 70% { opacity: 1; }
+      100% { transform: translateY(10px); opacity: 0; }
+    }
+  </style>
+  <path class="anim-fill" d="M26 67L95 66C104 66 110 61 110 54C110 44 104 38 94 37C94 23 85 13 75 13C68 13 63 18 60 24C56 17 50 14 43 14C32 14 26 24 26 37C17 38 11 44 11 53C11 61 17 67 26 67Z"/>
+  <g>
+    <path class="rain-drop" d="M36 76c-3 5-7 10-7 15a7 7 0 0 0 14 0c0-5-4-10-7-15z"/>
+    <path class="rain-drop" d="M60 85c-3 5-7 10-7 15a7 7 0 0 0 14 0c0-5-4-10-7-15z"/>
+    <path class="rain-drop" d="M85 75c-3 5-7 10-7 15a7 7 0 0 0 14 0c0-5-4-10-7-15z"/>
+  </g>
+</svg>

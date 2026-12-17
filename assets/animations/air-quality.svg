@@ -1,0 +1,10 @@
+<svg viewBox="0 0 120 120" width="220" height="220" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <path class="anim-fill" d="M20 80a40 40 0 0 1 80 0z"/>
+  <path d="M32 64l7 5M60 40v9M88 64l-7 5"/>
+  <g class="m-gauge"><path d="M60 80V52"/></g>
+  <circle class="anim-dot" cx="60" cy="80" r="5"/>
+  <circle class="m-drift" cx="28" cy="98" r="3"/>
+  <circle class="m-drift m-d1" cx="52" cy="104" r="2"/>
+  <circle class="m-drift m-d2" cx="76" cy="96" r="3.5"/>
+  <circle class="m-drift" cx="96" cy="106" r="2"/>
+</svg>

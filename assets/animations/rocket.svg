@@ -1,0 +1,4 @@
+<svg viewBox="0 0 120 120" width="220" height="220" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <g class="m-bob"><path class="anim-fill" d="M60 10c16 14 20 34 16 62H44c-4-28 0-48 16-62z"/><circle cx="60" cy="38" r="8"/><path d="M44 58L30 78v12l16-10M76 58l14 20v12L74 80"/><path class="m-flicker" d="M50 78c0 12 6 18 10 28 4-10 10-16 10-28"/></g>
+  <path class="m-fall" d="M20 30v14M100 46v16M22 70v8"/>
+</svg>

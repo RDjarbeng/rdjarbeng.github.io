@@ -1,0 +1,7 @@
+<svg viewBox="0 0 120 120" width="220" height="220" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <rect class="anim-fill" x="20" y="82" width="68" height="14" rx="3"/>
+  <rect class="anim-fill" x="26" y="68" width="64" height="14" rx="3"/>
+  <rect class="anim-fill" x="18" y="96" width="74" height="12" rx="3"/>
+  <g class="m-bob"><path d="M40 52V22l28-6v30"/><circle class="anim-fill" cx="34" cy="52" r="6"/><circle class="anim-fill" cx="62" cy="46" r="6"/></g>
+  <g class="m-bob m-d1"><path d="M92 62V38l12 8"/><circle class="anim-fill" cx="86" cy="62" r="6"/></g>
+</svg>

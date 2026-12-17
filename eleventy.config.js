@@ -46,6 +46,8 @@ function titleize(input) {
 module.exports = function(eleventyConfig) {
   // {% media "<gallery path>" %}: embed a gallery item in a post (lib/media.js)
   require("./lib/media.js")(eleventyConfig, siteData);
+  // {% animation "rain" %}: animated line drawings from assets/animations/ (lib/animations.js)
+  require("./lib/animations.js")(eleventyConfig);
   // 1. Markdown configuration
   const mdLib = markdownIt({
     html: true,

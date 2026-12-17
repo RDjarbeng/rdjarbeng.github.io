@@ -1,0 +1,28 @@
+<svg viewBox="0 0 120 120" width="220" height="220" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .anim--bus.is-playing .road { animation: bus-road var(--anim-road-speed) linear infinite; }
+      .anim--bus.is-playing .wheel-spin { animation: bus-spin var(--anim-road-speed) linear infinite; }
+      .anim--bus.is-playing .bus-body { animation: bus-bob 0.45s ease-in-out infinite alternate; }
+      .anim--bus.is-playing .puff { animation: bus-puff var(--anim-smoke-speed) ease-out infinite; }
+      .anim--bus .puff:nth-of-type(2) { animation-delay: -1.2s !important; }
+    }
+    @keyframes bus-road { to { stroke-dashoffset: 24; } }
+    @keyframes bus-spin { to { transform: rotate(360deg); } }
+    @keyframes bus-bob { to { transform: translateY(-1.5px); } }
+    @keyframes bus-puff { from { transform: translate(6px, 0); opacity: 1; } to { transform: translate(-5px, -14px); opacity: 0; } }
+  </style>
+  <g class="bus-body">
+    <rect class="anim-fill" x="22" y="32" width="90" height="54" rx="9"/>
+    <path d="M30 42h16v16H30zM52 42h16v16H52zM74 42h14v16H74zM96 42h10a6 6 0 0 1 6 6v10H96zM22 70h90"/>
+  </g>
+  <circle class="anim-fill" cx="42" cy="90" r="10"/>
+  <path class="wheel-spin" style="transform-origin: 42px 90px" d="M37 90h10M42 85v10"/>
+  <circle class="anim-fill" cx="92" cy="90" r="10"/>
+  <path class="wheel-spin" style="transform-origin: 92px 90px" d="M87 90h10M92 85v10"/>
+  <g>
+    <circle class="puff" cx="12" cy="80" r="4"/>
+    <circle class="puff" cx="9" cy="70" r="3"/>
+  </g>
+  <path class="road" stroke-dasharray="12 12" d="M6 104h108"/>
+</svg>
