@@ -40,7 +40,7 @@ description: Richard Djarbeng is a software and machine learning engineer and re
     <p>Before KCRC, I was a Research Associate at Carnegie Mellon University Africa in Kigali, working with Prof. Edwin Mugume. We built low-cost weather sensors for deployment across East Africa, and most of my work was on their design. Before that I worked in Prof. Albert Presto's group at Carnegie Mellon University in Pittsburgh, on a way to measure black carbon from smartphone photos of filter samples.</p>
     <p>My focus right now is computer vision and machine learning. I'm preparing PhD applications in machine learning for computer vision, ML applications and IoT sensing. I chose this area partly because I like to see tangible evidence of work done.</p>
 
-\<p> I have an MSc in Electrical and Computer Engineering from Carnegie Mellon University, and I'm a certified AWS Solutions Architect. \</p>
+<p>I have an MSc in Electrical and Computer Engineering from Carnegie Mellon University, and I'm a certified AWS Solutions Architect.</p>
   </div>
 </section>
 
@@ -48,7 +48,7 @@ description: Richard Djarbeng is a software and machine learning engineer and re
   <h2 class="cv-section__label">Research interests</h2>
   <div class="cv-section__body">
 
-\<p> Building adaptive systems so that the next attempt at a problem is better than the first. From the top of my head this sounds like Reinforcement learning, but could lean toward more supervised ML systems\</p>
+<p>Building adaptive systems so that the next attempt at a problem is better than the first. From the top of my head this sounds like reinforcement learning, but could lean toward more supervised ML systems.</p>
     <p>Deep learning and computer vision for sensing the physical world. I'm also interested in multimodal learning, vision models and robotics. Questions I keep returning to:</p>
     <ul class="cv-list">
       <li> How do we bridge the two air quality sensing modalities, ground and satellite data, especially where ground stations are sparse?</li>
