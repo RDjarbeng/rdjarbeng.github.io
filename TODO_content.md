@@ -1158,3 +1158,7 @@ https://rdjarbeng.com/how-to-fix-vscode-merge-editor-not-showing-inline-ui-inste
 
 https://openaccess.thecvf.com/content/ICCV2025/papers/Qin_Spatially-Varying_Autofocus_ICCV_2025_paper.pdf on
 - [ ] One weird paper but seems cool: https://imaging.cs.cmu.edu/shape_from_heat/
+- [ ] Continental leadership in African AI generally spans established researchers, startup founders, and policymakers:
+- Research & academia: Figures such as Dr. Joy Buolamwini (Ghana), Dr. Abeba Birhane (Ethiopia), Dr. Adji Bousso Dieng (Senegal), Dr. David Ifeoluwa Adelani (Nigeria), and Dr. Shamsuddeen Hassan Muhammad (Nigeria). [1]
+- Industry & startups: Leaders building African AI infrastructure and language models, including Jade Abbott and Pelonomi Moiloa (Lelapa AI, South Africa), Kate Kallot (Kenya), and Darlington Akogo (Ghana). [1, 2]
+- Policy & ecosystem: Government and continental figures like Rwanda's ICT Minister Paula Ingabire, Nigeria's Dr. Bosun Tijani, and Smart Africa CEO Lacina Koné. [1, 2]
