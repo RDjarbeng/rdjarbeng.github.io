@@ -16,7 +16,7 @@ category: "AI"
 ---
 
 
-[Zindi](https://zindi.africa/), a website that runs machine learning competitions focused on African problems, in partnership with GIZ, Digital Transformation Centre Ghana, Fairforward, and the Responsible AI Lab, has launched the Ghana Crop Disease Detection Challenge. This challenge focuses on building machine learning models to identify diseases affecting tomato, corn, and pepper crops through mobile phone images.
+[Zindi](https://zindi.africa/), a website that runs data science and machine learning competitions, in partnership with GIZ, Digital Transformation Centre Ghana, Fairforward, and the Responsible AI Lab, has launched the Ghana Crop Disease Detection Challenge. This challenge focuses on building machine learning models to identify diseases affecting tomato, corn, and pepper crops through mobile phone images.
 
 ![Zindi Ghana hackathon page ](/assets/images/zindi_crop_disease.png)
 
