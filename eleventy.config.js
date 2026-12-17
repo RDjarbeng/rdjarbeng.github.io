@@ -731,8 +731,28 @@ ${jsonLd}
   eleventyConfig.addPassthroughCopy("google611ac759df8b329b.html");
   eleventyConfig.addPassthroughCopy("c1a71520d5504c3b932e5cce4931df21.txt");
 
+  // Internal links without a trailing slash ("/posts") make GitHub Pages answer
+  // with a 301 to "/posts/", and Search Console reports every such link as
+  // "Page with redirect". Add the slash to internal page links (paths whose last
+  // segment has no file extension) so links go straight to the real URL.
+  eleventyConfig.addTransform("trailing-slash-links", function (content) {
+    const out = (this.page && this.page.outputPath) || "";
+    if (typeof out !== "string" || !out.endsWith(".html")) return content;
+    return content.replace(
+      /(<a\b[^>]*?\shref=")((?:https:\/\/rdjarbeng\.com)?\/[^"?#\s]*)([?#][^"]*)?"/g,
+      (m, pre, p, rest = "") => {
+        if (p.endsWith("/") || p.startsWith("//")) return m;
+        if (p.slice(p.lastIndexOf("/") + 1).includes(".")) return m;
+        return `${pre}${p}/${rest}"`;
+      }
+    );
+  });
+
   // 7. Ignores
   eleventyConfig.ignores.add("README.md");
+  eleventyConfig.ignores.add("CLAUDE.md");
+  eleventyConfig.ignores.add("GEMINI.md");
+  eleventyConfig.ignores.add("AGENTS.md");
   eleventyConfig.ignores.add("TODO*.md");
   eleventyConfig.ignores.add("index_old.md");
   eleventyConfig.ignores.add("posts.md.bak");
