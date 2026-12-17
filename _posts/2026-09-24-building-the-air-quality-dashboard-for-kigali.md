@@ -50,6 +50,8 @@ The data came from the [US Embassy reference monitors](/guide-to-accessing-air-q
 
 I set out to build that bridge. The effort began not with frontend mockups, but with statistical groundwork to determine how ambient air quality actually changes in Kigali across days, seasons, and years.
 
+{% animation "rain", "Line drawing of a rain cloud with falling drops" %}
+
 ## The Statistical Reality Behind the Numbers
 
 When examining public discourse on air pollution, conversations often stall in vague generalities. People speak of haze or traffic exhaust without quantifying exposure. To establish clear baselines, I measured the hourly dataset against the [World Health Organization guidelines](https://www.who.int/publications/i/item/9789240034228) and the United States Environmental Protection Agency [Air Quality Index](/understanding-the-air-quality-index-aqi/) breakpoints ([AirNow technical document](https://www.airnow.gov/publications/air-quality-index/technical-assistance-document-for-reporting-the-daily-aqi/)).
