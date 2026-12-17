@@ -21,8 +21,6 @@ category: "Research & Learning"
 
 ![arXiv home page screenshot ](/assets/images/arxiv_snap.png)
 
-This is  a follow-up to my earlier [post](http://127.0.0.1:4000/RDjarbeng/2024/10/14/why-you-should-consider-publishing-in-arxiv.html) about arXiv.
-
 ### **History of arXiv**
 
 arXiv was founded by **Paul Ginsparg**, a physicist at Los Alamos National Laboratory, as a solution to the slow dissemination of research findings through traditional journals. Since its inception, it has become a global platform for rapidly sharing scientific knowledge. Over time, arXiv grew beyond physics, attracting researchers from various disciplines who value fast, open access to preprints.
@@ -78,6 +76,24 @@ This organization and ease of access are particularly useful for researchers loo
 In 2024, arXiv continues to play a vital role in shaping the global research landscape. Hosting over **2 million papers**, it remains a crucial repository for researchers across disciplines. The platform has been particularly impactful in **artificial intelligence** and **machine learning**, where researchers often post their preprints first on arXiv before submitting to formal journals or presenting at conferences.
 
 arXiv’s influence has extended beyond academic circles: **policymakers, industry professionals, and educators** increasingly turn to arXiv to stay informed about scientific trends. The platform’s integration with **citation tools** and **metrics tracking** has further increased its usability, helping researchers monitor the impact of their preprints.
+
+### **Why you should consider publishing on arXiv**
+
+I recently came across a video on XploreBio by Dr. Abhishek titled *Why You Should Publish Papers in arXiv Repositories*. It got me thinking about the benefits of preprint publishing, and I wanted to share the main takeaways.
+
+One point the video stresses is how time-sensitive research publishing can be. Getting your work out quickly matters if you want credit as the first to discover something and want others in your field to build on it.
+
+That is where arXiv comes in. arXiv lets you upload a preprint of your paper, an early draft that has not gone through peer review. You can publish across fields like physics, biology, computer science, and economics, and it is free for anyone to read or submit.
+
+#### Key benefits of publishing on arXiv
+
+Because papers on arXiv skip peer review before going online, your work appears right away. That helps when multiple groups are working on the same problem. There are no fees to publish or read, which makes it easier to share findings with the wider scientific community. Readers can also give you feedback early, so you can improve the paper before submitting it to a journal.
+
+Some journals, including Elsevier, now let you submit to both their journal and arXiv at the same time. You do not have to choose between fast visibility and formal peer-reviewed publication; you can do both.
+
+If you are planning to publish a paper soon, the XploreBio video is worth a watch. They also plan to release a tutorial on submitting to arXiv, which should be helpful if it is your first time using the platform.
+
+For more details, check out the original video: ["Why You Should Publish Papers in arXiv Repositories"](https://www.youtube.com/watch?v=-IPOgf5tBZw).
 
 ### **Conclusion**
 
