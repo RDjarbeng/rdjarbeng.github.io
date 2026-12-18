@@ -16,7 +16,8 @@ ai_assistance: []
 card_items: []
 ---
 
-Looking at emerging areas of AI outside of software engineering
+
+For this post we'll be looking at emerging areas of AI outside of software engineering
 
 Everybody is SaaS-brained now - Ethan Mollick from Wharton's school
 
