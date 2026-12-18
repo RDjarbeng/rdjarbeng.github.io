@@ -1164,3 +1164,4 @@ https://openaccess.thecvf.com/content/ICCV2025/papers/Qin_Spatially-Varying_Auto
 - Policy & ecosystem: Government and continental figures like Rwanda's ICT Minister Paula Ingabire, Nigeria's Dr. Bosun Tijani, and Smart Africa CEO Lacina Koné. [1, 2]
 - [ ] . One of the biggest bottlenecks in African environmental AI is scarce, uncalibrated ground-truth data. Publishing an open-source, calibrated multi-city dataset or a lightweight ML calibration model for low-cost sensors would help
 - [ ] Are we still disconnected when in a plane, a study on the different ways of connecting planes to the internet and airlines that have internet on board and to what extent
+- [ ] How do you know when your systems or methods are outdated? Is there some literature on this. Are there examples of systems that are outdated but are still being used even after years of a better alternative. Caveat: New may not necessarily mean better
