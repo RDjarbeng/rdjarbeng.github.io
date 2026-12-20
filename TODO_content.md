@@ -1167,3 +1167,4 @@ https://openaccess.thecvf.com/content/ICCV2025/papers/Qin_Spatially-Varying_Auto
 - [ ] How do you know when your systems or methods are outdated? Is there some literature on this. Are there examples of systems that are outdated but are still being used even after years of a better alternative. Caveat: New may not necessarily mean better
 - [ ] How programming and development has changed, from manually typing code to ftp servers, to Github and version control, and what is the SOTA now
 - [ ] What has made robotics now become the 2nd largest dataset on Hugging face what has changed
+- [ ] Analyzing traffic patterns from Madina to Kasoa
