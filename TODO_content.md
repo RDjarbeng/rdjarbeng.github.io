@@ -18,7 +18,6 @@ Reference-grade checklist for every post below: every number has a linked primar
 - [ ] `/ambient-air-quality-standards-in-west-africa-the-current-state-2025/`: turn it into a maintained table (country, pollutant, limit, legal instrument and link, year). Re-verify yearly and show "Last reviewed". This is the kind of page universities link to.
 - [ ] `/understanding-the-air-quality-index-aqi/`: make it the canonical AQI explainer. Add breakpoint tables (US EPA vs others) with sources and an update date.
 - [ ] `/what-is-particulate-matter-pm2.5-...`: link it to the AQI and WHO posts as one cluster. Cite WHO 2021 and EPA directly.
-- [x] `/guide-to-accessing-air-quality-data-from-us-embassies-worldwide/`: update note corrected (2026-11-20). It said March 2024; the feed was suspended in March 2025. Publish the draft `airnow-air-quality-website-data-update` post and link it from the note.
 - [ ] `/top-websites-for-african-climate-data/`: a resource list. Check every link, add what each dataset covers, its licence and resolution, and a last-checked date. Repeat yearly.
 - [ ] `/is-the-davis-solar-radiation-sensor-overpriced/` (1 link): Expand with published specs and prices (accuracy, response, cost) for the Davis sensor against cheaper pyranometers, with sources.
 - [ ] `/why-are-flight-tickets-in-africa-so-expensive-.../`: already strong (4.7k words, 35 links). Add a data table with "as of" dates and a methods note.
@@ -26,18 +25,9 @@ Reference-grade checklist for every post below: every number has a linked primar
 
 ### Tier 2b: ML posts (inline math fixed 2026-11-20)
 - [ ] Batch-normalization draft (2026-02-15-the-14x-breakthrough-...): inline math converted; still cite Ioffe & Szegedy (2015, arXiv:1502.03167) properly before publishing.
-- [x] Inline math converted across all 41 math posts.
-- [x] Eleventy 3.x post: nested code fence fixed (GitHub issue #7). Reply on the issue.
 
 ### Refresh queue: time-sensitive posts that now read as outdated (2026-11-20)
 Pattern for each one: a dated "Update, <date>: how it ended" blockquote at the top, linked to the primary source, then reword any "is ongoing / still investigating" lines as "at the time of writing". Leave the original text otherwise intact.
-- [x] Vercel security incident (April 2026): closed by Vercel on 16 Oct 2026. Update added.
-- [x] Axios npm supply chain attack (Mar 2026): post mortem and Google attribution added, title fixed.
-- [x] Google Cloud TLS changes: rollout confirmed live (ECDSA, issued by WE2 not WE1); June 15 date corrected.
-- [x] IBM $30B post: price path to Nov 2026 added; unsupported 98% accuracy claim corrected.
-- [x] Google vs FFmpeg: CVEs fixed and backported; no funding outcome found.
-- [x] GitHub Models: retired 30 July 2026; post marked retired.
-- [x] Answer.AI: launch date corrected, shipped work listed.
 - [ ] Ongoing habit: any post tagged Security, News or a dated event gets a 3-month and a 12-month check.
 
 ### Tier 3: clean up what weakens the whole site
@@ -56,7 +46,6 @@ Pattern for each one: a dated "Update, <date>: how it ended" blockquote at the t
 
 ## Content Ideas & Drafts
 - [ ] **Ananse**: Finish Ananse website post.
-- [x] (draft 2026-11-28) How many nines post? How many nines do current services have when it comes to reliability 99.9?
 - [ ] **Review**: Food-Ghana vs Nigeria Jollof.
 - [ ] **Tech**: Write Google DeepMind post about [Agent 57](https://deepmind.google/discover/blog/agent57-outperforming-the-human-atari-benchmark/).
 - [ ] **TikTok**: Post "What you are sold online vs what you see" (guns in my head).
@@ -201,7 +190,6 @@ Owasp top 10 LLM applications
 AI incident database
 AVID - vulnerability database
 - [ ] Compilation of 'mind your language' episodes on YouTube, pull the lever Kronk, YouTube Playlists
-- [x] (draft 2026-11-28) ### System design 
 there are only like 5-6 tricks in systems - divide and conquer
 - caching
 - indirection
@@ -218,7 +206,6 @@ accepted. For international transfers, please use the SWIFT details found above 
 - [ ] Market Flash crash of 2000s
 - [ ] About the hugging face inference API
 - [ ] A way to visualize countries amd highlight them, might be an interesting project, like that country dashboard in mission impossible, final reckoning
-- [x] (draft 2026-11-28) Why Codecs Use YUV, Not RGB
 Video codecs separate brightness (Y) from color (U, V) because the human eye resolves brightness detail far better than color detail. 
 
 ## Biological basis:
@@ -294,7 +281,6 @@ https://www.anthropic.com/glasswing
 - [ ] Look at these companies from a commerce and tech perspective, a look at Dutch influence in e-commerce : alyen, booking. Com, we transfer, startup Hears, dorie & Rose, Picnic, Naduvi
 - [ ] How do we automate forex, hoe about an account that automatically forwards based on the amount received? I'm able to query the current exchange rate. I send say 200 USD to a certain account say for USD/EUR or USD/GHS, then include info on how to receive the second pair currency. For example bank account or mobile money.
 The automated account verifies the amount received and sends the second currency pair based on info the user provided. No human needed
-- [x] (draft 2026-11-28) What is galamsey, overview of illegal mining in Ghana
 - [ ] Publish the code and yearly numbers behind the Dunkwa-on-Offin satellite post, labelled as a first pass, with the next post in the series (the river itself). The [published post](https://rdjarbeng.com/mining-around-dunkwa-on-offin-from-space-2017-2026/) promises readers both.
 - [ ] How Galamsey affects energy production according to ASEC
 
@@ -318,7 +304,6 @@ Could be a recurring program that good to highlight
 - [ ] This and the 23 hilbert problems could be good content:  In 2000, the Clay Mathematics Institute issued another list of problems, known as the Millennium Problems, that they deemed the most important open questions in the field. Each problem has a $1 million bounty on its head. The statements of these problems are watertight and precise. There is no room for interpretation. With $1 million at stake for each, there can be no debate about what would count as a solution.
 
 https://www.simonsfoundation.org/2026/06/18/hilberts-23-problems-at-icm-2026-where-are-we-now/?utm_source=Simons+Foundation&utm_campaign=2924e3f2ff-SF_MONTHLY_NEWSLETTER_JULY_2026&utm_medium=email&utm_term=0_-3984777585-746582298
-- [x] (draft 2026-11-28) power law for venture capital 
 
 entire industries that are built on power law distributions and 2014 private equity firm Horsley bridge invested in 7,000 different startups and over half of their investments actually lost money but the top 6% more than 10x in value and generated 60% of the firm's overall profit. In fact, the best venture Capital firms often have more investments that lose money. They just have a few crazy outliers that show extraordinary growth. A few outliers that carry the entire performance of their return out of the 280 startups they invested in a world that depends on taking risks
 - [ ] On Netflix brand we see a similar pattern play out on streaming platforms on Netflix. The top 6 percent of shows account for over half of all viewing hours on the platform on YouTube. Less than 4% of videos ever reached 10,000 views for those videos. Account for over 93% of all views all
@@ -347,7 +332,6 @@ of the last decade, with over 5,000 citations—which was written by Alec Radfor
 https://arxiv.org/abs/1511.06434
 
 This paper could be good for paper review
-- [x] (draft 2026-11-28) Why do OTP expire after a while, brute force, how do you manage continuously wrong logins and endpoints
 - [ ] A game to simulate the docking at a space station. Sending power to the engines to boost towards the port rather enlarges the orbit and causes the docking to fail, instead you have to do the counter intuitive method of slowing down to get closer
 - [ ] Apparently you can travel East Africa with a working visa
 - [ ] AI hall of fame - Geoffrey Hinton, Andrew Ng, Yann Le Cun, Ian deepfellow, Andrej Karparthy,.... Maybe add 3blue1brown
@@ -378,8 +362,6 @@ What if you're constantly on the move? Rely on your home country bank/default ba
 Africa reset forum, people were placed in trucks to observe what the delays were at the border and report back
 
 Led to reforms in insurance across EAC, tracking of goods, payment of goods was from country of entry and exit only. Which meeting was this?
-- [x] (draft 2026-11-28) COMESA stands for the Common Market for Eastern and Southern Africa, a large regional economic community in Africa.OverviewFounding: Formed in December 1994 to replace an earlier Preferential Trade Area.Headquarters: Lusaka, Zambia.Member States: 21 countries across Eastern and Southern Africa, including Rwanda.Population: Represents a combined market of over 600 million people.Key GoalsFree Trade: Promotes a lower-tariff and duty-free trading bloc among member nations.Economic Growth: Encourages joint development in trade, agriculture, infrastructure, and industry.Regional Integration: Harmonizes monetary and economic policies to ease cross-border business.If you'd like, I can provide information on:The list of member countriesCOMESA Free Trade Area rules
-- [x] (draft 2026-11-28, beneficiation post) If you're processing lithium, what's the next step?
 
 Seen Zimbabwe stop export of raw lithium (verify this) ? What does this mean? What is needed from this in energy, infrastructure, factories? Let's look at the lithium processing pipeline
 - [ ] How do other countries handle processing of minerals/resources outside of them and still make a profit?

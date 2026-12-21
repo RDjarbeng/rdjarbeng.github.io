@@ -34,7 +34,6 @@ Possible future implementation:
 - Any photo uploaded to the blog should have a thumbnail generated- todo
 
 ## Regressions and their guards
-- [x] **Video hubs lost pagination** (fixed 2026-11-28): `/gallery/videos/` showed all 330 videos on one page, and the YouTube and TikTok hubs had the same fault. The Jekyll `custom-pagination.rb` plugin used to give these hand-written pages their `custom_pager`; it was deleted in the Eleventy move (862a3d90) and `_data/galleryPages.js` skips those URLs, so the templates fell back to "all videos" without any error. Fix: `_data/videoHubPages.js`, which each hub paginates over. Guard: `npm run check:pagination` (run on deploy) fails when a listing page under /posts/, /personal/ or /gallery/ renders more than 48 cards, or has a page-2/ without a pager.
 
 # To-Do List for rdjarbeng.com
 
@@ -44,17 +43,10 @@ Possible future implementation:
 Goal: the site should look and behave like a source a professor would link to. Technical SEO is solid. What's left is the trust layer.
 
 **Done (verified)**
-- [x] "Cite this page" box + BibTeX on posts of 10+ min read, and Highwire `citation_*` meta tags (commit 149a543b).
-- [x] Homepage `WebSite` JSON-LD for rich results.
-- [x] Wikipedia-style hover previews for post and series links (8918b129).
 
 **Ticked earlier but not actually live. Re-opened.**
-- [x] **Real "Last updated" dates**: derived from git in `scripts/git-dates.cjs` via `_posts/_posts.11tydata.js` (b7b83334). Verified 2026-11-20: 157 built pages show "Last edited" plus a matching `dateModified`. Caveat: bulk commits (e.g. mass cover-image or front-matter changes) count as edits. Set `last_modified_at: false` or an explicit `updated:` date on a post when that's misleading.
-- [x] **Pin third-party scripts.** Done 2026-11-28: applause-button@4.0.7, mermaid@10.9.8. `_includes/head.html` still loads unversioned `unpkg.com/applause-button` (lines 33–35) and `mermaid@10` (line 131). The 10.9.1 / 3.2.3 pins described earlier aren't in the committed file. Maybe they're on another branch or were never saved. (Trivial)
 
 **Bugs that hurt credibility right now**
-- [x] **GitHub issue #7 (reader report)**: nested code fence in the Eleventy 3.x post fixed with a four-backtick outer fence (2026-11-20). It was the only nested case. Still to do: reply on the issue and close it.
-- [x] **Inline math** (2026-11-20): the build plugin renders single-dollar inline math correctly; the Sveltia-escaping theory was wrong (no escaped dollars around math anywhere in the history). Converted 335 inline double-dollar spans to single-dollar across 41 posts; display lines and blockquote display lines kept. Use single dollars for inline math and double dollars only on their own line from now on.
 
 **Still to do, in order**
 1. [x] **Author identity** (2026-11-20): 400px headshot `assets/images/richard/richard-djarbeng-headshot.jpg` in the author card, at the top of /about/ and as the Person schema image. About subtitle now leads with "Software and Machine Learning Engineer", matching the schema. Still open: add ORCID and Google Scholar to `site.social.links` once the profiles exist.
@@ -97,7 +89,6 @@ Goal: the site should look and behave like a source a professor would link to. T
 - [ ] The gallery page doesn't have a way to browse all gallery items that is user friendly, in markdown using crawl4ai it shows a very long page for /gallery which shouldn't be. (High Importance, Significant Complexity: Re-thinking gallery navigation/pagination)
 
 ### Search & Discovery
-- [x] Search needs to include gallery items, tags, categories. (Completed via Algolia in `scripts/algolia-sync.js`)
 
 ### Overall Strategic Goals
 - [ ] **Strategic Goal: Doubling Daily Active Users (2x DAU)**
@@ -231,9 +222,6 @@ Which books have interconnected chapters, maybe one book has a theory section on
 
 Or a chapter collection for people who want to learn Laplace or codecs, so it's quick to learn what you need
 - [ ] Increase font size across the site so most text uses the same size as email font large by default
-- [x] Bug (fixed 2026-11-28: collection now uses `match_by: playlist`; the sync tags each video with its playlist id): Something is wrong on the youtube page the playlist: Neural Networks for Machine Learning —Geoffrey Hinton includes some other videos from somewhere else
-- [x] (Closed 2026-12-11: Mermaid loader removed, commit f180efc6.) The mermaid diagrams don't look interesting to look at, some colour,some bigger font, more contrast in night mode instead of grey on black would help
-- [x] Remove the Mermaid loader from `_includes/head.html` (done 2026-12-11, commit f180efc6). Checked 2026-11-28: no published post renders Mermaid. Flowcharts now come from the diagram designer.
 - [ ] CMS Status context: Let's see if we can add this to the cms:  preview_context: Cloudflare Pages
 
 https://sveltiacms.app/en/docs/deployments/previews#specifying-a-status-context
@@ -242,7 +230,6 @@ https://sveltiacms.app/en/docs/deployments/previews#specifying-a-status-context
 https://rdjarbeng.com/what-can-you-do-testing-ai-agents-gemini-argon-and-claude/
 - [ ] A lot of my emails to this website domain email end up in spam, setup the SPF, DKIM, DMARC
 - [ ] Add a quick way for readers to report a post that's broken or not working without having to create an issue or send me an email directly.
-- [x] (Fixed in commit 94372655; checked 2026-12-11 with a YAML parser: all 1,598 content files parse.) SveltiaCMS Error: _posts/2026-01-15-the-hidden-cost-of-bad-air-fact-checking-the-impact-on-our-children.md could not be parsed due to YAMLParseError: Nested mappings are not allowed in compact mappings at line 15, column 14:
 - [ ] Pagespeed insights give a score of 78 for mobile for this site, need to do better, desktop looks better though
 - [ ] ^Added 1st December 2026
 - [ ] Internal Media Storage - Sveltia CMS
