@@ -1178,3 +1178,4 @@ https://arxiv.org/pdf/1707.02968
 https://github.com/sveltia/sveltia-cms/issues/555
 
 https://sveltiacms.app/docs/integrations/ai#supported-models
+- [ ] CMU AI agents course by Graham Neubig: https://www.youtube.com/watch?v=UwfjzyLnvMg
