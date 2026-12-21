@@ -196,18 +196,18 @@
     - AI
   is_generated: true
 - id: post-when-llms-become-scientific-instruments-groundsource-flash-flood-research-report
-  title: 'When LLMs Become Scientific Instruments: Groundsource Flash Flood Research Report'
+  title: Testing Google's New Flood Dataset Built from News Stories
   url: /documents/when-llms-become-scientific-instruments-groundsource-flash-flood-research-report.pdf
   file: /documents/when-llms-become-scientific-instruments-groundsource-flash-flood-research-report.pdf
   file_name: when-llms-become-scientific-instruments-groundsource-flash-flood-research-report.pdf
-  file_size: 3305 KB
+  file_size: 3303 KB
   read_time: 18
   image: /assets/images/posts/covers/groundsource_research_report_cover.jpg
-  image_alt: 'When LLMs Become Scientific Instruments: Groundsource Flash Flood Research Report cover'
+  image_alt: Testing Google's New Flood Dataset Built from News Stories cover
   author: Richard Djarbeng
   date: October 6
   formatted_date: October 6
-  clean_excerpt: 'A deep dive into Google''s 2.6-million-event flood dataset: what the data shows, what claims hold up, and why the methodology matters more than the dataset itself. Resources: Enrich...'
+  clean_excerpt: Google has built a list of 2.6 million past floods, called Groundsource, by having its Gemini AI read news articles. A record like this can help researchers and disaster planners.....
   tags:
     - flood
     - climate
