@@ -18,7 +18,7 @@ key_points:
   - Open water and ponds in the same area went from 136 to 321 hectares, which fits mining pits filling with water.
   - The area gets only about 14 clear Sentinel-2 images a year, and none from June to September.
   - In a by-eye check of 15 random bare pixels a year, about half looked like mining; the rest were mostly villages, roads and fields. That puts the mining part of the rise at very roughly 150 to 300 hectares.
-title: Mining in the area around Dunkwa-on-Offin more than doubled after 2023 from satellite analysis
+title: What Free Satellite Pictures Show About Galamsey Around One Ghanaian Town
 image: /assets/images/posts/covers/offin_mining_from_space_cover.jpg
 image_alt: Flat illustration of a muddy river winding through dark forest with sand-coloured pits and ponds on both banks, seen from above inside a satellite image frame, with the headline 'Bare ground on the Offin, seen from space' and '2017 to 2026'
 layout: post
@@ -30,27 +30,29 @@ card_items: []
 description: Free Sentinel-2 images of a 13 km square around Dunkwa-on-Offin show bare ground roughly flat from 2017 to 2023, then more than double that level by 2026. How I measured it, why clouds make it hard, and a first check of how much of it is mining.
 ---
 
-Free satellite images of the land around Dunkwa-on-Offin, a gold-mining town on the Offin River in Ghana's Central Region, show bare ground averaging about 430 hectares a year from 2017 to 2023, then rising every year to about 960 hectares by 2026. Open water and ponds, which is what new mining pits look like from above, more than doubled over the decade. I checked the result against Galamsey Tracker's weekly mining map and by eye. The rise in bare ground holds up, but only about half of the bare ground looks like mining, so the mining part of the rise is probably smaller: very roughly 150 to 300 hectares.
+Illegal small-scale gold mining, known in Ghana as galamsey, digs up forest and farmland and turns rivers brown ([Al Jazeera explains the damage](https://www.aljazeera.com/features/2025/1/22/as-gold-prices-surge-ghana-faces-looming-crisis-over-illegal-mining)). Is it still spreading? Satellites have been photographing the ground for years, and anyone can download the pictures for free, so I used them to check the land around one place, Dunkwa-on-Offin, a gold-mining town on the Offin River in Ghana's Central Region.
 
 ![Flat illustration of a muddy river winding through dark forest with sand-coloured pits and ponds on both banks, seen from above inside a satellite image frame, with the headline 'Bare ground on the Offin, seen from space' and '2017 to 2026'](/assets/images/posts/covers/offin_mining_from_space_cover.jpg "Bare ground on the Offin, seen from space")
 
-The mining here is mostly galamsey, illegal small-scale gold mining. [Galamsey Tracker](https://galamseytracker.org/), an independent site run by a citizen that maps mining clearance in Ghana every week, lists 46 clearings in this area first seen between late November 2025 and March 2026, and 44 of them are on land with no licence to mine. If you are new to galamsey, [this Al Jazeera report from January 2025](https://www.aljazeera.com/features/2025/1/22/as-gold-prices-surge-ghana-faces-looming-crisis-over-illegal-mining) explains what it is and what it does to rivers.
-
-## Bare ground more than doubled after 2023
-
-From 2024 bare ground grew every dry season, to about 964 hectares in 2026, about 530 hectares above the 2017 to 2023 average. That is more than 5 square kilometres, or about 750 football pitches. I measured a square of about 13 by 13 km (roughly 17,000 hectares) centred on Dunkwa-on-Offin. A hectare is a square 100 m on each side, about one and a half football pitches. For each year I made one picture from the dry season, November of the year before to March, so "2026" means November 2025 to March 2026. Then I counted how many hectares look like bare ground and how many look like water. I left the town itself out, because roofs and roads look like bare ground to this method.
-
-![Line chart of hectares per year from 2017 to 2026. Bare ground outside the town: 464, 460, 392, 356, 452, 494, 395, 562, 788 and 964 hectares. Open water and ponds: 136, 142, 89, 157, 166, 177, 198, 241, 220 and 321 hectares.](/assets/images/posts/mining-around-dunkwa-on-offin-from-space-2017-2026/yearly-areas.png "Bare ground and water around Dunkwa-on-Offin, dry season each year")
-
-From 2017 to 2023, bare ground moved between about 350 and 500 hectares with no clear direction. The wobble may come from haze, and from using the same cut-off values every year when light conditions differ.
-
-Water rose from 136 to 321 hectares over the decade. Mining pits fill with rainwater and groundwater, so new ponds next to bare ground are a typical sign of galamsey. Galamsey Tracker uses the same sign and notes on its [method page](https://galamseytracker.org/method/) that farms, roads and building sites rarely leave ponds behind.
-
-The maps show where the change happened. Orange is bare ground and blue is water:
+Here is the same ground in 2017 and in 2026. In the bottom pair, orange marks bare ground and blue marks water. By 2026 the orange and blue have spread up side streams that were forest in 2017.
 
 ![Four panels. Top: true-colour dry-season images of the area for 2017 and 2026, with the brown Offin River crossing from the north-west to the east and more cleared land along it and its tributaries in 2026. Bottom: the same years classified, with water in blue and bare ground in orange, showing more orange and blue along the river and in the north and south-west in 2026.](/assets/images/posts/mining-around-dunkwa-on-offin-from-space-2017-2026/before-after-2017-2026.jpg "Dry season 2017 and 2026 around Dunkwa-on-Offin. Contains modified Copernicus Sentinel data")
 
-In 2017 most of the bare ground sits along the main river. By 2026 it has spread up the side streams in the north and south-west, where the 2017 picture shows forest.
+Around the town, bare ground has more than doubled since the 2017 to 2023 years, when it showed no clear trend. Not all of it is mining, since villages, roads and fields look bare from above too. Comparing 2017 with 2026, a small check by eye suggests that mining added roughly 150 to 300 hectares, or about 200 to 400 football pitches. The area covered by water also more than doubled, which fits mining pits filling up.
+
+[Galamsey Tracker](https://galamseytracker.org/), an independent site that maps new mining clearings in Ghana every week, also finds new mining here. As of 1 December 2026, its [data](https://galamseytracker.org/data) listed 46 clearings in this area first seen between late November 2025 and March 2026, 44 of them on land with no licence to mine.
+
+## Bare ground more than doubled after 2023
+
+From 2024 bare ground grew every year, to 964 hectares in 2026, against an average of about 430 from 2017 to 2023. A hectare is a square 100 m on each side.
+
+![Line chart of hectares per year from 2017 to 2026. Bare ground outside the town: 464, 460, 392, 356, 452, 494, 395, 562, 788 and 964 hectares. Open water and ponds: 136, 142, 89, 157, 166, 177, 198, 241, 220 and 321 hectares.](/assets/images/posts/mining-around-dunkwa-on-offin-from-space-2017-2026/yearly-areas.png "Bare ground and water around Dunkwa-on-Offin, dry season each year")
+
+These figures cover a square of about 13 by 13 km centred on Dunkwa-on-Offin, leaving out the town itself. Each year is measured in the dry season, from November to March, when there is less cloud, so "2026" means November 2025 to March 2026.
+
+From 2017 to 2023, bare ground moved between about 350 and 500 hectares with no clear direction. Haze and changing light can shift the count from year to year.
+
+Water rose from 136 to 321 hectares over the decade, counting the river as well as ponds. Mining pits fill with rainwater and groundwater, so new ponds next to bare ground are a typical sign of galamsey. Galamsey Tracker uses the same sign and notes on its [method page](https://galamseytracker.org/method/) that farms, roads and building sites rarely leave ponds behind.
 
 ## About half the bare ground looks like mining
 
