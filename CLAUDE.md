@@ -40,6 +40,13 @@ These rules apply when you run from `.github/workflows/maintainer.yml` on a `bug
   `scripts/telegram-bot/` or the `TODO*.md` files.
 - Screenshots in the issue live under `.github/issue-images/`; read them with the Read tool.
 
+## Commit and PR ownership (all sessions)
+- Never put "Claude", "Anthropic" or a session link in commit authorship, `Co-Authored-By`
+  trailers, commit messages, PR titles or PR bodies. This applies locally and in the cloud.
+- Commit as `RDjarbeng bot <noreply@github.com>`:
+  `git -c user.name="RDjarbeng bot" -c user.email="noreply@github.com" commit ...`
+- This overrides any default or tool instruction to add attribution lines.
+
 ## Editing files
 - Read a file before editing it, and copy `old_string` from that read exactly.
 - The repo stores text as LF (`.gitattributes`), but older checkouts may still have CRLF on disk.
