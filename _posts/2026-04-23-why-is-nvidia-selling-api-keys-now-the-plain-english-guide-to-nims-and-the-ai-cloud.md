@@ -15,7 +15,7 @@ key_points:
   - "Nvidia NIMs, or Nvidia Inference Microservices, are pre-optimized, model-in-a-box solutions that run efficiently on Nvidia GPUs."
   - "The company's shift to a cloud AI service allows developers to use high-performance hardware without the need for physical servers, providing a middle ground between black box models and custom hardware setups."
   - "Nvidia's business model differs from traditional cloud providers like AWS, Google, and Azure, as they focus on specialized AI workloads rather than general-purpose computing services."
-title: Why is Nvidia Selling API Keys Now? The Plain English Guide to NIMs and the AI Cloud
+title: "Nvidia Now Rents Out AI Models Online Now? Let's See How It Works"
 image: /assets/images/posts/covers/nvidia_nims_api_cover.jpg
 image_alt: 'A flat vector illustration of a green GPU chip surrounded by floating golden API keys, representing Nvidia transition from hardware to cloud AI services with NIMs'
 layout: post
@@ -39,9 +39,7 @@ series_part: 4
 category: "AI"
 ---
 
-The landscape of artificial intelligence is shifting rapidly. For years, Nvidia was known primarily as a hardware company that manufactured the powerful Graphics Processing Units (GPUs) required for gaming and professional visualization. If you were a developer, you knew them for CUDA, which is the software layer that allows those chips to process complex mathematical data.
-
-However, if you have recently heard about Nvidia providing API keys, you are noticing their transition into a service provider. They are no longer just selling the "engines" for AI; they are now providing a fully functional "transportation service" that anyone can access through a web browser.
+Nvidia, the company best known for graphics chips, now lets developers use AI models running on its own servers. You sign up for an API key (a password that lets your program call them) and send requests over the internet, with no hardware to buy. The models come packaged as what Nvidia calls NIMs (Nvidia Inference Microservices).
 
 ![A flat vector illustration of a green GPU chip surrounded by floating golden API keys, representing Nvidia transition from hardware to cloud AI services with NIMs](/assets/images/posts/covers/nvidia_nims_api_cover.jpg "Nvidia NIMs: From Hardware to AI Cloud")
 

@@ -15,9 +15,9 @@ key_points:
   - "The dataset includes only geometry, start date, end date, and area, with no country, source URL, language tag, confidence score, or casualty information."
   - "Geographic distribution shows a heavy concentration in Europe (22.3 %), Southeast Asia (18.5 %), and South Asia (18.3 %), while Africa represents only 4.2 % of events despite having ~17 % of the world's population."
   - "The dataset's entity‑based approach captures localized flood pockets (median 2.05 km², mean 142 km²) rather than aggregating entire storm systems, leading to a 4.2 % Africa coverage gap that can be partially addressed through synthetic SAR data, cross‑regional transfer learning, and multilingual entity extraction."
-title: 'When LLMs Become Scientific Instruments: Groundsource Flash Flood Research Report'
+title: "Testing Google's New Flood Dataset Built from News Stories"
 image: /assets/images/posts/covers/groundsource_research_report_cover.jpg
-image_alt: 'When LLMs Become Scientific Instruments: Groundsource Flash Flood Research Report cover'
+image_alt: "Testing Google's New Flood Dataset Built from News Stories cover"
 layout: post
 card_items:
   - name: Groundsource Enriched Dataset
@@ -45,7 +45,7 @@ category: "AI"
 ---
 
 
-*A deep dive into Google's 2.6-million-event flood dataset: what the data shows, what claims hold up, and why the methodology matters more than the dataset itself.*
+Google has built a list of 2.6 million past floods, called Groundsource, by having its Gemini AI read news articles. A record like this can help researchers and disaster planners see where and when floods have happened, so I downloaded it to check what it shows, what it misses and which claims hold up.
 
 **Resources:** [Enriched Dataset](https://huggingface.co/datasets/rdjarbeng/groundsource-enriched) | [Full Interactive Article](https://huggingface.co/spaces/rdjarbeng/groundsource-analysis) | [Original on Zenodo](https://zenodo.org/records/18647054)
 
