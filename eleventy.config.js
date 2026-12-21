@@ -121,6 +121,28 @@ module.exports = function(eleventyConfig) {
     }
   });
 
+  // {{ image | thumb_srcset }}: a srcset string (480w, 800w, 1100w WebP) for a local image, from the same
+  // resizer as `thumb`, so the lead image can be served at the right size and preloaded.
+  eleventyConfig.addAsyncFilter("thumb_srcset", async (src, widths = "480,800,1100") => {
+    if (process.env.NO_THUMBS) return "";
+    if (typeof src !== "string" || !src.startsWith("/") || src.startsWith("//")) return "";
+    const file = path.join(__dirname, decodeURIComponent(src.split("?")[0]));
+    if (!fs.existsSync(file)) return "";
+    try {
+      const meta = await EleventyImage(file, {
+        widths: String(widths).split(",").map(Number),
+        formats: ["webp"],
+        outputDir: path.join(eleventyConfig.directories?.output || path.join(__dirname, "_site"), "img", "thumbs"),
+        urlPath: "/img/thumbs/",
+        sharpWebpOptions: { quality: 82 },
+      });
+      return meta.webp.map((m) => `${m.url} ${m.width}w`).join(", ");
+    } catch (e) {
+      console.warn(`[thumb_srcset] ${src}: ${e.message}`);
+      return "";
+    }
+  });
+
   // {{ url | thumb_url }}: smaller image for thumbnails. NASA's image server resizes on request,
   // so gallery cards no longer download 6000px APOD originals just to show a small card.
   // Other URLs are returned unchanged.
