@@ -1173,3 +1173,8 @@ https://openaccess.thecvf.com/content/ICCV2025/papers/Qin_Spatially-Varying_Auto
 Nice paper from Abhinav Shrivastava to discuss
 
 https://arxiv.org/pdf/1707.02968
+- [ ] An issue I created on GitHub on SveltiaCMS, AI-Powered Content Assistance Integration that has been implemented finally after more than a year, it took a while but it's worth it I guess
+
+https://github.com/sveltia/sveltia-cms/issues/555
+
+https://sveltiacms.app/docs/integrations/ai#supported-models
