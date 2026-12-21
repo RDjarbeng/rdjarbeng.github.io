@@ -87,9 +87,9 @@ To understand how calling `loss.backward()` affects the `coeffs` variable and ho
 1. **Tensors with `requires_grad=True`**:
    When you set `coeffs.requires_grad_()`, it tells PyTorch to **track all operations** involving `coeffs` so that it can compute gradients later. This is key to enabling automatic differentiation.
 2. **The Computation Graph**:
-   When you perform operations on tensors (like the element-wise multiplication and summation in `calc_preds`), PyTorch builds a **computation graph** behind the scenes. This graph tracks how each tensor is derived from others and how they relate to each other.
+   When you perform operations on tensors (like the element-wise multiplication and summation in `calc_preds`), PyTorch builds a **computation graph** behind the scenes (see the [PyTorch autograd tutorial](https://docs.pytorch.org/tutorials/beginner/blitz/autograd_tutorial.html)). This graph tracks how each tensor is derived from others and how they relate to each other.
 3. **`loss.backward()`**:
-   When you call `loss.backward()`, PyTorch traverses the computation graph **backward**, starting from the `loss` and propagating the gradients to all tensors that were involved in calculating the loss. Since `coeffs` was used in the calculation of `loss` (through `calc_preds`), the gradients with respect to `coeffs` are computed and stored in `coeffs.grad`.
+   When you call `loss.backward()` (see [`Tensor.backward`](https://docs.pytorch.org/docs/stable/generated/torch.Tensor.backward.html) in the PyTorch docs), PyTorch traverses the computation graph **backward**, starting from the `loss` and propagating the gradients to all tensors that were involved in calculating the loss. Since `coeffs` was used in the calculation of `loss` (through `calc_preds`), the gradients with respect to `coeffs` are computed and stored in `coeffs.grad`.
 
 ### Step-by-step explanation:
 

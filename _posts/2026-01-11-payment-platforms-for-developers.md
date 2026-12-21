@@ -37,12 +37,12 @@ In this post, we'll dive into four of the biggest players: **Stripe**, **Lemon S
 
 - **Unmatched API:** Stripe's documentation and API design are legendary.
 - **Global Reach:** Supports 135+ currencies and dozens of local payment methods.
-- **Stripe Connect:** The go-to solution for marketplaces (e.g., Uber, Lyft) to pay out to sub-merchants.
+- **[Stripe Connect](https://docs.stripe.com/connect):** The go-to solution for marketplaces (e.g., Uber, Lyft) to pay out to sub-merchants.
 - **Stripe Atlas:** Helps you incorporate a US company from anywhere.
 
 ### The Catch: Tax Compliance and Signing up in Africa
 
-Stripe is primarily a **Payment Processor**, not a Merchant of Record (MoR). This means _you_ are the merchant. You are responsible for calculating, collecting, and remitting sales tax/VAT in every jurisdiction where you have customers. While **Stripe Tax** helps with calculation, the ultimate legal liability rests with you.
+Stripe is primarily a **Payment Processor**, not a Merchant of Record (MoR). This means _you_ are the merchant. You are responsible for calculating, collecting, and remitting sales tax/VAT in every jurisdiction where you have customers. While **[Stripe Tax](https://docs.stripe.com/tax)** helps with calculation, the ultimate legal liability rests with you.
 
 'Global payments' but does not directly support Africa. See the response to my enquiry on Twitter
 
