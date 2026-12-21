@@ -1182,3 +1182,6 @@ https://sveltiacms.app/docs/integrations/ai#supported-models
 - [ ] Users can now sign in with other accounts other than github on sveltia CMS:
 
 https://sveltiacms.app/docs/additions/users
+- [ ] How long would it take to implement this, or demo this?
+
+https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner
