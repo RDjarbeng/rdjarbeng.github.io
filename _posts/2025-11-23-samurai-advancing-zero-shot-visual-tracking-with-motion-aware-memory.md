@@ -17,15 +17,15 @@ key_points:
   - "SAMURAI uses a Kalman filter to track the object's motion, checking the overlap between the candidate mask and the expected object position, and only storing frames where the mask confidence, object score, and motion score all pass a threshold."
   - "The improvements in SAMURAI result in a 7.1% gain in AUC on LaSOT-ext and a 3.5% gain in average overlap on GOT-10k, competing with trackers trained specifically on tracking data."
   - "SAMURAI can be used for tracking objects in crowded, fast-moving, or self-occluded scenes, such as sports analysis, crowd footage, or vehicle or pedestrian tracking in robots or cars, without requiring additional training."
-title: "SAMURAI: How a Motion Filter Makes SAM 2 Better at Tracking Objects in Video"
+title: "How SAMURAI Helps AI Keep Track of a Moving Object in Video"
 image: /assets/images/Samurai_paper_logo.png
-image_alt: "Cover image for SAMURAI: How a Motion Filter Makes SAM 2 Better at Tracking Objects in Video"
+image_alt: "Cover image for How SAMURAI Helps AI Keep Track of a Moving Object in Video"
 layout: post
 video: ''
 category: "Computer Vision"
 ---
 
-In video object tracking, you draw a box around something in the first frame and the model follows it for the rest of the video. This becomes difficult when the scene is crowded with things that look alike, when the object moves fast, or when it disappears behind something for a few seconds. [SAMURAI](https://arxiv.org/abs/2411.11922), from Cheng-Yen Yang and colleagues at the University of Washington, takes Meta's Segment Anything Model 2 (SAM 2) and improves how it handles those cases without any extra training.
+In video object tracking, you draw a box around something in the first frame and the model follows it for the rest of the video. This becomes difficult when the scene is crowded with things that look alike, when the object moves fast, or when it disappears behind something for a few seconds. [SAMURAI](https://arxiv.org/abs/2411.11922), from Cheng-Yen Yang and colleagues at the University of Washington, takes SAM 2 (Segment Anything Model 2, Meta's model for picking out objects in images and video) and improves how it handles those cases without any extra training.
 
 ![SAMURAI logo](/assets/images/Samurai_paper_logo.png "SAMURAI logo from the paper")
 
