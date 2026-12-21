@@ -1168,3 +1168,8 @@ https://openaccess.thecvf.com/content/ICCV2025/papers/Qin_Spatially-Varying_Auto
 - [ ] How programming and development has changed, from manually typing code to ftp servers, to Github and version control, and what is the SOTA now
 - [ ] What has made robotics now become the 2nd largest dataset on Hugging face what has changed
 - [ ] Analyzing traffic patterns from Madina to Kasoa
+- [ ] Revisiting Unreasonable Effectiveness of Data in Deep Learning Era
+
+Nice paper from Abhinav Shrivastava to discuss
+
+https://arxiv.org/pdf/1707.02968
