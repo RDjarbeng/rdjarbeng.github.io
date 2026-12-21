@@ -1171,3 +1171,10 @@ https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs
 - [ ] Let's see what we can make out of this, if not we drop it:
 
 https://www.anthropic.com/research/writing-tools-for-agents
+- [ ] MIT course on self-evolving AI:
+ How To AI an AI for (Almost) Anything
+aka, Self-Evolving AI
+
+Hope I don't forget it, might be good to pair with that post from cohere AI introducting adaption:
+
+https://mit-mi.github.io/how2ai-course/fall2026/
