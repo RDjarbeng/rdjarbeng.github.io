@@ -24,16 +24,15 @@ key_points:
   - "Rate changes for residential households are as follows: 0-20 kWh per month at RWF 89/kWh, 20-50 kWh per month at RWF 310/kWh (was 212), and above 50 kWh per month at RWF 369/kWh (was 249)."
   - "Non-residential customers pay RWF 355/kWh for the first 100 kWh a month (was 227) and RWF 376/kWh above that (was 255). Hotels under 660,000 kWh a year pay RWF 239/kWh, and health facilities, schools and higher learning institutions pay RWF 214/kWh."
   - "Industries with smart meters pay RWF 175, 133, 110 or 97 per kWh by size, plus a demand charge that is zero off-peak. Industries without smart meters pay flat rates of RWF 175, 156 or 124 per kWh."
-title: RURA Announces Revised Electricity End-User Tariffs Effective October 2025
+title: "Rwanda's New Electricity Prices from October 2025"
 image: /assets/images/rura_tariffs_october2025_cover.webp
 layout: post
-image_alt: "Cover image for RURA Announces Revised Electricity End-User Tariffs Effective October 2025"
+image_alt: "Cover image for Rwanda's New Electricity Prices from October 2025"
 category: "Climate & Environment"
 ai_assistance:
   - drafting
 ---
-The Rwanda Utilities Regulatory Authority (RURA) has notified the public of a revision to the Electricity End-User Tariff. The revised tariffs will take effect on 01 October 2025.
-In residential households, the threshold for the lowest consumption bracket has been extended from 15 kWh to 20 kWh per month, maintaining affordability for basic needs. 
+Many homes and businesses in Rwanda pay more for electricity from 1 October 2025, under new tariffs from the Rwanda Utilities Regulatory Authority (RURA), the government body that sets the prices. The cheapest household rate, RWF 89 per kWh, now covers the first 20 kWh each month instead of 15, so households using up to about 26 kWh pay the same or less.
 
 ## Rate changes for residential households
 
