@@ -12,7 +12,7 @@
   {%- assign lead_shape = lead.image | img_shape -%}
   <article class="front-lead front-lead--{{ lead_shape }}">
     <a class="front-lead__img" href="{{ lead.url | relative_url }}" tabindex="-1" aria-hidden="true" style="aspect-ratio: {{ lead.image | img_ratio }};">
-      {%- if lead.image %}<img src="{{ lead.image | thumb: 1100 }}" alt="">{% endif -%}
+      {%- if lead.image %}{%- assign lead_srcset = lead.image | thumb_srcset -%}<img src="{{ lead.image | thumb: 1100 }}"{% if lead_srcset != "" %} srcset="{{ lead_srcset }}" sizes="(min-width: 1000px) 720px, 100vw"{% endif %} alt="" fetchpriority="high">{% endif -%}
     </a>
     <div class="front-lead__text">
     <p class="front-kicker">Latest{% assign lead_type = lead.content_type | default: lead.data.content_type %}{% if lead_type %} · {{ lead_type | replace: "-", " " }}{% elsif lead.categories.size > 0 %} · {{ lead.categories.first }}{% endif %}</p>
