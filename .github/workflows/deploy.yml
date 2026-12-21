@@ -74,7 +74,14 @@ jobs:
           git add documents _data/library_pdfs.yml _data/pdf_sources.json
           if ! git diff --cached --quiet; then
             git commit -m "Regenerate PDFs for changed posts"
-            git pull --rebase origin main && git push origin HEAD:main
+            # Another run may have pushed the same PDFs first. A conflict here is harmless:
+            # skip the PDF push instead of failing the deploy.
+            if git pull --rebase origin main; then
+              git push origin HEAD:main || echo "PDF push failed; the next deploy will retry."
+            else
+              git rebase --abort
+              echo "PDFs changed upstream meanwhile; skipping the PDF push."
+            fi
           fi
       - name: Push index to Algolia
         run: |
