@@ -1179,3 +1179,6 @@ https://github.com/sveltia/sveltia-cms/issues/555
 
 https://sveltiacms.app/docs/integrations/ai#supported-models
 - [ ] CMU AI agents course by Graham Neubig: https://www.youtube.com/watch?v=UwfjzyLnvMg
+- [ ] Users can now sign in with other accounts other than github on sveltia CMS:
+
+https://sveltiacms.app/docs/additions/users
