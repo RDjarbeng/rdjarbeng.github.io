@@ -1168,3 +1168,6 @@ From the sveltiaCMS digest
 - [ ] How long would it take to implement this, or demo this?
 
 https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner
+- [ ] Let's see what we can make out of this, if not we drop it:
+
+https://www.anthropic.com/research/writing-tools-for-agents
