@@ -27,6 +27,8 @@ card_items:
     description: Uganda is building its own electric vehicle industry through Kiira Motors, with buses like the Kayoola E-Coach designed for African roads, distances and charging conditions.
 category: "Climate & Environment"
 ---
+> **Update, 21 December 2026: the Golden Arrow deal is still unconfirmed.** I looked again for the 450-bus order mentioned under "Orders" below. [MarkLines](https://www.marklines.com/en/news/342565) (1 April 2026) reports, citing unnamed sources, that Golden Arrow signed a USD 150 million deal for 450 Kayoola buses. I still found no announcement from Kiira Motors or Golden Arrow. A separate report from [256 Business News](https://www.256businessnews.com/kiira-motors-pearl-to-cape-expedition-delivers-820-bus-order-pipeline-recasting-africas-electric-mobility-narrative/) (3 January 2026) says a 450-bus order was signed in Johannesburg, plus 370 more units in negotiation, but it does not name the buyer. Treat the order as reported, not confirmed.
+
 
 On 20 November 2025, a Ugandan-built electric coach left Kampala for Cape Town. It came back on 28 December, after about 13,700 km through Uganda, Tanzania, Zambia, Botswana, Eswatini and South Africa. The bus was Kiira Motors' 13 metre Kayoola Electric Coach, and the trip ran under the name "From the Pearl to the Cape".
 
