@@ -1179,3 +1179,4 @@ Hope I don't forget it, might be good to pair with that post from cohere AI intr
 
 https://mit-mi.github.io/how2ai-course/fall2026/
 - [ ] Architecting systems that are constantly working 24/7, how this should work. Github actions, cron jobs are the old ways, what is the current one, python anywhere with agents or what?
+- [ ] Why you might no longer need the most powerful laptop. Trend I've seen is developers using small devices just for work, Chromebook or MacBook, instead of a huge workstation
