@@ -1181,3 +1181,11 @@ https://mit-mi.github.io/how2ai-course/fall2026/
 - [ ] Architecting systems that are constantly working 24/7, how this should work. Github actions, cron jobs are the old ways, what is the current one, python anywhere with agents or what?
 - [ ] Why you might no longer need the most powerful laptop. Trend I've seen is developers using small devices just for work, Chromebook or MacBook, instead of a huge workstation
 - [ ] Find out if accra has gotten hotter over the last few years. What could change the city's temperature, trees, water bodies, open vs covered ground, UHI, find out
+- [ ] Can you test this hypothesis?
+
+What if big AI models are mostly a giant memorized encyclopedia wrapped around a tiny "reasoning core"?
+What would go inside the model anyway? what if we represent the model as a sparse matrix where only a few useful neurons/units are actually firing?
+
+What happens if you take the encyclopedia out and isolate the reasoning core, how does that behave? Would it be advantageous over a tiny model trained specifically for that, what is expected, vs what actually happens?
+
+Similar idea; https://github.com/ParkingSoman/Cale_Experimentation
