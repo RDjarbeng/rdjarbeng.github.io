@@ -1189,3 +1189,5 @@ What would go inside the model anyway? what if we represent the model as a spars
 What happens if you take the encyclopedia out and isolate the reasoning core, how does that behave? Would it be advantageous over a tiny model trained specifically for that, what is expected, vs what actually happens?
 
 Similar idea; https://github.com/ParkingSoman/Cale_Experimentation
+- [ ] Easing Power Grid Congestion with CANOS-PST & CANOS-Switch — Google DeepMind
+https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
