@@ -1191,3 +1191,4 @@ What happens if you take the encyclopedia out and isolate the reasoning core, ho
 Similar idea; https://github.com/ParkingSoman/Cale_Experimentation
 - [ ] Easing Power Grid Congestion with CANOS-PST & CANOS-Switch — Google DeepMind
 https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
+- [ ] Added a post on building in Ghana focused on heat, wanted to make it look as if I'm looking for guest writers, but not sure how to phrase it, since I'm not currently paying for posts
