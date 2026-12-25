@@ -1,15 +1,15 @@
 ---
 title: Principles of Robot Autonomy
-author: Stanford Autonomous Systems Lab
+author: "Daniele Gammelli, Joseph Lorenzetti, Katie Luo, Gioele Zardini & Marco Pavone"
 link: https://porabook.com/
 category: Machine Learning & AI
-format: HTML
-known_for: Based on the Stanford course on robot autonomy
+format: "HTML + Python notebooks"
+known_for: "Published by Cambridge University Press, with the full text free to read on the book site"
 tags:
   - Robotics
   - Planning
   - Control
   - Perception
-note: "Follows the loop a robot runs (sense, plan, act). A good map of the field before you pick a specialty."
-description: An open textbook on how robots perceive, plan and act, covering motion planning, control, state estimation and learning.
+note: "Chapters come with interactive Python notebooks and exercises, so you can run what you read."
+description: "An open textbook on how robots perceive, decide and act, mixing classical control, planning and state estimation with learning-based methods."
 ---

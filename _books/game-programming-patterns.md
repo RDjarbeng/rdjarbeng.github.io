@@ -4,11 +4,11 @@ author: Robert Nystrom
 link: https://gameprogrammingpatterns.com/
 category: Programming
 format: HTML
-known_for: Nystrom also wrote Crafting Interpreters
+known_for: "The full web edition is free and matches the paid formats"
 tags:
   - Software Design
   - Game Development
   - C++
-note: The patterns apply well beyond games. The chapters on the game loop and component pattern are worth reading even if you never build one.
-description: Design patterns explained through the problems game developers actually hit, with clear code and a free full web edition.
+note: "The patterns apply well beyond games."
+description: "A collection of patterns for making game code cleaner, easier to understand and faster, with the whole book free on the web."
 ---

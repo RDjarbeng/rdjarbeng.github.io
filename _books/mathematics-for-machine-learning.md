@@ -4,7 +4,7 @@ author: Marc Peter Deisenroth, A. Aldo Faisal & Cheng Soon Ong
 link: https://mml-book.github.io/
 category: Machine Learning & AI
 format: PDF
-known_for: Published by Cambridge University Press, with the PDF free from the authors
+known_for: "Published by Cambridge University Press in 2020, with the authors keeping the PDF free"
 tags:
   - Mathematics
   - Linear Algebra

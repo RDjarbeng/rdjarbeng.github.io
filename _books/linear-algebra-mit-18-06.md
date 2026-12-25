@@ -4,11 +4,11 @@ author: Gilbert Strang
 link: https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/
 category: Machine Learning & AI
 format: Video lectures + notes
-known_for: Strang's lectures have taught linear algebra to a very large audience through MIT OpenCourseWare
+known_for: "The full course sits on MIT OpenCourseWare under a CC BY-NC-SA license"
 tags:
   - Linear Algebra
   - Mathematics
   - Lectures
-note: Watch the lectures alongside a text from this shelf. The four fundamental subspaces are worth the whole course.
-description: The full MIT linear algebra course with video lectures, problem sets and exams, free on MIT OpenCourseWare.
+note: "Pair the lectures with a text from this shelf."
+description: "MIT linear algebra with lecture videos, problem sets and solutions, and exams with solutions, free on MIT OpenCourseWare."
 ---

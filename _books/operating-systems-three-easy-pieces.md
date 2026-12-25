@@ -4,7 +4,7 @@ author: Remzi & Andrea Arpaci-Dusseau
 link: https://pages.cs.wisc.edu/~remzi/OSTEP/
 category: Programming
 format: HTML + PDF (by chapter)
-known_for: Written by two University of Wisconsin-Madison professors and used in OS courses worldwide
+known_for: "Security chapters were added by Peter Reiher of UCLA; the book is free online and as a PDF"
 tags:
   - Operating Systems
   - Systems
