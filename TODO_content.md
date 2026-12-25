@@ -1194,3 +1194,4 @@ https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-conges
 - [ ] Added a post on building in Ghana focused on heat, wanted to make it look as if I'm looking for guest writers, but not sure how to phrase it, since I'm not currently paying for posts
 - [ ] Thinking I might start with this series, and go on to the land system and companies that are building and the price of building, getting a building out up, the process and some of the quick ways such as buying an already developed property and things to watch out for
 - [ ] Add linear algebra by Gilbert strang book and tutorial
+- [ ] Add Boyd and Vandenburg, introduction to Linear algebra to enlighten project
