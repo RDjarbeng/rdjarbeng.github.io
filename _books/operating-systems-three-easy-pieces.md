@@ -1,4 +1,5 @@
 ---
+published: false
 title: "Operating Systems: Three Easy Pieces"
 author: Remzi & Andrea Arpaci-Dusseau
 link: https://pages.cs.wisc.edu/~remzi/OSTEP/

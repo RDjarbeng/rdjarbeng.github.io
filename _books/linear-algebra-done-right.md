@@ -1,4 +1,5 @@
 ---
+published: false
 title: Linear Algebra Done Right
 author: Sheldon Axler
 link: https://linear.axler.net/

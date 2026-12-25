@@ -1,4 +1,5 @@
 ---
+published: false
 title: Principles of Robot Autonomy
 author: "Daniele Gammelli, Joseph Lorenzetti, Katie Luo, Gioele Zardini & Marco Pavone"
 link: https://porabook.com/

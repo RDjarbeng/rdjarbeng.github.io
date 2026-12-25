@@ -1,4 +1,5 @@
 ---
+published: false
 title: Introduction to Applied Linear Algebra
 author: Stephen Boyd & Lieven Vandenberghe
 link: https://web.stanford.edu/~boyd/vmls/

@@ -1,4 +1,5 @@
 ---
+published: false
 title: Game Programming Patterns
 author: Robert Nystrom
 link: https://gameprogrammingpatterns.com/

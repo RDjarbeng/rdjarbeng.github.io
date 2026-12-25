@@ -1,4 +1,5 @@
 ---
+published: false
 title: How to Scale Your Model
 author: "Jacob Austin et al. (Google DeepMind)"
 link: https://jax-ml.github.io/scaling-book/
