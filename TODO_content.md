@@ -1196,3 +1196,4 @@ https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-conges
 - [ ] Add linear algebra by Gilbert strang book and tutorial
 - [ ] Add Boyd and Vandenburg, introduction to Linear algebra to enlighten project
 - [ ] Boyd book almost skips eigenvalues
+- [ ] Linear Algebra done right is free online, add to enlighten project
