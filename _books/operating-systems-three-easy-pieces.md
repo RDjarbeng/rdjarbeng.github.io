@@ -3,7 +3,7 @@ title: "Operating Systems: Three Easy Pieces"
 author: Remzi & Andrea Arpaci-Dusseau
 link: https://pages.cs.wisc.edu/~remzi/OSTEP/
 category: Programming
-format: HTML + PDF (by chapter)
+format: HTML
 known_for: "Security chapters were added by Peter Reiher of UCLA; the book is free online and as a PDF"
 tags:
   - Operating Systems

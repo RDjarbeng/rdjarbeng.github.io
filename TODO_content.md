@@ -390,7 +390,7 @@ What is the current policy on fixing roads yourself
 - [ ] Why do you need a passport to travel? Seems like a stupid question till you think about it.
 - [ ] RwandAir boss speaks out on why flying in Africa is expensive - The New Times
 https://www.newtimes.co.rw/article/38468/news/aviation/rwandair-boss-speaks-out-on-why-flying-in-africa-is-expensive
-- [ ] Add book
+- [ ] Add book (done: Machine Learning Engineering Open Book added to Enlighten)
 
 https://github.com/stas00/ml-engineering
 - [ ] Let's find African experts who are the best in their field now, subjective but it could work. Neurosurgeons, robotics, mechanical engineering, science...
@@ -905,7 +905,7 @@ If you work on projects that become more effective as compute/intelligence scale
 The negative is that you really don't wanna work on projects that are gonna be solved anyway with scale\
 - [ ] Small choices early in exponential growth that have huge Consequences
 Proposal for standardized email (SMTP) but not chat protocol in 1980 Free sharing of HeLa immortal human cell line Hobbyist creation of Linux operating system Introduction of invasive rabbits to Australia as food animal Work on Haber-Bosch nitrogen fixation process Choice of lead as anti-knocking agent in gasoline Proposal of, and choice to commercialize, PageRank algorithm Founding of professional organization (American Medical Association, American Bar Association, ...) Establishment of academic peer review system
-- [ ] Add David Vernon's paper about mistakes in teaching software engineering (link needed: Enlighten entry not added, couldn't find the paper)
+- [ ] Add David Vernon's paper about mistakes in teaching software engineering (link needed: paper not found; not a book, so not for Enlighten)
 
 Perhaps enlighten project should contain some useful links to sites I found useful. Such as quantas, they have an excellent explanation of the Fourier transform which I like
 - [ ] What is the problem with African salaries? Highly skilled engineers getting paid $2500 a year, not a month. 
@@ -1193,7 +1193,7 @@ Similar idea; https://github.com/ParkingSoman/Cale_Experimentation
 https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
 - [ ] Added a post on building in Ghana focused on heat, wanted to make it look as if I'm looking for guest writers, but not sure how to phrase it, since I'm not currently paying for posts
 - [ ] Thinking I might start with this series, and go on to the land system and companies that are building and the price of building, getting a building out up, the process and some of the quick ways such as buying an already developed property and things to watch out for
-- [ ] Add linear algebra by Gilbert strang book and tutorial
+- [ ] Add linear algebra by Gilbert strang book and tutorial (link needed: Strang's textbook is not free online; the free MIT 18.06 lectures are a course, not a book, so no Enlighten entry)
 - [ ] Add Boyd and Vandenburg, introduction to Linear algebra to enlighten project
 - [ ] Boyd book almost skips eigenvalues
 - [ ] Linear Algebra done right is free online, add to enlighten project
