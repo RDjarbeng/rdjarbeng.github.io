@@ -3991,3 +3991,11 @@ details.collapsible-details {
 .tag-view[hidden] {
   display: none;
 }
+
+.post-comments {
+  max-width: 800px;
+  margin: 2.5rem auto;
+  padding: 0 1rem;
+}
+.post-comments__title { margin-bottom: .25rem; }
+.post-comments__note { font-size: .9rem; opacity: .75; margin: 0 0 1rem; }
