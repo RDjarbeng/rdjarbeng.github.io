@@ -186,7 +186,7 @@ Historic win in an unprecedented move as Elephants finally win the mandate to be
 - [ ] 2026-11-26 10:26 CAT | What are the companies acquired by apple, Google, Saudi Aramco, etc what do those companies want or are interested in
 - [ ] 2026-11-26 10:30 CAT | Please recalibrate your delusions and try again ~Quote from claude, from this reddit post https://www.reddit.com/r/ClaudeAI/s/HAkfBykNpq
 - [ ] 2026-11-27 15:14 CAT | The big three of AI/ML progress:AIgorithms, data and compute
-- [ ] 2026-11-28 03:45 CAT | Add book:
+- [ ] 2026-11-28 03:45 CAT | Add book: (link needed: Nielsen's Neural Networks and Deep Learning; old site says it was taken down, new URL unconfirmed, so Enlighten entry not added)
 
 
 BURKOV

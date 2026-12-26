@@ -310,6 +310,7 @@ const video_collections = vidFiles.map((file) => {
 
 // 7. Books
 const bookFiles = getFiles("_books");
+// An entry with `published: false` is a draft: it stays in _books but is left off the Enlighten page.
 const books = bookFiles.map((file) => {
   const content = fs.readFileSync(file, "utf8");
   const parsed = matter(content);
@@ -328,7 +329,7 @@ const books = bookFiles.map((file) => {
     description: parsed.data.description || "",
     url: `/enlighten/#${slug}`
   };
-});
+}).filter((b) => b.published !== false);
 
 // 8. Book Categories
 const bookCatFiles = getFiles("_book_categories");
