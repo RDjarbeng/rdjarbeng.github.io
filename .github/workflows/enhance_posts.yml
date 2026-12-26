@@ -2,6 +2,8 @@ name: Enhance Gallery Posts
 
 on:
   push:
+    branches:
+      - main
     paths:
       - '_gallery/**/*.md'
   workflow_dispatch: # Allow manual trigger
