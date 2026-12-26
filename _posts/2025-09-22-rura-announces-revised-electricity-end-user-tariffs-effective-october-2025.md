@@ -32,6 +32,9 @@ category: "Climate & Environment"
 ai_assistance:
   - drafting
 ---
+
+> **Update, 21 December 2026: these are still the tariffs on REG's site.** The minister said in September 2025 that tariffs would be [reviewed every three to four months](https://allafrica.com/stories/202509180088.html). I found no later revision: Rwanda Energy Group's [tariff page](https://www.reg.rw/customer-service/tariffs/) still lists the 1 October 2025 rates (89, 310 and 369 RWF/kWh for households, excluding VAT). One side effect reported since: milk collection centres are billed at residential rates, and one centre manager said their price rose from RWF 145 to RWF 207 per kWh. Officials told [The New Times via AllAfrica](https://allafrica.com/stories/202602190395.html) (18 February 2026) they were working on a dedicated tariff for them. Check the REG page before relying on any figure here.
+
 Many homes and businesses in Rwanda pay more for electricity from 1 October 2025, under new tariffs from the Rwanda Utilities Regulatory Authority (RURA), the government body that sets the prices. The cheapest household rate, RWF 89 per kWh, now covers the first 20 kWh each month instead of 15, so households using up to about 26 kWh pay the same or less.
 
 ## Rate changes for residential households
