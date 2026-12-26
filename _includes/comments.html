@@ -1,0 +1,36 @@
+{%- comment -%}
+  Comments via giscus (GitHub Discussions). Renders nothing until repoId and categoryId in
+  _data/comments.json are filled in, so no broken box shows. Opt a post out with `comments: false`.
+  The widget loads only when the reader scrolls near it.
+{%- endcomment -%}
+{%- if comments.repoId != "" and comments.categoryId != "" and page.comments != false -%}
+<section class="post-comments" id="comments" aria-labelledby="comments-heading">
+  <h2 id="comments-heading" class="post-comments__title">Comments</h2>
+  <p class="post-comments__note">Sign in with GitHub to join the discussion. Comments are stored in GitHub Discussions and moderated there.</p>
+  <div id="comments-mount"></div>
+  <script>
+    (function () {
+      var mount = document.getElementById("comments-mount");
+      function load() {
+        var s = document.createElement("script");
+        s.src = "https://giscus.app/client.js";
+        s.async = true;
+        s.crossOrigin = "anonymous";
+        var a = {
+          "repo": "{{ comments.repo }}", "repo-id": "{{ comments.repoId }}",
+          "category": "{{ comments.category }}", "category-id": "{{ comments.categoryId }}",
+          "mapping": "pathname", "strict": "1", "reactions-enabled": "1", "emit-metadata": "0",
+          "input-position": "top", "theme": "preferred_color_scheme", "lang": "en", "loading": "lazy"
+        };
+        for (var k in a) s.setAttribute("data-" + k, a[k]);
+        mount.appendChild(s);
+      }
+      if ("IntersectionObserver" in window) {
+        var io = new IntersectionObserver(function (e) { if (e[0].isIntersecting) { io.disconnect(); load(); } }, { rootMargin: "400px" });
+        io.observe(mount);
+      } else { load(); }
+    })();
+  </script>
+  <noscript><p>Comments need JavaScript.</p></noscript>
+</section>
+{%- endif -%}
