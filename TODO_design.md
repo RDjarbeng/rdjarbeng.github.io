@@ -248,3 +248,4 @@ https://e-sensing.github.io/sitsbook/
 
 Book to add to the enlighten project
 - [ ] Is the summary of post descriptions in the CMS?
+- [ ] When the fix bot on Github responds to a bug the PR preview requires a maintainer to approve that workflow, change to approved workflow since I'm the one updating and creating the bug
