@@ -247,3 +247,4 @@ Last crawledhttps://rdjarbeng.com/the-fall-of-stackoverflow-why-i-haven-t-logged
 https://e-sensing.github.io/sitsbook/
 
 Book to add to the enlighten project
+- [ ] Is the summary of post descriptions in the CMS?
