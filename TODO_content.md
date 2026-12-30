@@ -357,3 +357,4 @@ https://www.anthropic.com/research/writing-tools-for-agents
 - [ ] Boyd book almost skips eigenvalues
 - [ ] Linear Algebra done right is free online, add to enlighten project
 - [ ] Check if different networks of different countries consume different amount of energy. Eg that prompted this post, traveled to a different country and saw that my battery percentage is 46% used by mobile network and I don't think I've used this much before in my home country, test the hypothesis
+- [ ] Using smartphones to capture fingerprints during registration interesting what else can you use smartphones for??
