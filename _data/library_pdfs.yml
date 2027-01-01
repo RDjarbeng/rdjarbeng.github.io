@@ -26,8 +26,8 @@
   image: /assets/images/posts/covers/offin_mining_from_space_cover.jpg
   image_alt: Flat illustration of a muddy river winding through dark forest with sand-coloured pits and ponds on both banks, seen from above inside a satellite image frame, with the headline 'Bare ground on the Offin, seen from space' and '2017 to 2026'
   author: Richard Djarbeng
-  date: December 14
-  formatted_date: December 14
+  date: December 14, 2026
+  formatted_date: December 14, 2026
   clean_excerpt: Illegal small-scale gold mining, known in Ghana as galamsey, digs up forest and farmland and turns rivers brown (Al Jazeera explains the damage). Is it still spreading? Satellites...
   tags:
     - Ghana
@@ -50,8 +50,8 @@
   image: /assets/images/posts/covers/ai_sabotage_cover.jpg
   image_alt: A terminal reporting 'all tests pass' next to a test file whose tolerance has been edited from 1e-6 to 0.1, under the headline 'Can an AI sabotage your work?' and the line 'How to tell bugs, reward hacking and sabotage apart, and what to check'
   author: Richard Djarbeng
-  date: November 30
-  formatted_date: November 30
+  date: November 30, 2026
+  formatted_date: November 30, 2026
   clean_excerpt: Your coding agent says "all tests pass". Did it get there by fixing the code, or by editing the tests? If you only read the summary, you cannot tell. That...
   tags:
     - AI Safety
@@ -72,8 +72,8 @@
   image: /assets/images/posts/covers/ai_agent_forgets_cover.jpg
   image_alt: A desk piled to a dashed limit line with stacked pages, while a coral sticky note slides off the edge, under the headline Why your AI agent forgets
   author: Richard Djarbeng
-  date: November 25
-  formatted_date: November 25
+  date: November 25, 2026
+  formatted_date: November 25, 2026
   clean_excerpt: My coding agent kept forgetting instructions I had given it an hour earlier. It happened in long sessions, usually after a message saying the conversation was being "compacted". Th...
   tags:
     - Claude Code
@@ -94,8 +94,8 @@
   image: /assets/images/posts/covers/african_airfare_taxes_cover.jpg
   image_alt: 'A boarding pass and a single-aisle airliner on a runway, under the headline Airfares in Africa: why taxes outweigh the fare'
   author: Richard Djarbeng
-  date: November 8
-  formatted_date: November 8
+  date: November 8, 2026
+  formatted_date: November 8, 2026
   clean_excerpt: 'When you search for a flight between two African cities, the result can look wrong: a neighboring capital costs more than a trip to Europe, the cheapest option connects through...'
   tags:
     - Aviation
@@ -116,8 +116,8 @@
   image: /assets/images/posts/covers/php2shell_cover.jpg
   image_alt: 'Flat illustration of the blue PHP elephant in front of three browser windows, two showing a pulled plug and the word OFFLINE and one a warning sign, under the headline PHP2Shell: patch or go offline'
   author: Richard Djarbeng
-  date: October 22
-  formatted_date: October 22
+  date: October 22, 2026
+  formatted_date: October 22, 2026
   clean_excerpt: On Wednesday 21 October 2026, PHP released emergency fixes for two bugs that let an attacker take over a web server without logging in. PHP runs a large part of...
   tags:
     - PHP
@@ -138,8 +138,8 @@
   image: /assets/images/posts/covers/ai_agents_benchmark_cover.jpg
   image_alt: Flat vector illustration of two AI robots sitting at desks taking an exam while Richard grades their responses
   author: Richard Djarbeng
-  date: October 14
-  formatted_date: October 14
+  date: October 14, 2026
+  formatted_date: October 14, 2026
   clean_excerpt: I have a benchmark prompt that I use to evaluate AI agent capabilities. The GitHub repository for the benchmark prompt is here. Every time a new model or agent arrives,...
   tags:
     - AI
@@ -160,8 +160,8 @@
   image: /assets/images/posts/covers/level_4_in_the_real_world_cover.jpg
   image_alt: Flat vector illustration of a red driverless robotaxi and a blue driverless bus on a city road inside a dashed geofence, titled Level 4 in the Real World
   author: Richard Djarbeng
-  date: October 14
-  formatted_date: October 14
+  date: October 14, 2026
+  formatted_date: October 14, 2026
   clean_excerpt: Robotaxis with nobody in the driver's seat now carry paying passengers in several cities, and full-size electric buses run timetabled routes without a driver at the wheel. Both are...
   tags:
     - Autonomous Driving
@@ -183,8 +183,8 @@
   image: /assets/images/posts/covers/six_levels_of_autonomous_driving_cover.jpg
   image_alt: Flat vector editorial illustration of the SAE six levels of autonomous driving from L0 human control to L5 full autonomy
   author: Richard Djarbeng
-  date: October 14
-  formatted_date: October 14
+  date: October 14, 2026
+  formatted_date: October 14, 2026
   clean_excerpt: When car companies advertise driver-assist software, they often blur the line between convenient driver aids and true driverless autonomy. Marketing terms like "Autopilot," "Full S...
   tags:
     - Autonomous Driving
@@ -205,8 +205,8 @@
   image: /assets/images/posts/covers/groundsource_research_report_cover.jpg
   image_alt: Testing Google's New Flood Dataset Built from News Stories cover
   author: Richard Djarbeng
-  date: October 6
-  formatted_date: October 6
+  date: October 6, 2026
+  formatted_date: October 6, 2026
   clean_excerpt: Google has built a list of 2.6 million past floods, called Groundsource, by having its Gemini AI read news articles. A record like this can help researchers and disaster planners.....
   tags:
     - flood
@@ -229,8 +229,8 @@
   image: /assets/images/posts/covers/geographic-concentration-ml-models-cover.jpg
   image_alt: Editorial illustration of a world globe where massive server monoliths and nuclear power towers in the US and China connect via heavy power lines, while the rest of the world has unplugged cords, under the title Why 2 Countries Control 90% of AI
   author: Richard Djarbeng
-  date: September 8
-  formatted_date: September 8
+  date: September 8, 2026
+  formatted_date: September 8, 2026
   clean_excerpt: When you look at where notable artificial intelligence models come from, the global map looks empty. In the 2024 Stanford AI Index Report, researchers tracked 149 notable machine l...
   tags:
     - Artificial Intelligence
@@ -252,8 +252,8 @@
   image: /assets/images/posts/covers/eleventy_3_liquid_blog_cover.jpg
   image_alt: Building a Modern Blog with Eleventy 3.x Liquid Edition cover image
   author: Richard Djarbeng
-  date: September 3
-  formatted_date: September 3
+  date: September 3, 2026
+  formatted_date: September 3, 2026
   clean_excerpt: 'This is a complete, hands-on guide to building a real blog with Eleventy (also called 11ty), a static site generator: a tool that takes plain files, Markdown posts, HTML templates,...'
   tags:
     - Blog
@@ -272,8 +272,8 @@
   image: /assets/images/posts/covers/mean_median_mode_tensortonic_cover.jpg
   image_alt: Coding the Mean, Median and Mode in Python by rdjarbeng for rdjarbeng.com cover image
   author: Richard Djarbeng
-  date: August 31
-  formatted_date: August 31
+  date: August 31, 2026
+  formatted_date: August 31, 2026
   clean_excerpt: For anyone unfamiliar with TensorTonic, it is often described as the "LeetCode of machine learning", a platform designed for developers to practice algorithms, refine data science...
   tags:
     - Algorithm
