@@ -37,7 +37,7 @@ Original to-do (from TODO_content.md, copied word for word):
 - [ ] Can we estimate how long it will take a phone to charge from the specs alone, does it make a difference if it is the older generation phone, nokias vs the newer smart phones. Is there any significant difference to be mentioned for the reader? Do we have to make the simplifying assumptions that the phones are off? Do the current phones have more charge and discharge cycles? Is that a good or bad thing? What about the downsides that existed ld batteries used to swell when left alone on a drawer after a while, degrade and release gas if punctured, do new phones have that problem? Have the battery technologies changed, the Li-Ion in a nokia 3310 and S25 ultra are they similar or fundamentally different?
 -->
 
-On the box of a Galaxy S25 Ultra: a 45 W charger. Inside the phone: a battery of about 5,000 mAh. Divide the battery's energy by the charger's power and the sum says the phone should be full in 26 minutes. GSMArena's lab plugged one in and it took 59.
+Samsung advertises the Galaxy S25 Ultra as charging at up to 45 W, and its battery is about 5,000 mAh. Divide the battery's energy by that power and the sum says the phone should be full in 26 minutes. GSMArena's lab plugged one into Samsung's 45 W charger and it took 59. The phone ships without a charger, so that one is sold separately.
 
 The other 33 minutes went somewhere, and finding them explains a lot about how phones charge. A Nokia 3310 from 2000 makes a useful comparison along the way, since its charging time was easier to predict from the label.
 
@@ -59,7 +59,7 @@ The lab times in the chart come from GSMArena's reviews of the [S25 Ultra](https
 
 ChargerLAB logged the power going into an S25 Ultra through a Samsung 65 W charger ([ChargerLAB](https://www.chargerlab.com/45w-5000mah-charging-review-of-samsung-galaxy-s25-ultra)). That is a different test from GSMArena's, and it took longer: 82 minutes to 100%. The phone held about 41 W for the first 8 minutes, then dropped to 34 W and then 14 W. It reached 50% in 21 minutes and 80% in 37 minutes. The last 20% took 45 minutes, more than the first 80% took.
 
-So the watts on the box are a peak, not an average. Over GSMArena's 59 minutes the S25 Ultra averaged about 19 W, or 43% of the 45 W (calculated).
+So the watts a charger or phone advertises are a peak, not an average. Over GSMArena's 59 minutes the S25 Ultra averaged about 19 W, or 43% of the 45 W (calculated).
 
 The reason is how lithium-ion cells are charged. [Battery University](https://batteryuniversity.com/article/bu-409-charging-lithium-ion) describes two stages: a constant-current stage where the charger pushes a fixed current and the cell voltage rises, which fills a battery to about 70% quickly, then a constant-voltage stage at the cell's limit, typically 4.20 V for cobalt-blended Li-Ion cells. In that second stage the current tapers, and charging is treated as complete when it falls to 3 to 5% of the battery's Ah rating. The page does not give a simple time split between the stages. It does show that the first stretch does most of the work, and that the last stretch is slow by design.
 
@@ -133,4 +133,4 @@ For the S25 Ultra that gives 5,000 ÷ 45 × 0.58, or 64 minutes. GSMArena measur
 
 It is not exact. The rule was fitted to 56 GSMArena phones, where the simple sum missed by 59% on average and the corrected estimate by 12%, with 47 of the 56 within 20% (all calculated). On 10 phones from a second lab, [PhoneArena](https://www.phonearena.com/news/Phones-fast-charging-speeds-comparison_id125026), the average miss was 8%. The worst miss among the phones charted was the Huawei Pura 70 Ultra at 37%, and labs disagree with each other by about 9% on phones both timed, so expect to be within roughly 10 to 20%.
 
-So the spec sheet gets you most of the way, if you know that the charger's watts are a peak. The 26-minute sum is the best case: the charger running flat out from empty to full, which no phone does for more than the first few minutes. The rest of the 59 is the battery protecting itself.
+So the spec sheet gets you most of the way, if you know that the advertised watts are a peak. The 26-minute sum is the best case: the charger running flat out from empty to full, which no phone does for more than the first few minutes. The rest of the 59 is the battery protecting itself.
