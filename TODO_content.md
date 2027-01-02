@@ -231,6 +231,13 @@ International olympiad in AI what is that about?
 - [ ] Samson's riddle, out of the eater came something to eat
 - [ ] Add the to-do above on the scaling book to the enlighten project
 - [ ] Does it matter the day you renew your subscription, days before, vs the day ot expires vs waiting for it to expire
+- [ ] Alkebulan experimens - another name for African experiment
+- [ ] What stope communities from Africa from taking charge of their own development, roads, water, electricity?
+What is the current policy on fixing roads yourself
+- [ ] Why do you need a passport to travel? Seems like a stupid question till you think about it.
+- [ ] RwandAir boss speaks out on why flying in Africa is expensive - The New Times
+https://www.newtimes.co.rw/article/38468/news/aviation/rwandair-boss-speaks-out-on-why-flying-in-africa-is-expensive
+- [ ] Add book (done: Machine Learning Engineering Open Book added to Enlighten)
 - [ ] Add book
 
 https://github.com/stas00/ml-engineering
@@ -322,6 +329,44 @@ samurai-advancing-zero-shot-visual-tracking-with-motion-aware-memory/
 - [ ] Compression methods and techniques for the cloud and why it matters
 - [ ] Planet scale exabyte data systems
 - [ ] Add to about page -Teaching Assistant for Operating Systems (CPEN 307) and Fundamentals of Information Transmission (CPEN 308) at University of Ghana
+- [ ] The bitter lesson - Richard Sutton -General methods that leverage computation are ultimately the most effective, the positive & negative
+If you work on projects that become more effective as compute/intelligence scales then the result would be much higher feedback. 
+
+The negative is that you really don't wanna work on projects that are gonna be solved anyway with scale\
+- [ ] Small choices early in exponential growth that have huge Consequences
+Proposal for standardized email (SMTP) but not chat protocol in 1980 Free sharing of HeLa immortal human cell line Hobbyist creation of Linux operating system Introduction of invasive rabbits to Australia as food animal Work on Haber-Bosch nitrogen fixation process Choice of lead as anti-knocking agent in gasoline Proposal of, and choice to commercialize, PageRank algorithm Founding of professional organization (American Medical Association, American Bar Association, ...) Establishment of academic peer review system
+- [ ] Add David Vernon's paper about mistakes in teaching software engineering (link needed: paper not found; not a book, so not for Enlighten)
+
+Perhaps enlighten project should contain some useful links to sites I found useful. Such as quantas, they have an excellent explanation of the Fourier transform which I like
+- [ ] What is the problem with African salaries? Highly skilled engineers getting paid $2500 a year, not a month. 
+supposedly good ones can be up to $25000 a year, these are the senior engineers. 
+Meanwhile that won't even pass for a graduate monthly salary in many parts of the world. If a person asks about this the usual argument is That it's the local rate. I find this argument baseless and more of a convenient excuse.
+
+One key evidence for this is the companies who pay abysmal salaries but yet hire expatriates paying them at an excellent rate.
+If they can pay expats that rate, who are not permanent workers why discredit the workers.
+
+The alternative for most have been to turn to remote jobs, to access other markets.
+
+
+However now it seems remote jobs are like ghosts. Most people believe they exist, some have even claimed to see some, but to find one walking out in the daylight would be a miracle
+- [ ] The whole working weekend shift has brought another conversation about if tech engineers, such as security engineers would be paid overtime or bonus
+
+Overtime? Bonus, In Africa?
+
+My boy in Security asking for bonus after he resolved 10 major vulnerabilities (insert man standing up to ask a question)
+
+The boss watching you demand for your weekend bonus
+
+The other engineers - they are formally employed so do get bonuses
+
+The veteran watching this unfold- he's seen this many times - watch what management has to say here, is it going to be something about the contract being fixed, they'll think about it, no way to stop ot being abused, you think it's easy to run a business,... Something along those lines
+
+The story is that a lot of qualified engineers can do those security jobs for African institutions; banks, tech firms but will rather work for a Canadian/ltalian agency that is brought in to solve the issues and get paid expert rate (it makes them expatriates) no pun intended
+
+Also because of the way they treat their employees with dignity, it is something to be envied, they'll rather work there. Don't know any company in tech in Africa who's employees treatments can be envied
+
+Introducing Kwaku from Hamburg when you ask a German security firm to send you their best man for the job
+- [ ] Future predictions, predictions nade that can be quantified, those that can be verified, have a way or time to ascertain, those that came true, false and Kinda. Those still in progress. Eg: Ian Richardson in 2003 in his book H.264 and MPEG-4 Video Compression: Video Coding for Next-generation Multimedia predicted "H.264 may become the technical leader that will drive the next generation of digital video applications" (How did that turn out?)
 - [ ] Warren Buffet's big bet - S&P 500 will outperform hedge funds and all the other financial instruments over the long term
 - [ ] Paper: A FIX FOR SOFTMAX AND CROSS-ENTROPY, has this been implemented in pytorch and the other places it's used?
 - [ ] About files that are cloud-optimised GeoTIFFs and rasterio
@@ -352,6 +397,8 @@ https://rdjarbeng.com/how-to-fix-vscode-merge-editor-not-showing-inline-ui-inste
 
 https://www.anthropic.com/research/writing-tools-for-agents
 - [ ] Added a post on building in Ghana focused on heat, wanted to make it look as if I'm looking for guest writers, but not sure how to phrase it, since I'm not currently paying for posts
+- [ ] Thinking I might start with this series, and go on to the land system and companies that are building and the price of building, getting a building out up, the process and some of the quick ways such as buying an already developed property and things to watch out for
+- [ ] Add linear algebra by Gilbert strang book and tutorial (link needed: Strang's textbook is not free online; the free MIT 18.06 lectures are a course, not a book, so no Enlighten entry)
 - [ ] Add linear algebra by Gilbert strang book and tutorial
 - [ ] Add Boyd and Vandenburg, introduction to Linear algebra to enlighten project
 - [ ] Boyd book almost skips eigenvalues

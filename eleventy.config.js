@@ -879,7 +879,7 @@ ${jsonLd}
   eleventyConfig.addCollection("books", (collectionApi) => {
     // site.books comes from _data/site.js, which reads every _books file at load. Overwriting it
     // here from the collection left it empty on incremental dev rebuilds (Enlighten showed no books).
-    return collectionApi.getFilteredByGlob("_books/**/*.md");
+    return collectionApi.getFilteredByGlob("_books/**/*.md").filter((b) => b.data.published !== false);
   });
 
   eleventyConfig.addCollection("book_categories", (collectionApi) => {
