@@ -15,6 +15,7 @@ image_alt: "A fine color pixel grid, an arrow, then a fine brightness grid plus 
 content_type: explainer
 ai_assistance:
   - drafting
+  - research
 layout: post
 ---
 
@@ -63,6 +64,37 @@ At 30 frames per second, raw 4:2:0 video is 3,110,400 bytes times 30 times 8 bit
 Compare that with what services ask for. YouTube's [recommended upload settings](https://support.google.com/youtube/answer/1722171) list 8 Mbps for 1080p at standard frame rates, using 4:2:0 chroma. So a typical 1080p30 upload is about 93 times smaller than the raw 4:2:0 stream. Subsampling gives the first factor of two. The codec's prediction and transforms give the rest, which is why the order matters: the codec starts from data that is already half the size.
 
 Subsampling does cost something on sharp colored edges, such as red text on a blue background, which is why screen recording and some graphics work use 4:4:4.
+
+## Where subsampling shows
+
+The [chroma subsampling](https://en.wikipedia.org/wiki/Chroma_subsampling) reference lists the known side effects, all of them on thin, saturated detail:
+
+- **Color bleeding at sharp edges.** A saturated color next to a contrasting one can smear slightly, and brightness can dip at the boundary.
+- **Fine colored lines.** Alternating one-pixel red and black lines are a documented case where reconstructed chroma goes out of range and the brightness comes out wrong. Small colored text in a screen recording is the everyday version.
+- **Interlaced footage.** Applying 4:2:0 to interlaced video can leave comb-like chroma artifacts around moving edges.
+- **Sample positions.** 4:2:0 has several variants of where the chroma sample sits in the block, so a decoder that assumes the wrong one produces a small color misalignment.
+
+The same article lists where each scheme is used. 4:2:0 appears in MPEG-2, most H.26x video including H.264 in most profiles, DVD-Video, Blu-ray, WebP and most JPEG files. 4:2:2 is common in higher-end video and in Rec. 601 material, and 4:4:4 shows up in professional capture and some codec profiles.
+
+## Controlling it in practice with FFmpeg
+
+With the H.264 encoder, `yuv420p` selects standard 8-bit 4:2:0 output:
+
+```bash
+ffmpeg -i input.mov -c:v libx264 -pix_fmt yuv420p output.mp4
+```
+
+You can check the pixel format of an existing file with `ffprobe`:
+
+```bash
+ffprobe -v error -select_streams v:0 -show_entries stream=pix_fmt -of default=noprint_wrappers=1:nokey=1 output.mp4
+```
+
+Forcing the encoder to keep RGB (`libx264rgb` with `-pix_fmt rgb24`) spends bitrate on color detail the eye barely resolves. <!-- link needed: a measurement or source for "RGB output is roughly 2 to 3 times larger at matched quality"; the 4 Sep draft stated this without a source -->
+
+## Why players insist on yuv420p
+
+Consumer playback hardware is built around 4:2:0. Dedicated decoders in phones, televisions and graphics chips are designed for 8-bit `yuv420p` with low power draw, and many players do not decode RGB H.264 at all, which is why an `rgb24` MP4 can show a black screen or fail in a browser. <!-- link needed: a hardware-decoder or browser-support source for this paragraph (from the 4 Sep draft) -->
 
 ## The conversion weights
 
