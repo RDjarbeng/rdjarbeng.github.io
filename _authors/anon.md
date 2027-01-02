@@ -4,4 +4,4 @@ display_name: Anonymous
 position: Anonymous Writer
 ---
 
-**_Classified_**\*\*
+Classified
