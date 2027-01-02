@@ -15,7 +15,8 @@
       
       {% if include.post.image and include.post.image.size > 0 %}
       <div class="post-card-image">
-        <img src="{{ include.post.image | thumb: 800 }}"
+        {%- assign card_srcset = include.post.image | thumb_srcset: "400,800" -%}
+        <img src="{{ include.post.image | thumb: 800 }}"{% if card_srcset != "" %} srcset="{{ card_srcset }}" sizes="(max-width: 700px) 100vw, 400px"{% endif %}
           alt="{% if include.post.image_alt %}{{ include.post.image_alt | escape }}{% else %}Cover image of post: {{ include.post.title | escape }}{% endif %}"
           title="{{ include.post.title | escape }}" class="post-image" width="800" height="450" loading="lazy">
       </div>

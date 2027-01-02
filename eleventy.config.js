@@ -772,6 +772,41 @@ ${jsonLd}
     );
   });
 
+  // Responsive images in post bodies: give local raster <img> tags a srcset of resized WebP
+  // variants (same resizer and output folder as `thumb`). The original `src` stays as the
+  // fallback and the original files are never touched. Skipped by NO_THUMBS=1.
+  eleventyConfig.addTransform("responsive-body-images", async function (content) {
+    const out = (this.page && this.page.outputPath) || "";
+    if (process.env.NO_THUMBS || typeof out !== "string" || !out.endsWith(".html")) return content;
+    if (!content.includes("/assets/images/")) return content;
+    const outputDir = path.join(eleventyConfig.directories?.output || path.join(__dirname, "_site"), "img", "thumbs");
+    const re = /<img\b[^>]*?>/g;
+    const tags = [...new Set(content.match(re) || [])];
+    for (const tag of tags) {
+      if (/\ssrcset=/i.test(tag)) continue;
+      const m = tag.match(/\ssrc=(["'])(\/assets\/images\/[^"']+?\.(?:jpe?g|png|webp))\1/i);
+      if (!m) continue;
+      const file = path.join(__dirname, decodeURIComponent(m[2]));
+      if (!fs.existsSync(file)) continue;
+      try {
+        const meta = await EleventyImage(file, {
+          widths: [480, 800, 1200],
+          formats: ["webp"],
+          outputDir,
+          urlPath: "/img/thumbs/",
+          sharpWebpOptions: { quality: 82 },
+        });
+        if (meta.webp.length < 2) continue; // small original: nothing to choose between
+        const srcset = meta.webp.map((x) => `${x.url} ${x.width}w`).join(", ");
+        const sizes = /\ssizes=/i.test(tag) ? "" : ` sizes="(max-width: 800px) 100vw, 800px"`;
+        content = content.split(tag).join(tag.replace(/<img\b/, `<img srcset="${srcset}"${sizes}`));
+      } catch (e) {
+        console.warn(`[responsive-body-images] ${m[2]}: ${e.message}`);
+      }
+    }
+    return content;
+  });
+
   // 7. Ignores
   eleventyConfig.ignores.add("README.md");
   eleventyConfig.ignores.add("CLAUDE.md");
