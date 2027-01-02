@@ -105,6 +105,7 @@ collections:
         required: false
         hint: "Optional. Two to four one-sentence takeaways, shown in a box at the top of the post."
       - { label: "Title", name: "title", widget: "string" }
+      - { label: "Description", name: "description", widget: "text", required: false, hint: "Optional. One or two sentences for Google results and link previews (cut at 150 characters). Left empty, the opening words of the post are used." }
       - { label: "Body", name: "body", widget: "markdown" }
       # - { label: 'Image', name: 'image', widget: 'image', required: false }
       - label: "Image"
@@ -284,6 +285,7 @@ collections:
         required: false
         hint: "Optional. Two to four one-sentence takeaways, shown in a box at the top of the post."
       - { label: "Title", name: "title", widget: "string" }
+      - { label: "Description", name: "description", widget: "text", required: false, hint: "Optional. One or two sentences for Google results and link previews (cut at 150 characters). Left empty, the opening words of the post are used." }
       - { label: "Body", name: "body", widget: "markdown" }
       # - { label: 'Image', name: 'image', widget: 'image', required: false }
       - label: "Image"
@@ -396,6 +398,7 @@ collections:
         pattern: true
     fields:
       - { label: "Title", name: "title", widget: "string" }
+      - { label: "Description", name: "description", widget: "text", required: false, hint: "Optional. One or two sentences for Google results and link previews (cut at 150 characters). Left empty, the opening words of the post are used." }
       - {
           label: "Publish Date",
           name: "date",
