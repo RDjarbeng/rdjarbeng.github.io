@@ -208,6 +208,8 @@ body_class: post-page has-side-toc
   </script>
 </div>
 
+{% include comments.html %}
+
 {% include recommended-reading.html %}
 
 {% assign prev_post = page.url | getPrevPost: site.posts %}
